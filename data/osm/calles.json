@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-02T08:30:20Z",
+    "timestamp_osm_base": "2026-07-28T02:16:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -57,7 +57,6 @@
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "lit": "yes",
     "name": "Busturbi kalea",
     "name:es": "Calle Busturbi",
     "name:eu": "Busturbi kalea",
@@ -643,8 +642,6 @@
     { "lat": 42.8565711, "lon": -2.6806833 }
   ],
   "tags": {
-    "cycleway:right": "lane",
-    "cycleway:right:oneway": "no",
     "highway": "primary",
     "lanes": "3",
     "lit": "yes",
@@ -654,7 +651,6 @@
     "name:eu": "Honduras kalea",
     "official_name": "Honduras kalea / Calle Honduras",
     "oneway": "yes",
-    "oneway:bicycle": "no",
     "sidewalk": "both",
     "surface": "asphalt",
     "turn:lanes": "left|through|through"
@@ -686,7 +682,6 @@
     { "lat": 42.8496355, "lon": -2.6781227 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "foot": "no",
     "highway": "secondary",
     "lanes": "2",
@@ -1085,8 +1080,7 @@
     "access:lanes": "yes|yes|yes|no",
     "bus:lanes": "yes|yes|yes|designated",
     "highway": "primary",
-    "lanes": "4",
-    "lanes:bus": "1",
+    "lanes": "3",
     "lit": "yes",
     "maxspeed": "50",
     "maxspeed:type": "sign",
@@ -3249,7 +3243,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -4025,8 +4018,6 @@
     "name:eu": "Gamarrako atea",
     "official_name": "Gamarrako atea / Portal de Gamarra",
     "oneway": "yes",
-    "sidewalk:left": "no",
-    "sidewalk:right": "yes",
     "surface": "asphalt"
   }
 },
@@ -4422,7 +4413,6 @@
     { "lat": 42.8546186, "lon": -2.6764585 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "primary",
     "lanes": "4",
     "maxspeed": "50",
@@ -6266,7 +6256,6 @@
   ],
   "tags": {
     "access": "destination",
-    "bicycle": "yes",
     "foot": "yes",
     "highway": "living_street",
     "maxspeed": "20",
@@ -6370,7 +6359,7 @@
   "tags": {
     "access": "destination",
     "bicycle": "yes",
-    "cycleway": "shared_lane",
+    "cycleway:right": "shared_lane",
     "foot": "yes",
     "highway": "living_street",
     "maxspeed": "20",
@@ -6401,6 +6390,8 @@
   ],
   "tags": {
     "access": "destination",
+    "bicycle": "yes",
+    "cycleway:right": "shared_lane",
     "foot": "yes",
     "highway": "living_street",
     "maxspeed": "20",
@@ -7821,12 +7812,12 @@
   "id": 27083749,
   "bounds": {
     "minlat": 42.8478550,
-    "minlon": -2.6599940,
+    "minlon": -2.6599939,
     "maxlat": 42.8479292,
     "maxlon": -2.6592403
   },
   "geometry": [
-    { "lat": 42.8478582, "lon": -2.6599940 },
+    { "lat": 42.8478582, "lon": -2.6599939 },
     { "lat": 42.8478571, "lon": -2.6599621 },
     { "lat": 42.8478550, "lon": -2.6599018 },
     { "lat": 42.8478586, "lon": -2.6598121 },
@@ -10405,12 +10396,12 @@
   "id": 27233802,
   "bounds": {
     "minlat": 42.8558822,
-    "minlon": -2.6672150,
-    "maxlat": 42.8569079,
+    "minlon": -2.6672062,
+    "maxlat": 42.8569001,
     "maxlon": -2.6658297
   },
   "geometry": [
-    { "lat": 42.8569079, "lon": -2.6672150 },
+    { "lat": 42.8569001, "lon": -2.6672062 },
     { "lat": 42.8566065, "lon": -2.6668074 },
     { "lat": 42.8563231, "lon": -2.6664479 },
     { "lat": 42.8560932, "lon": -2.6661416 },
@@ -10432,8 +10423,8 @@
   "bounds": {
     "minlat": 42.8563745,
     "minlon": -2.6679603,
-    "maxlat": 42.8569079,
-    "maxlon": -2.6672150
+    "maxlat": 42.8575611,
+    "maxlon": -2.6667757
   },
   "geometry": [
     { "lat": 42.8563745, "lon": -2.6679603 },
@@ -10444,10 +10435,11 @@
     { "lat": 42.8565004, "lon": -2.6675620 },
     { "lat": 42.8565593, "lon": -2.6674914 },
     { "lat": 42.8566322, "lon": -2.6674285 },
-    { "lat": 42.8569079, "lon": -2.6672150 }
+    { "lat": 42.8569001, "lon": -2.6672062 },
+    { "lat": 42.8575268, "lon": -2.6667963 },
+    { "lat": 42.8575611, "lon": -2.6667757 }
   ],
   "tags": {
-    "cycleway:right": "shared_lane",
     "highway": "residential",
     "name": "Amurrio kalea",
     "name:es": "Calle Amurrio",
@@ -10619,8 +10611,8 @@
   "bounds": {
     "minlat": 42.8582282,
     "minlon": -2.6685599,
-    "maxlat": 42.8594479,
-    "maxlon": -2.6684090
+    "maxlat": 42.8593960,
+    "maxlon": -2.6684960
   },
   "geometry": [
     { "lat": 42.8582282, "lon": -2.6685599 },
@@ -10632,7 +10624,7 @@
     { "lat": 42.8592477, "lon": -2.6685328 },
     { "lat": 42.8593143, "lon": -2.6685238 },
     { "lat": 42.8593617, "lon": -2.6685099 },
-    { "lat": 42.8594479, "lon": -2.6684090 }
+    { "lat": 42.8593960, "lon": -2.6684960 }
   ],
   "tags": {
     "highway": "residential",
@@ -10713,26 +10705,31 @@
   "type": "way",
   "id": 27234229,
   "bounds": {
-    "minlat": 42.8595040,
+    "minlat": 42.8594871,
     "minlon": -2.6728383,
     "maxlat": 42.8598700,
-    "maxlon": -2.6708546
+    "maxlon": -2.6698180
   },
   "geometry": [
-    { "lat": 42.8598700, "lon": -2.6728383 },
-    { "lat": 42.8598512, "lon": -2.6727369 },
-    { "lat": 42.8596132, "lon": -2.6714515 },
+    { "lat": 42.8594871, "lon": -2.6698180 },
+    { "lat": 42.8594971, "lon": -2.6699056 },
+    { "lat": 42.8595070, "lon": -2.6699597 },
+    { "lat": 42.8596182, "lon": -2.6705643 },
+    { "lat": 42.8596102, "lon": -2.6706100 },
+    { "lat": 42.8595151, "lon": -2.6708004 },
+    { "lat": 42.8595040, "lon": -2.6708546 },
     { "lat": 42.8595129, "lon": -2.6709116 },
-    { "lat": 42.8595040, "lon": -2.6708546 }
+    { "lat": 42.8596132, "lon": -2.6714515 },
+    { "lat": 42.8598512, "lon": -2.6727369 },
+    { "lat": 42.8598700, "lon": -2.6728383 }
   ],
   "tags": {
-    "cycleway:left": "opposite_lane",
     "highway": "residential",
     "name": "Barazar mendatearen kalea",
     "name:es": "Calle Puerto de Barázar",
     "name:eu": "Barazar mendatearen kalea",
     "official_name": "Barazar mendatearen kalea / Calle Puerto de Barázar",
-    "oneway": "yes",
+    "oneway": "no",
     "sidewalk": "both",
     "surface": "asphalt"
   }
@@ -11173,12 +11170,15 @@
   "bounds": {
     "minlat": 42.8476021,
     "minlon": -2.6828097,
-    "maxlat": 42.8477089,
-    "maxlon": -2.6827678
+    "maxlat": 42.8502558,
+    "maxlon": -2.6820789
   },
   "geometry": [
     { "lat": 42.8476021, "lon": -2.6828097 },
-    { "lat": 42.8477089, "lon": -2.6827678 }
+    { "lat": 42.8477089, "lon": -2.6827678 },
+    { "lat": 42.8501884, "lon": -2.6820801 },
+    { "lat": 42.8502200, "lon": -2.6820789 },
+    { "lat": 42.8502558, "lon": -2.6820918 }
   ],
   "tags": {
     "foot": "no",
@@ -11206,7 +11206,6 @@
   },
   "geometry": [
     { "lat": 42.8488870, "lon": -2.6852063 },
-    { "lat": 42.8488659, "lon": -2.6851390 },
     { "lat": 42.8488542, "lon": -2.6851015 },
     { "lat": 42.8484859, "lon": -2.6840080 },
     { "lat": 42.8484744, "lon": -2.6839235 },
@@ -11218,7 +11217,6 @@
     { "lat": 42.8494941, "lon": -2.6836038 },
     { "lat": 42.8495091, "lon": -2.6836391 },
     { "lat": 42.8496902, "lon": -2.6848147 },
-    { "lat": 42.8497044, "lon": -2.6849046 },
     { "lat": 42.8497169, "lon": -2.6849838 }
   ],
   "tags": {
@@ -11226,9 +11224,9 @@
     "lit": "yes",
     "maxspeed": "30",
     "maxspeed:type": "sign",
-    "name": "Frida Kahlo kalea",
-    "name:es": "Calle Frida Kahlo",
-    "name:eu": "Frida Kahlo kalea",
+    "name": "Vicente Abreu margolariaren kalea",
+    "name:es": "Calle Pintor Vicente Abreu",
+    "name:eu": "Vicente Abreu margolariaren kalea",
     "official_name": "Vicente Abreu margolariaren kalea / Calle Pintor Vicente Abreu",
     "oneway": "yes",
     "surface": "asphalt"
@@ -11240,11 +11238,11 @@
   "bounds": {
     "minlat": 42.8484185,
     "minlon": -2.6853064,
-    "maxlat": 42.8506421,
-    "maxlon": -2.6846030
+    "maxlat": 42.8506274,
+    "maxlon": -2.6845740
   },
   "geometry": [
-    { "lat": 42.8506421, "lon": -2.6846030 },
+    { "lat": 42.8506274, "lon": -2.6845740 },
     { "lat": 42.8505547, "lon": -2.6846977 },
     { "lat": 42.8505267, "lon": -2.6847319 },
     { "lat": 42.8504869, "lon": -2.6847557 },
@@ -11437,7 +11435,6 @@
     { "lat": 42.8515458, "lon": -2.6823601 },
     { "lat": 42.8514665, "lon": -2.6823842 },
     { "lat": 42.8504679, "lon": -2.6826711 },
-    { "lat": 42.8504234, "lon": -2.6827249 },
     { "lat": 42.8503660, "lon": -2.6827943 }
   ],
   "tags": {
@@ -11458,8 +11455,8 @@
   "type": "way",
   "id": 27327702,
   "bounds": {
-    "minlat": 42.8445110,
-    "minlon": -2.6836915,
+    "minlat": 42.8431148,
+    "minlon": -2.6840683,
     "maxlat": 42.8475961,
     "maxlon": -2.6827879
   },
@@ -11470,7 +11467,12 @@
     { "lat": 42.8456365, "lon": -2.6833637 },
     { "lat": 42.8451057, "lon": -2.6835173 },
     { "lat": 42.8446075, "lon": -2.6836632 },
-    { "lat": 42.8445110, "lon": -2.6836915 }
+    { "lat": 42.8445110, "lon": -2.6836915 },
+    { "lat": 42.8444223, "lon": -2.6837086 },
+    { "lat": 42.8443636, "lon": -2.6837235 },
+    { "lat": 42.8437356, "lon": -2.6838898 },
+    { "lat": 42.8431808, "lon": -2.6840472 },
+    { "lat": 42.8431148, "lon": -2.6840683 }
   ],
   "tags": {
     "highway": "residential",
@@ -13575,7 +13577,6 @@
     { "lat": 42.8739173, "lon": -2.6461881 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "tertiary",
     "junction": "roundabout",
     "name": "Bergarako atea",
@@ -13770,7 +13771,6 @@
   "geometry": [
     { "lat": 42.8739457, "lon": -2.6576149 },
     { "lat": 42.8739435, "lon": -2.6574303 },
-    { "lat": 42.8739527, "lon": -2.6572648 },
     { "lat": 42.8739568, "lon": -2.6571918 },
     { "lat": 42.8739796, "lon": -2.6569981 },
     { "lat": 42.8740153, "lon": -2.6568232 },
@@ -14723,7 +14723,6 @@
   ],
   "tags": {
     "highway": "secondary",
-    "junction": "roundabout",
     "name": "Zadorra hiribidea",
     "name:es": "Avenida del Zadorra",
     "name:eu": "Zadorra hiribidea",
@@ -14743,10 +14742,8 @@
   "geometry": [
     { "lat": 42.8717222, "lon": -2.6805039 },
     { "lat": 42.8717520, "lon": -2.6808103 },
-    { "lat": 42.8717594, "lon": -2.6808589 },
     { "lat": 42.8717660, "lon": -2.6809020 },
     { "lat": 42.8717994, "lon": -2.6810662 },
-    { "lat": 42.8718109, "lon": -2.6811245 },
     { "lat": 42.8718307, "lon": -2.6812247 }
   ],
   "tags": {
@@ -15321,7 +15318,6 @@
     { "lat": 42.8691409, "lon": -2.6759628 },
     { "lat": 42.8691314, "lon": -2.6760726 },
     { "lat": 42.8691258, "lon": -2.6761547 },
-    { "lat": 42.8689871, "lon": -2.6777639 },
     { "lat": 42.8689201, "lon": -2.6785408 },
     { "lat": 42.8689053, "lon": -2.6787163 },
     { "lat": 42.8688885, "lon": -2.6788200 },
@@ -15401,7 +15397,6 @@
     { "lat": 42.8712633, "lon": -2.6811340 },
     { "lat": 42.8713236, "lon": -2.6811609 },
     { "lat": 42.8713548, "lon": -2.6811722 },
-    { "lat": 42.8714295, "lon": -2.6811682 },
     { "lat": 42.8714717, "lon": -2.6811660 }
   ],
   "tags": {
@@ -16102,7 +16097,6 @@
     "admin_level": "9",
     "boundary": "administrative",
     "highway": "tertiary",
-    "lit": "no",
     "name": "Azuako errepidea",
     "name:es": "Carretera de Azúa",
     "name:eu": "Azuako errepidea",
@@ -16139,7 +16133,6 @@
     "admin_level": "9",
     "boundary": "administrative",
     "highway": "tertiary",
-    "lit": "no",
     "name": "Azuako errepidea",
     "name:es": "Carretera de Azúa",
     "name:eu": "Azuako errepidea",
@@ -16261,7 +16254,6 @@
     "abutters": "residential",
     "highway": "tertiary",
     "lanes": "2",
-    "lit": "yes",
     "name": "Abetxukobidea",
     "name:es": "Carretera de Abetxuko",
     "name:eu": "Abetxukobidea",
@@ -16649,15 +16641,15 @@
   "type": "way",
   "id": 27576676,
   "bounds": {
-    "minlat": 42.8685362,
+    "minlat": 42.8685316,
     "minlon": -2.6827366,
     "maxlat": 42.8687424,
-    "maxlon": -2.6826591
+    "maxlon": -2.6826795
   },
   "geometry": [
     { "lat": 42.8687424, "lon": -2.6827366 },
     { "lat": 42.8686227, "lon": -2.6827076 },
-    { "lat": 42.8685362, "lon": -2.6826591 }
+    { "lat": 42.8685316, "lon": -2.6826795 }
   ],
   "tags": {
     "highway": "residential",
@@ -16675,7 +16667,7 @@
   "id": 27576697,
   "bounds": {
     "minlat": 42.8683922,
-    "minlon": -2.6826741,
+    "minlon": -2.6826795,
     "maxlat": 42.8685761,
     "maxlon": -2.6820371
   },
@@ -16689,12 +16681,10 @@
     { "lat": 42.8685761, "lon": -2.6825389 },
     { "lat": 42.8685700, "lon": -2.6825931 },
     { "lat": 42.8685532, "lon": -2.6826397 },
-    { "lat": 42.8685362, "lon": -2.6826591 },
-    { "lat": 42.8685119, "lon": -2.6826741 }
+    { "lat": 42.8685316, "lon": -2.6826795 }
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "lanes": "1",
     "name": "Luis Olariaga kalea",
     "name:es": "Calle Luis Olariaga",
@@ -17013,6 +17003,7 @@
     { "lat": 42.8636018, "lon": -2.6843608 }
   ],
   "tags": {
+    "alt_name": "Biltzar Nagusien kalea",
     "highway": "residential",
     "lanes": "1",
     "name": "Biltzar Nagusien kalea",
@@ -18074,7 +18065,6 @@
     "name:eu": "Oto hiribidea",
     "official_name": "Oto hiribidea / Avenida de los Huetos",
     "oneway": "yes",
-    "sidewalk:both": "yes",
     "source:maxspeed": "ES:urban",
     "surface": "asphalt"
   }
@@ -19199,6 +19189,7 @@
     { "lat": 42.8445816, "lon": -2.6676110 }
   ],
   "tags": {
+    "cycleway": "shared_lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Santa Barbara plaza",
@@ -19214,24 +19205,25 @@
   "bounds": {
     "minlat": 42.8438897,
     "minlon": -2.6665898,
-    "maxlat": 42.8446234,
-    "maxlon": -2.6663922
+    "maxlat": 42.8452293,
+    "maxlon": -2.6662319
   },
   "geometry": [
     { "lat": 42.8438897, "lon": -2.6665898 },
     { "lat": 42.8440195, "lon": -2.6665523 },
-    { "lat": 42.8446234, "lon": -2.6663922 }
+    { "lat": 42.8446234, "lon": -2.6663922 },
+    { "lat": 42.8447018, "lon": -2.6663715 },
+    { "lat": 42.8452293, "lon": -2.6662319 }
   ],
   "tags": {
-    "cycleway": "opposite_lane",
+    "cycleway": "lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Santa Barbara plaza",
     "name:es": "Plaza de Santa Bárbara",
     "name:eu": "Santa Barbara plaza",
     "official_name": "Santa Barbara plaza / Plaza de Santa Bárbara",
-    "oneway": "yes",
-    "surface": "asphalt"
+    "oneway": "yes"
   }
 },
 {
@@ -19305,7 +19297,7 @@
   "type": "way",
   "id": 39859627,
   "bounds": {
-    "minlat": 42.8416701,
+    "minlat": 42.8416696,
     "minlon": -2.6579431,
     "maxlat": 42.8460944,
     "maxlon": -2.6562330
@@ -19361,7 +19353,7 @@
     { "lat": 42.8417774, "lon": -2.6566094 },
     { "lat": 42.8417485, "lon": -2.6566061 },
     { "lat": 42.8417171, "lon": -2.6566026 },
-    { "lat": 42.8416701, "lon": -2.6565931 }
+    { "lat": 42.8416696, "lon": -2.6565971 }
   ],
   "tags": {
     "highway": "residential",
@@ -19508,7 +19500,6 @@
   ],
   "tags": {
     "highway": "pedestrian",
-    "lit": "yes",
     "name": "Senda ibilbidea",
     "name:es": "Paseo de la Senda",
     "name:eu": "Senda ibilbidea",
@@ -19691,6 +19682,7 @@
     { "lat": 42.8452068, "lon": -2.6654355 }
   ],
   "tags": {
+    "cycleway": "lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Posta kalea",
@@ -20158,7 +20150,6 @@
     "name:es": "Calle Adriano VI",
     "name:eu": "Adriano VI.aren kalea",
     "official_name": "Adriano VI.aren kalea / Calle Adriano VI",
-    "sidewalk:both": "separate",
     "surface": "asphalt"
   }
 },
@@ -21015,6 +21006,28 @@
 },
 {
   "type": "way",
+  "id": 40461893,
+  "bounds": {
+    "minlat": 42.8475230,
+    "minlon": -2.6721801,
+    "maxlat": 42.8476363,
+    "maxlon": -2.6721502
+  },
+  "geometry": [
+    { "lat": 42.8476363, "lon": -2.6721502 },
+    { "lat": 42.8475817, "lon": -2.6721649 },
+    { "lat": 42.8475230, "lon": -2.6721801 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "name": "San Bartolome eskailerak",
+    "name:es": "Escaleras de San Bartolomé",
+    "name:eu": "San Bartolome eskailerak",
+    "official_name": "San Bartolome eskailerak / Escaleras de San Bartolomé"
+  }
+},
+{
+  "type": "way",
   "id": 40462116,
   "bounds": {
     "minlat": 42.8484431,
@@ -21591,7 +21604,7 @@
   ],
   "tags": {
     "bicycle": "yes",
-    "cycleway": "shared_lane",
+    "cycleway:right": "shared_lane",
     "highway": "residential",
     "lanes": "2",
     "maxspeed": "30",
@@ -23401,8 +23414,7 @@
     "name:es": "Calle Asturias",
     "name:eu": "Asturias kalea",
     "official_name": "Asturias kalea / Calle Asturias",
-    "oneway": "yes",
-    "sidewalk:both": "yes"
+    "oneway": "yes"
   }
 },
 {
@@ -23950,8 +23962,7 @@
     "name:eu": "Jose Miguel Barandiaran kalea",
     "official_name": "Jose Miguel Barandiaran kalea / Calle José Miguel Barandiaran",
     "oneway": "yes",
-    "service": "parking_aisle",
-    "surface": "asphalt"
+    "service": "parking_aisle"
   }
 },
 {
@@ -23974,8 +23985,7 @@
     "name:eu": "Jose Miguel Barandiaran kalea",
     "official_name": "Jose Miguel Barandiaran kalea / Calle José Miguel Barandiaran",
     "oneway": "yes",
-    "service": "parking_aisle",
-    "surface": "asphalt"
+    "service": "parking_aisle"
   }
 },
 {
@@ -24027,8 +24037,7 @@
     "name:eu": "Jose Miguel Barandiaran kalea",
     "official_name": "Jose Miguel Barandiaran kalea / Calle José Miguel Barandiaran",
     "oneway": "yes",
-    "service": "parking_aisle",
-    "surface": "asphalt"
+    "service": "parking_aisle"
   }
 },
 {
@@ -24591,8 +24600,8 @@
   "type": "way",
   "id": 42347991,
   "bounds": {
-    "minlat": 42.8719191,
-    "minlon": -2.6819096,
+    "minlat": 42.8719343,
+    "minlon": -2.6818952,
     "maxlat": 42.8724166,
     "maxlon": -2.6818416
   },
@@ -24601,8 +24610,7 @@
     { "lat": 42.8721059, "lon": -2.6818724 },
     { "lat": 42.8720786, "lon": -2.6818807 },
     { "lat": 42.8720300, "lon": -2.6818952 },
-    { "lat": 42.8719940, "lon": -2.6818999 },
-    { "lat": 42.8719191, "lon": -2.6819096 }
+    { "lat": 42.8719343, "lon": -2.6818951 }
   ],
   "tags": {
     "highway": "tertiary",
@@ -24824,6 +24832,7 @@
     { "lat": 42.8573451, "lon": -2.6712638 },
     { "lat": 42.8574038, "lon": -2.6711195 },
     { "lat": 42.8574472, "lon": -2.6710130 },
+    { "lat": 42.8575546, "lon": -2.6707491 },
     { "lat": 42.8576199, "lon": -2.6705785 },
     { "lat": 42.8578439, "lon": -2.6699937 },
     { "lat": 42.8578639, "lon": -2.6699297 },
@@ -25710,7 +25719,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Kristo kalea",
     "name:es": "Calle el Cristo",
     "name:eu": "Kristo kalea",
@@ -25740,7 +25748,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Intxaurrondo kalea",
     "name:es": "Calle los Nogales",
     "name:eu": "Intxaurrondo kalea",
@@ -26126,7 +26133,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Intxaurrondo kalea",
     "name:es": "Calle los Nogales",
     "name:eu": "Intxaurrondo kalea",
@@ -27223,7 +27229,6 @@
   ],
   "tags": {
     "highway": "pedestrian",
-    "lit": "yes",
     "name": "Carmelo Bernaola ibilbidea",
     "name:es": "Paseo Carmelo Bernaola",
     "name:eu": "Carmelo Bernaola ibilbidea",
@@ -27288,6 +27293,8 @@
     { "lat": 42.8437681, "lon": -2.6684533 },
     { "lat": 42.8437890, "lon": -2.6684590 },
     { "lat": 42.8438113, "lon": -2.6684574 },
+    { "lat": 42.8439498, "lon": -2.6684233 },
+    { "lat": 42.8440113, "lon": -2.6684082 },
     { "lat": 42.8440193, "lon": -2.6684062 },
     { "lat": 42.8440424, "lon": -2.6683942 },
     { "lat": 42.8440625, "lon": -2.6683743 },
@@ -28968,12 +28975,12 @@
   "id": 44808924,
   "bounds": {
     "minlat": 42.8424430,
-    "minlon": -2.7465033,
+    "minlon": -2.7465031,
     "maxlat": 42.8461027,
     "maxlon": -2.7392875
   },
   "geometry": [
-    { "lat": 42.8424430, "lon": -2.7465033 },
+    { "lat": 42.8424430, "lon": -2.7465031 },
     { "lat": 42.8425489, "lon": -2.7463638 },
     { "lat": 42.8428195, "lon": -2.7458317 },
     { "lat": 42.8440789, "lon": -2.7433301 },
@@ -28997,8 +29004,8 @@
   "type": "way",
   "id": 44808940,
   "bounds": {
-    "minlat": 42.8428646,
-    "minlon": -2.7468939,
+    "minlat": 42.8428644,
+    "minlon": -2.7468941,
     "maxlat": 42.8464797,
     "maxlon": -2.7396087
   },
@@ -29014,7 +29021,7 @@
     { "lat": 42.8445535, "lon": -2.7433939 },
     { "lat": 42.8444118, "lon": -2.7436690 },
     { "lat": 42.8429013, "lon": -2.7467243 },
-    { "lat": 42.8428646, "lon": -2.7468939 }
+    { "lat": 42.8428644, "lon": -2.7468941 }
   ],
   "tags": {
     "highway": "tertiary",
@@ -29408,7 +29415,7 @@
   "id": 44882468,
   "bounds": {
     "minlat": 42.8310725,
-    "minlon": -2.7443352,
+    "minlon": -2.7443354,
     "maxlat": 42.8311672,
     "maxlon": -2.7399720
   },
@@ -29418,7 +29425,7 @@
     { "lat": 42.8310807, "lon": -2.7436129 },
     { "lat": 42.8310785, "lon": -2.7438046 },
     { "lat": 42.8310738, "lon": -2.7442204 },
-    { "lat": 42.8310725, "lon": -2.7443352 }
+    { "lat": 42.8310725, "lon": -2.7443354 }
   ],
   "tags": {
     "highway": "residential",
@@ -32068,7 +32075,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Bastobi kalea",
     "name:es": "Calle Bastobi",
     "name:eu": "Bastobi kalea",
@@ -32192,11 +32198,10 @@
     { "lat": 42.8776558, "lon": -2.6594411 },
     { "lat": 42.8772705, "lon": -2.6589690 },
     { "lat": 42.8769317, "lon": -2.6584647 },
-    { "lat": 42.8767216, "lon": -2.6581882 },
+    { "lat": 42.8767189, "lon": -2.6581851 },
     { "lat": 42.8766431, "lon": -2.6579888 },
     { "lat": 42.8765079, "lon": -2.6576386 },
     { "lat": 42.8764136, "lon": -2.6575421 },
-    { "lat": 42.8762328, "lon": -2.6574401 },
     { "lat": 42.8761918, "lon": -2.6574169 }
   ],
   "tags": {
@@ -32243,11 +32248,11 @@
   "bounds": {
     "minlat": 42.8765083,
     "minlon": -2.6590563,
-    "maxlat": 42.8767216,
-    "maxlon": -2.6581882
+    "maxlat": 42.8767189,
+    "maxlon": -2.6581851
   },
   "geometry": [
-    { "lat": 42.8767216, "lon": -2.6581882 },
+    { "lat": 42.8767189, "lon": -2.6581851 },
     { "lat": 42.8765372, "lon": -2.6588630 },
     { "lat": 42.8765083, "lon": -2.6590563 }
   ],
@@ -33269,7 +33274,7 @@
     "minlat": 42.8496487,
     "minlon": -2.6733567,
     "maxlat": 42.8498972,
-    "maxlon": -2.6730014
+    "maxlon": -2.6729433
   },
   "geometry": [
     { "lat": 42.8496487, "lon": -2.6733449 },
@@ -33283,9 +33288,10 @@
     { "lat": 42.8498696, "lon": -2.6730131 },
     { "lat": 42.8498440, "lon": -2.6730014 },
     { "lat": 42.8497975, "lon": -2.6730123 },
-    { "lat": 42.8497287, "lon": -2.6730261 },
-    { "lat": 42.8497131, "lon": -2.6730292 },
-    { "lat": 42.8496849, "lon": -2.6730387 },
+    { "lat": 42.8497908, "lon": -2.6729723 },
+    { "lat": 42.8497860, "lon": -2.6729433 },
+    { "lat": 42.8496977, "lon": -2.6729621 },
+    { "lat": 42.8496655, "lon": -2.6729808 },
     { "lat": 42.8496611, "lon": -2.6730377 },
     { "lat": 42.8496604, "lon": -2.6730590 },
     { "lat": 42.8496561, "lon": -2.6731920 },
@@ -33307,8 +33313,8 @@
   "type": "way",
   "id": 45821148,
   "bounds": {
-    "minlat": 42.8479436,
-    "minlon": -2.6600293,
+    "minlat": 42.8479438,
+    "minlon": -2.6600289,
     "maxlat": 42.8481995,
     "maxlon": -2.6599588
   },
@@ -33318,7 +33324,7 @@
     { "lat": 42.8480163, "lon": -2.6599634 },
     { "lat": 42.8479888, "lon": -2.6599789 },
     { "lat": 42.8479619, "lon": -2.6600039 },
-    { "lat": 42.8479436, "lon": -2.6600293 }
+    { "lat": 42.8479438, "lon": -2.6600289 }
   ],
   "tags": {
     "highway": "residential",
@@ -33333,13 +33339,13 @@
   "type": "way",
   "id": 45821149,
   "bounds": {
-    "minlat": 42.8479303,
+    "minlat": 42.8479304,
     "minlon": -2.6605597,
     "maxlat": 42.8493433,
-    "maxlon": -2.6603239
+    "maxlon": -2.6603242
   },
   "geometry": [
-    { "lat": 42.8479303, "lon": -2.6603239 },
+    { "lat": 42.8479304, "lon": -2.6603242 },
     { "lat": 42.8479755, "lon": -2.6603664 },
     { "lat": 42.8480528, "lon": -2.6604021 },
     { "lat": 42.8484866, "lon": -2.6604366 },
@@ -33725,8 +33731,7 @@
     "name": "Isabel Orbe kalea",
     "name:es": "Calle Isabel Orbe",
     "name:eu": "Isabel Orbe kalea",
-    "official_name": "Isabel Orbe kalea / Calle Isabel Orbe",
-    "surface": "paving_stones"
+    "official_name": "Isabel Orbe kalea / Calle Isabel Orbe"
   }
 },
 {
@@ -34056,7 +34061,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "name": "Luis Olariaga kalea",
     "name:es": "Calle Luis Olariaga",
     "name:eu": "Luis Olariaga kalea",
@@ -37483,8 +37487,8 @@
   "bounds": {
     "minlat": 42.8444022,
     "minlon": -2.7035820,
-    "maxlat": 42.8470221,
-    "maxlon": -2.7025967
+    "maxlat": 42.8470732,
+    "maxlon": -2.7026376
   },
   "geometry": [
     { "lat": 42.8444022, "lon": -2.7035820 },
@@ -37492,11 +37496,10 @@
     { "lat": 42.8445426, "lon": -2.7035331 },
     { "lat": 42.8461629, "lon": -2.7030043 },
     { "lat": 42.8466999, "lon": -2.7028177 },
-    { "lat": 42.8469338, "lon": -2.7027177 },
-    { "lat": 42.8469772, "lon": -2.7026975 },
-    { "lat": 42.8470048, "lon": -2.7026707 },
-    { "lat": 42.8470193, "lon": -2.7026354 },
-    { "lat": 42.8470221, "lon": -2.7025967 }
+    { "lat": 42.8469412, "lon": -2.7027338 },
+    { "lat": 42.8469885, "lon": -2.7027176 },
+    { "lat": 42.8470348, "lon": -2.7026855 },
+    { "lat": 42.8470732, "lon": -2.7026376 }
   ],
   "tags": {
     "highway": "residential",
@@ -38958,7 +38961,6 @@
     "highway": "pedestrian",
     "name": "Miguel de Unamuno hiribidea",
     "name:es": "Avenida Miguel de Unamuno",
-    "name:etymology:wikidata": "Q185085",
     "name:eu": "Miguel de Unamuno hiribidea",
     "official_name": "Miguel de Unamuno hiribidea / Avenida Miguel de Unamuno"
   }
@@ -43134,7 +43136,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Kristo kalea",
     "name:es": "Calle el Cristo",
     "name:eu": "Kristo kalea",
@@ -43276,7 +43277,6 @@
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "lit": "yes",
     "name": "Busturbi kalea",
     "name:es": "Calle Busturbi",
     "name:eu": "Busturbi kalea",
@@ -45012,21 +45012,20 @@
   "type": "way",
   "id": 167087770,
   "bounds": {
-    "minlat": 42.8594764,
+    "minlat": 42.8594864,
     "minlon": -2.6698043,
     "maxlat": 42.8595906,
-    "maxlon": -2.6683570
+    "maxlon": -2.6685050
   },
   "geometry": [
     { "lat": 42.8595906, "lon": -2.6698043 },
     { "lat": 42.8595830, "lon": -2.6696719 },
     { "lat": 42.8595498, "lon": -2.6693071 },
     { "lat": 42.8594944, "lon": -2.6685725 },
-    { "lat": 42.8594889, "lon": -2.6685065 },
-    { "lat": 42.8594764, "lon": -2.6683570 }
+    { "lat": 42.8594864, "lon": -2.6685050 }
   ],
   "tags": {
-    "highway": "living_street",
+    "highway": "residential",
     "name": "Añanako Taldearen kalea",
     "name:es": "Calle Cuadrilla de Añana",
     "name:eu": "Añanako Taldearen kalea",
@@ -45040,14 +45039,14 @@
   "type": "way",
   "id": 167087772,
   "bounds": {
-    "minlat": 42.8594889,
+    "minlat": 42.8594946,
     "minlon": -2.6693071,
     "maxlat": 42.8598099,
     "maxlon": -2.6684723
   },
   "geometry": [
-    { "lat": 42.8594889, "lon": -2.6685065 },
-    { "lat": 42.8595228, "lon": -2.6685034 },
+    { "lat": 42.8594946, "lon": -2.6684895 },
+    { "lat": 42.8595234, "lon": -2.6684972 },
     { "lat": 42.8595362, "lon": -2.6685006 },
     { "lat": 42.8597479, "lon": -2.6684723 },
     { "lat": 42.8598099, "lon": -2.6692737 },
@@ -45365,8 +45364,6 @@
     { "lat": 42.8536147, "lon": -2.6731951 }
   ],
   "tags": {
-    "cycleway:right": "lane",
-    "cycleway:right:oneway": "no",
     "highway": "secondary",
     "lanes": "2",
     "name": "Arriagako atea",
@@ -45374,7 +45371,6 @@
     "name:eu": "Arriagako atea",
     "official_name": "Arriagako atea / Portal de Arriaga",
     "oneway": "yes",
-    "oneway:bicycle": "no",
     "parking:both": "no",
     "sidewalk": "right",
     "surface": "asphalt"
@@ -46353,7 +46349,6 @@
     "name:es": "Escaleras de los Arquillos",
     "name:eu": "Arkupeko eskailerak",
     "official_name": "Arkupeko eskailerak / Escaleras de los Arquillos",
-    "ramp": "no",
     "step_count": "15",
     "surface": "sett",
     "tunnel": "yes",
@@ -47700,7 +47695,6 @@
   "tags": {
     "highway": "footway",
     "name": "Calle de San José",
-    "name:etymology:wikidata": "Q128267",
     "surface": "paving_stones"
   }
 },
@@ -47733,7 +47727,6 @@
   "tags": {
     "highway": "footway",
     "name": "Calle de San Miguel",
-    "name:etymology:wikidata": "Q45581",
     "surface": "paving_stones"
   }
 },
@@ -48070,7 +48063,6 @@
     { "lat": 42.8485107, "lon": -2.6855381 },
     { "lat": 42.8484992, "lon": -2.6855046 },
     { "lat": 42.8484185, "lon": -2.6852688 },
-    { "lat": 42.8484095, "lon": -2.6852419 },
     { "lat": 42.8477975, "lon": -2.6834205 },
     { "lat": 42.8477892, "lon": -2.6833958 },
     { "lat": 42.8477151, "lon": -2.6831708 }
@@ -48317,16 +48309,13 @@
   ],
   "tags": {
     "alt_name": "Portal de Bergara Kalea",
-    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
-    "lit": "yes",
     "maxspeed": "50",
     "maxspeed:type": "sign",
     "name": "Bergarako atea",
     "name:es": "Portal de Bergara",
     "name:eu": "Bergarako atea",
-    "sidewalk:both": "yes",
     "surface": "asphalt"
   }
 },
@@ -48797,7 +48786,6 @@
     { "lat": 42.8463157, "lon": -2.6786722 },
     { "lat": 42.8461821, "lon": -2.6782710 },
     { "lat": 42.8461418, "lon": -2.6781672 },
-    { "lat": 42.8461285, "lon": -2.6781363 },
     { "lat": 42.8460582, "lon": -2.6779727 },
     { "lat": 42.8459667, "lon": -2.6776938 },
     { "lat": 42.8459294, "lon": -2.6775704 },
@@ -48954,7 +48942,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Abetxuku kalea",
     "name:es": "Calle Abetxuko",
     "name:eu": "Abetxuku kalea",
@@ -49543,8 +49530,7 @@
     "name:es": "Calle la Paz",
     "name:eu": "Bake kalea",
     "official_name": "Bake kalea / Calle la Paz",
-    "oneway": "yes",
-    "surface": "asphalt"
+    "oneway": "yes"
   }
 },
 {
@@ -50535,17 +50521,21 @@
   "type": "way",
   "id": 235359800,
   "bounds": {
-    "minlat": 42.8456414,
+    "minlat": 42.8454927,
     "minlon": -2.6838119,
     "maxlat": 42.8458076,
-    "maxlon": -2.6833958
+    "maxlon": -2.6824090
   },
   "geometry": [
     { "lat": 42.8458076, "lon": -2.6838119 },
     { "lat": 42.8457812, "lon": -2.6836533 },
     { "lat": 42.8457159, "lon": -2.6835301 },
     { "lat": 42.8456464, "lon": -2.6834287 },
-    { "lat": 42.8456414, "lon": -2.6833958 }
+    { "lat": 42.8456365, "lon": -2.6833637 },
+    { "lat": 42.8456188, "lon": -2.6832348 },
+    { "lat": 42.8455803, "lon": -2.6829847 },
+    { "lat": 42.8455480, "lon": -2.6827636 },
+    { "lat": 42.8454927, "lon": -2.6824090 }
   ],
   "tags": {
     "highway": "footway",
@@ -53033,13 +53023,13 @@
   "type": "way",
   "id": 243416856,
   "bounds": {
-    "minlat": 42.8496661,
-    "minlon": -2.6729816,
+    "minlat": 42.8496655,
+    "minlon": -2.6729808,
     "maxlat": 42.8499044,
     "maxlon": -2.6729534
   },
   "geometry": [
-    { "lat": 42.8496661, "lon": -2.6729816 },
+    { "lat": 42.8496655, "lon": -2.6729808 },
     { "lat": 42.8497908, "lon": -2.6729723 },
     { "lat": 42.8499044, "lon": -2.6729534 }
   ],
@@ -54854,14 +54844,13 @@
   "type": "way",
   "id": 248247318,
   "bounds": {
-    "minlat": 42.8594479,
-    "minlon": -2.6684090,
+    "minlat": 42.8594744,
+    "minlon": -2.6683838,
     "maxlat": 42.8597020,
     "maxlon": -2.6680019
   },
   "geometry": [
-    { "lat": 42.8594479, "lon": -2.6684090 },
-    { "lat": 42.8594764, "lon": -2.6683570 },
+    { "lat": 42.8594744, "lon": -2.6683838 },
     { "lat": 42.8595056, "lon": -2.6683036 },
     { "lat": 42.8595532, "lon": -2.6682165 },
     { "lat": 42.8597020, "lon": -2.6680019 }
@@ -57249,13 +57238,14 @@
   "type": "way",
   "id": 251328139,
   "bounds": {
-    "minlat": 42.8506421,
+    "minlat": 42.8506274,
     "minlon": -2.6860065,
     "maxlat": 42.8508467,
-    "maxlon": -2.6846030
+    "maxlon": -2.6845740
   },
   "geometry": [
-    { "lat": 42.8506421, "lon": -2.6846030 },
+    { "lat": 42.8506274, "lon": -2.6845740 },
+    { "lat": 42.8506521, "lon": -2.6847472 },
     { "lat": 42.8506680, "lon": -2.6848583 },
     { "lat": 42.8508225, "lon": -2.6858542 },
     { "lat": 42.8508467, "lon": -2.6860065 }
@@ -58760,7 +58750,6 @@
   ],
   "tags": {
     "highway": "pedestrian",
-    "lit": "yes",
     "name": "Musikaren ibilbidea",
     "name:es": "Paseo de la Música",
     "name:eu": "Musikaren ibilbidea",
@@ -58785,7 +58774,6 @@
   ],
   "tags": {
     "highway": "pedestrian",
-    "lit": "yes",
     "name": "Musikaren ibilbidea",
     "name:es": "Paseo de la Música",
     "name:eu": "Musikaren ibilbidea",
@@ -59428,15 +59416,15 @@
   },
   "geometry": [
     { "lat": 42.8465355, "lon": -2.7010440 },
-    { "lat": 42.8465387, "lon": -2.7011734 },
-    { "lat": 42.8465486, "lon": -2.7012328 },
-    { "lat": 42.8465861, "lon": -2.7013947 },
-    { "lat": 42.8466349, "lon": -2.7015694 },
-    { "lat": 42.8466722, "lon": -2.7016795 },
-    { "lat": 42.8467217, "lon": -2.7018202 },
-    { "lat": 42.8468160, "lon": -2.7020227 },
+    { "lat": 42.8465480, "lon": -2.7011694 },
+    { "lat": 42.8465540, "lon": -2.7012301 },
+    { "lat": 42.8465709, "lon": -2.7013303 },
+    { "lat": 42.8466423, "lon": -2.7015781 },
+    { "lat": 42.8467007, "lon": -2.7017479 },
+    { "lat": 42.8467281, "lon": -2.7018122 },
+    { "lat": 42.8467993, "lon": -2.7019798 },
     { "lat": 42.8468940, "lon": -2.7021673 },
-    { "lat": 42.8469909, "lon": -2.7023222 },
+    { "lat": 42.8469835, "lon": -2.7023054 },
     { "lat": 42.8472570, "lon": -2.7026952 },
     { "lat": 42.8473560, "lon": -2.7028406 },
     { "lat": 42.8476190, "lon": -2.7032105 },
@@ -59607,7 +59595,6 @@
   ],
   "tags": {
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -60337,7 +60324,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -60368,7 +60354,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -60568,7 +60553,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -60603,7 +60587,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -60737,7 +60720,6 @@
     "oneway": "yes",
     "oneway:bicycle": "no",
     "sidewalk": "both",
-    "sidewalk:both:surface": "paving_stones",
     "surface": "asphalt"
   }
 },
@@ -61339,7 +61321,6 @@
     "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
-    "junction": "circular",
     "lanes": "2",
     "lit": "yes",
     "maxspeed:type": "ES:urban",
@@ -61357,14 +61338,13 @@
   "type": "way",
   "id": 283776523,
   "bounds": {
-    "minlat": 42.8417042,
-    "minlon": -2.6560294,
+    "minlat": 42.8417047,
+    "minlon": -2.6559798,
     "maxlat": 42.8420792,
     "maxlon": -2.6542953
   },
   "geometry": [
-    { "lat": 42.8417042, "lon": -2.6560294 },
-    { "lat": 42.8417089, "lon": -2.6559781 },
+    { "lat": 42.8417047, "lon": -2.6559798 },
     { "lat": 42.8417172, "lon": -2.6558871 },
     { "lat": 42.8417296, "lon": -2.6557804 },
     { "lat": 42.8417576, "lon": -2.6554680 },
@@ -61465,7 +61445,6 @@
   "geometry": [
     { "lat": 42.8744315, "lon": -2.6559767 },
     { "lat": 42.8744940, "lon": -2.6562198 },
-    { "lat": 42.8747529, "lon": -2.6570067 },
     { "lat": 42.8748375, "lon": -2.6572639 }
   ],
   "tags": {
@@ -62051,7 +62030,6 @@
     { "lat": 42.8740453, "lon": -2.6462704 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "tertiary",
     "junction": "roundabout",
     "name": "Bergarako atea",
@@ -62076,7 +62054,6 @@
     { "lat": 42.8739567, "lon": -2.6460315 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "tertiary",
     "junction": "roundabout",
     "name": "Bergarako atea",
@@ -63124,7 +63101,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "name": "Urartea kalea",
     "name:es": "Calle Urartea",
     "name:eu": "Urartea kalea",
@@ -63160,12 +63136,12 @@
   "id": 289424392,
   "bounds": {
     "minlat": 42.8583278,
-    "minlon": -2.7079608,
+    "minlon": -2.7079609,
     "maxlat": 42.8585760,
     "maxlon": -2.7076596
   },
   "geometry": [
-    { "lat": 42.8583278, "lon": -2.7079608 },
+    { "lat": 42.8583278, "lon": -2.7079609 },
     { "lat": 42.8584139, "lon": -2.7078879 },
     { "lat": 42.8584888, "lon": -2.7078029 },
     { "lat": 42.8585760, "lon": -2.7076596 }
@@ -63298,17 +63274,13 @@
     { "lat": 42.8478178, "lon": -2.7037353 },
     { "lat": 42.8477519, "lon": -2.7036221 },
     { "lat": 42.8476079, "lon": -2.7033943 },
-    { "lat": 42.8473639, "lon": -2.7030511 },
-    { "lat": 42.8472268, "lon": -2.7028872 },
-    { "lat": 42.8470221, "lon": -2.7025967 },
-    { "lat": 42.8469736, "lon": -2.7024979 },
+    { "lat": 42.8472396, "lon": -2.7028771 },
+    { "lat": 42.8470732, "lon": -2.7026376 },
     { "lat": 42.8468542, "lon": -2.7023166 },
     { "lat": 42.8467449, "lon": -2.7021203 },
-    { "lat": 42.8466725, "lon": -2.7019742 },
-    { "lat": 42.8466324, "lon": -2.7018774 },
-    { "lat": 42.8465788, "lon": -2.7017368 },
-    { "lat": 42.8465197, "lon": -2.7015495 },
-    { "lat": 42.8464854, "lon": -2.7014217 },
+    { "lat": 42.8466543, "lon": -2.7019239 },
+    { "lat": 42.8466373, "lon": -2.7018761 },
+    { "lat": 42.8465231, "lon": -2.7015549 },
     { "lat": 42.8464504, "lon": -2.7012678 },
     { "lat": 42.8464378, "lon": -2.7012077 },
     { "lat": 42.8464140, "lon": -2.7010939 }
@@ -63386,8 +63358,8 @@
   "type": "way",
   "id": 290371853,
   "bounds": {
-    "minlat": 42.8719191,
-    "minlon": -2.6819096,
+    "minlat": 42.8719343,
+    "minlon": -2.6818951,
     "maxlat": 42.8720126,
     "maxlon": -2.6815078
   },
@@ -63399,12 +63371,10 @@
     { "lat": 42.8720069, "lon": -2.6817556 },
     { "lat": 42.8719911, "lon": -2.6817971 },
     { "lat": 42.8719622, "lon": -2.6818508 },
-    { "lat": 42.8719343, "lon": -2.6818951 },
-    { "lat": 42.8719191, "lon": -2.6819096 }
+    { "lat": 42.8719343, "lon": -2.6818951 }
   ],
   "tags": {
     "highway": "secondary",
-    "junction": "roundabout",
     "name": "Zadorra hiribidea",
     "name:es": "Avenida del Zadorra",
     "name:eu": "Zadorra hiribidea",
@@ -63433,7 +63403,6 @@
   ],
   "tags": {
     "highway": "secondary",
-    "junction": "roundabout",
     "name": "Zadorra hiribidea",
     "name:es": "Avenida del Zadorra",
     "name:eu": "Zadorra hiribidea",
@@ -63447,11 +63416,11 @@
   "bounds": {
     "minlat": 42.8713717,
     "minlon": -2.6819703,
-    "maxlat": 42.8719191,
+    "maxlat": 42.8719343,
     "maxlon": -2.6815580
   },
   "geometry": [
-    { "lat": 42.8719191, "lon": -2.6819096 },
+    { "lat": 42.8719343, "lon": -2.6818951 },
     { "lat": 42.8719060, "lon": -2.6819221 },
     { "lat": 42.8718507, "lon": -2.6819567 },
     { "lat": 42.8717962, "lon": -2.6819703 },
@@ -63466,7 +63435,6 @@
   ],
   "tags": {
     "highway": "secondary",
-    "junction": "roundabout",
     "name": "Zadorra hiribidea",
     "name:es": "Avenida del Zadorra",
     "name:eu": "Zadorra hiribidea",
@@ -63520,7 +63488,6 @@
     { "lat": 42.8542964, "lon": -2.6733408 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
     "maxspeed": "50",
@@ -64609,7 +64576,7 @@
   "geometry": [
     { "lat": 42.8582384, "lon": -2.7080730 },
     { "lat": 42.8582749, "lon": -2.7080047 },
-    { "lat": 42.8583278, "lon": -2.7079608 },
+    { "lat": 42.8583278, "lon": -2.7079609 },
     { "lat": 42.8583978, "lon": -2.7079490 },
     { "lat": 42.8584646, "lon": -2.7079800 },
     { "lat": 42.8585148, "lon": -2.7080477 },
@@ -64619,7 +64586,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "name": "Urartea kalea",
     "name:es": "Calle Urartea",
     "name:eu": "Urartea kalea",
@@ -65134,11 +65100,11 @@
   "bounds": {
     "minlat": 42.8476682,
     "minlon": -2.6614108,
-    "maxlat": 42.8477692,
-    "maxlon": -2.6604984
+    "maxlat": 42.8477668,
+    "maxlon": -2.6604527
   },
   "geometry": [
-    { "lat": 42.8477692, "lon": -2.6604984 },
+    { "lat": 42.8477668, "lon": -2.6604527 },
     { "lat": 42.8477197, "lon": -2.6608845 },
     { "lat": 42.8477092, "lon": -2.6609813 },
     { "lat": 42.8476988, "lon": -2.6610767 },
@@ -65160,16 +65126,16 @@
   "type": "way",
   "id": 301770860,
   "bounds": {
-    "minlat": 42.8477692,
-    "minlon": -2.6604984,
+    "minlat": 42.8477668,
+    "minlon": -2.6604527,
     "maxlat": 42.8478455,
-    "maxlon": -2.6603454
+    "maxlon": -2.6603453
   },
   "geometry": [
-    { "lat": 42.8478455, "lon": -2.6603454 },
-    { "lat": 42.8478249, "lon": -2.6603777 },
-    { "lat": 42.8477995, "lon": -2.6604223 },
-    { "lat": 42.8477692, "lon": -2.6604984 }
+    { "lat": 42.8478455, "lon": -2.6603453 },
+    { "lat": 42.8478180, "lon": -2.6603607 },
+    { "lat": 42.8477826, "lon": -2.6603969 },
+    { "lat": 42.8477668, "lon": -2.6604527 }
   ],
   "tags": {
     "cycleway:right": "shared_lane",
@@ -65187,19 +65153,18 @@
   "type": "way",
   "id": 301770861,
   "bounds": {
-    "minlat": 42.8477692,
-    "minlon": -2.6604984,
-    "maxlat": 42.8477763,
-    "maxlon": -2.6602990
+    "minlat": 42.8477624,
+    "minlon": -2.6604527,
+    "maxlat": 42.8477668,
+    "maxlon": -2.6602770
   },
   "geometry": [
-    { "lat": 42.8477692, "lon": -2.6604984 },
-    { "lat": 42.8477721, "lon": -2.6603773 },
-    { "lat": 42.8477735, "lon": -2.6603356 },
-    { "lat": 42.8477763, "lon": -2.6602990 }
+    { "lat": 42.8477668, "lon": -2.6604527 },
+    { "lat": 42.8477642, "lon": -2.6603523 },
+    { "lat": 42.8477631, "lon": -2.6603092 },
+    { "lat": 42.8477624, "lon": -2.6602770 }
   ],
   "tags": {
-    "cycleway:right": "lane",
     "foot": "no",
     "highway": "secondary",
     "maxspeed": "30",
@@ -65215,14 +65180,12 @@
   "bounds": {
     "minlat": 42.8461810,
     "minlon": -2.6603891,
-    "maxlat": 42.8477607,
-    "maxlon": -2.6602749
+    "maxlat": 42.8477861,
+    "maxlon": -2.6603092
   },
   "geometry": [
-    { "lat": 42.8477607, "lon": -2.6602749 },
-    { "lat": 42.8477486, "lon": -2.6602926 },
-    { "lat": 42.8477328, "lon": -2.6603032 },
-    { "lat": 42.8477215, "lon": -2.6603071 },
+    { "lat": 42.8477861, "lon": -2.6603100 },
+    { "lat": 42.8477631, "lon": -2.6603092 },
     { "lat": 42.8476968, "lon": -2.6603104 },
     { "lat": 42.8476568, "lon": -2.6603112 },
     { "lat": 42.8470494, "lon": -2.6603439 },
@@ -65746,7 +65709,6 @@
   "geometry": [
     { "lat": 42.8507229, "lon": -2.6507981 },
     { "lat": 42.8507164, "lon": -2.6508376 },
-    { "lat": 42.8507153, "lon": -2.6508423 },
     { "lat": 42.8507071, "lon": -2.6508760 },
     { "lat": 42.8506927, "lon": -2.6509186 },
     { "lat": 42.8506724, "lon": -2.6509631 },
@@ -65839,7 +65801,6 @@
     { "lat": 42.8502264, "lon": -2.6510063 },
     { "lat": 42.8501992, "lon": -2.6509614 },
     { "lat": 42.8501771, "lon": -2.6509114 },
-    { "lat": 42.8501742, "lon": -2.6509020 },
     { "lat": 42.8501606, "lon": -2.6508576 },
     { "lat": 42.8501515, "lon": -2.6508118 },
     { "lat": 42.8501502, "lon": -2.6508019 }
@@ -66812,7 +66773,6 @@
     "name:eu": "Adriano VI.aren kalea",
     "official_name": "Adriano VI.aren kalea / Calle Adriano VI",
     "oneway": "yes",
-    "sidewalk:both": "yes",
     "surface": "asphalt"
   }
 },
@@ -66845,7 +66805,6 @@
     "parking:left": "no",
     "parking:right": "on_kerb",
     "parking:right:orientation": "parallel",
-    "sidewalk:both": "separate",
     "surface": "asphalt"
   }
 },
@@ -69662,7 +69621,6 @@
     "cycleway:right:oneway": "no",
     "highway": "secondary",
     "lanes": "3",
-    "lit": "yes",
     "name": "Arriagako atea",
     "name:es": "Portal de Arriaga",
     "name:eu": "Arriagako atea",
@@ -69902,7 +69860,7 @@
   "id": 387335348,
   "bounds": {
     "minlat": 42.8569948,
-    "minlon": -2.6727482,
+    "minlon": -2.6732452,
     "maxlat": 42.8579395,
     "maxlon": -2.6699218
   },
@@ -69917,10 +69875,14 @@
     { "lat": 42.8570239, "lon": -2.6723261 },
     { "lat": 42.8569948, "lon": -2.6725218 },
     { "lat": 42.8569996, "lon": -2.6726831 },
-    { "lat": 42.8570195, "lon": -2.6727482 }
+    { "lat": 42.8570195, "lon": -2.6727482 },
+    { "lat": 42.8570904, "lon": -2.6729271 },
+    { "lat": 42.8571985, "lon": -2.6731746 },
+    { "lat": 42.8572107, "lon": -2.6732032 },
+    { "lat": 42.8572348, "lon": -2.6732452 }
   ],
   "tags": {
-    "cycleway:right": "lane",
+    "cycleway:right": "shared_lane",
     "highway": "residential",
     "name": "Gasteizko Taldearen kalea",
     "name:es": "Calle Cuadrilla de Vitoria",
@@ -70020,15 +69982,19 @@
   "type": "way",
   "id": 387335353,
   "bounds": {
-    "minlat": 42.8569623,
-    "minlon": -2.6722782,
+    "minlat": 42.8569374,
+    "minlon": -2.6726626,
     "maxlat": 42.8573451,
     "maxlon": -2.6712638
   },
   "geometry": [
-    { "lat": 42.8569623, "lon": -2.6722782 },
+    { "lat": 42.8569374, "lon": -2.6726626 },
+    { "lat": 42.8569398, "lon": -2.6725770 },
+    { "lat": 42.8569409, "lon": -2.6724787 },
+    { "lat": 42.8569503, "lon": -2.6723657 },
+    { "lat": 42.8569662, "lon": -2.6722817 },
     { "lat": 42.8569847, "lon": -2.6721835 },
-    { "lat": 42.8570971, "lon": -2.6718895 },
+    { "lat": 42.8570986, "lon": -2.6718929 },
     { "lat": 42.8571338, "lon": -2.6718030 },
     { "lat": 42.8573451, "lon": -2.6712638 }
   ],
@@ -70161,6 +70127,7 @@
     "bicycle": "yes",
     "cycleway:left": "lane",
     "cycleway:left:oneway": "-1",
+    "cycleway:right": "shared_lane",
     "foot": "yes",
     "highway": "living_street",
     "maxspeed": "20",
@@ -70652,9 +70619,9 @@
   ],
   "tags": {
     "highway": "pedestrian",
-    "name": "Paz Díaz de Espada kalea",
-    "name:es": "Calle Paz Díaz de Espada",
-    "name:eu": "Paz Díaz de Espada kalea",
+    "name": "Carlos Saez de Tejada margolariaren kalea",
+    "name:es": "Calle Pintor Carlos Sáez de Tejada",
+    "name:eu": "Carlos Saez de Tejada margolariaren kalea",
     "official_name": "Carlos Saez de Tejada margolariaren kalea / Calle Pintor Carlos Sáez de Tejada"
   }
 },
@@ -71824,23 +71791,23 @@
   "id": 419401788,
   "bounds": {
     "minlat": 42.8496405,
-    "minlon": -2.6729816,
-    "maxlat": 42.8496661,
+    "minlon": -2.6729808,
+    "maxlat": 42.8496655,
     "maxlon": -2.6725210
   },
   "geometry": [
     { "lat": 42.8496405, "lon": -2.6725210 },
-    { "lat": 42.8496661, "lon": -2.6729816 }
+    { "lat": 42.8496655, "lon": -2.6729808 }
   ],
   "tags": {
-    "access": "permit",
+    "access": "destination",
     "foot": "yes",
     "highway": "living_street",
     "maxspeed": "20",
     "maxspeed:type": "ES:living_street",
-    "name": "Herri-A Diskideen Kalea",
-    "name:es": "Calle de los Amigos del País",
-    "name:eu": "Herri-A Diskideen Kalea",
+    "name": "Euskal Herriaren adiskideen elkartearen kalea",
+    "name:es": "Calle Sociedad Bascongada de los Amigos del País",
+    "name:eu": "Euskal Herriaren adiskideen elkartearen kalea",
     "official_name": "Euskal Herriaren adiskideen elkartearen kalea / Calle Sociedad Bascongada de los Amigos del País",
     "oneway": "yes",
     "surface": "paving_stones"
@@ -71861,6 +71828,7 @@
     { "lat": 42.8471049, "lon": -2.6725837 }
   ],
   "tags": {
+    "embankment": "yes",
     "highway": "footway",
     "level": "1",
     "name": "Arkupeko ibilbidea",
@@ -72146,7 +72114,7 @@
     "cycleway:right": "shared_lane",
     "highway": "living_street",
     "maxspeed": "20",
-    "name": "Calle Sancho el Sabio kalea",
+    "name": "Antso Jakitunaren kalea",
     "name:es": "Calle Sancho el Sabio",
     "name:eu": "Antso Jakitunaren kalea",
     "official_name": "Antso Jakitunaren kalea / Calle Sancho el Sabio",
@@ -72317,11 +72285,11 @@
   "bounds": {
     "minlat": 42.8485413,
     "minlon": -2.6729902,
-    "maxlat": 42.8496661,
+    "maxlat": 42.8496655,
     "maxlon": -2.6728658
   },
   "geometry": [
-    { "lat": 42.8496661, "lon": -2.6729816 },
+    { "lat": 42.8496655, "lon": -2.6729808 },
     { "lat": 42.8495200, "lon": -2.6729902 },
     { "lat": 42.8495053, "lon": -2.6729887 },
     { "lat": 42.8492997, "lon": -2.6729687 },
@@ -72336,7 +72304,6 @@
     "access": "destination",
     "foot": "yes",
     "highway": "living_street",
-    "lit": "yes",
     "maxspeed": "20",
     "maxspeed:type": "ES:living_street",
     "name": "Frai Zacarias Martinez kalea",
@@ -72986,7 +72953,6 @@
     { "lat": 42.8740872, "lon": -2.6460594 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "tertiary",
     "junction": "roundabout",
     "name": "Bergarako atea",
@@ -73035,15 +73001,19 @@
   "type": "way",
   "id": 452845095,
   "bounds": {
-    "minlat": 42.8603656,
-    "minlon": -2.6727531,
+    "minlat": 42.8598700,
+    "minlon": -2.6728816,
     "maxlat": 42.8612250,
     "maxlon": -2.6724554
   },
   "geometry": [
     { "lat": 42.8612250, "lon": -2.6724554 },
     { "lat": 42.8610084, "lon": -2.6725308 },
-    { "lat": 42.8603656, "lon": -2.6727531 }
+    { "lat": 42.8603656, "lon": -2.6727531 },
+    { "lat": 42.8600325, "lon": -2.6728697 },
+    { "lat": 42.8599910, "lon": -2.6728816 },
+    { "lat": 42.8599549, "lon": -2.6728772 },
+    { "lat": 42.8598700, "lon": -2.6728383 }
   ],
   "tags": {
     "highway": "residential",
@@ -73120,7 +73090,6 @@
   "tags": {
     "highway": "footway",
     "name": "Calle de San José",
-    "name:etymology:wikidata": "Q128267",
     "surface": "paving_stones"
   }
 },
@@ -73254,6 +73223,7 @@
     { "lat": 42.8470537, "lon": -2.6725580 }
   ],
   "tags": {
+    "embankment": "yes",
     "highway": "footway",
     "level": "1",
     "name": "Arkupeko ibilbidea",
@@ -75690,7 +75660,6 @@
   },
   "geometry": [
     { "lat": 42.8544105, "lon": -2.6510163 },
-    { "lat": 42.8543924, "lon": -2.6509138 },
     { "lat": 42.8543796, "lon": -2.6508417 },
     { "lat": 42.8543584, "lon": -2.6507260 },
     { "lat": 42.8541543, "lon": -2.6496114 }
@@ -76642,8 +76611,7 @@
     "name:eu": "Jesus Guridi kalea",
     "official_name": "Jesus Guridi kalea / Calle Jesús Guridi",
     "oneway": "yes",
-    "oneway:bicycle": "no",
-    "sidewalk:both": "yes"
+    "oneway:bicycle": "no"
   }
 },
 {
@@ -77832,6 +77800,7 @@
     { "lat": 42.8454794, "lon": -2.6674501 }
   ],
   "tags": {
+    "cycleway": "shared_lane",
     "highway": "living_street",
     "lanes": "1",
     "maxspeed": "20",
@@ -78363,9 +78332,9 @@
     "highway": "living_street",
     "maxspeed": "20",
     "maxspeed:type": "ES:living_street",
-    "name": "Eskola kalea",
-    "name:es": "Calle las Escuelas",
-    "name:eu": "Eskola kalea",
+    "name": "Etxauri plaza",
+    "name:es": "Plaza Etxauri",
+    "name:eu": "Etxauri plaza",
     "official_name": "Etxauri plaza / Plaza Etxauri",
     "oneway": "yes",
     "surface": "sett",
@@ -78798,18 +78767,17 @@
   "id": 542993502,
   "bounds": {
     "minlat": 42.8684057,
-    "minlon": -2.6826741,
-    "maxlat": 42.8685119,
+    "minlon": -2.6826795,
+    "maxlat": 42.8685316,
     "maxlon": -2.6826327
   },
   "geometry": [
-    { "lat": 42.8685119, "lon": -2.6826741 },
+    { "lat": 42.8685316, "lon": -2.6826795 },
     { "lat": 42.8684440, "lon": -2.6826487 },
     { "lat": 42.8684057, "lon": -2.6826327 }
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "lanes": "1",
     "name": "Luis Olariaga kalea",
     "name:es": "Calle Luis Olariaga",
@@ -78825,13 +78793,13 @@
   "bounds": {
     "minlat": 42.8683343,
     "minlon": -2.6829116,
-    "maxlat": 42.8685119,
-    "maxlon": -2.6826741
+    "maxlat": 42.8685316,
+    "maxlon": -2.6826795
   },
   "geometry": [
-    { "lat": 42.8685119, "lon": -2.6826741 },
-    { "lat": 42.8684905, "lon": -2.6827118 },
-    { "lat": 42.8684755, "lon": -2.6827378 },
+    { "lat": 42.8685316, "lon": -2.6826795 },
+    { "lat": 42.8685136, "lon": -2.6827051 },
+    { "lat": 42.8684907, "lon": -2.6827318 },
     { "lat": 42.8684464, "lon": -2.6827745 },
     { "lat": 42.8684010, "lon": -2.6828179 },
     { "lat": 42.8683343, "lon": -2.6829116 }
@@ -80651,13 +80619,13 @@
   "type": "way",
   "id": 590293232,
   "bounds": {
-    "minlat": 42.8506421,
+    "minlat": 42.8506274,
     "minlon": -2.6846557,
     "maxlat": 42.8519191,
     "maxlon": -2.6843049
   },
   "geometry": [
-    { "lat": 42.8506421, "lon": -2.6846030 },
+    { "lat": 42.8506274, "lon": -2.6845740 },
     { "lat": 42.8507071, "lon": -2.6846347 },
     { "lat": 42.8507314, "lon": -2.6846483 },
     { "lat": 42.8507574, "lon": -2.6846557 },
@@ -80815,7 +80783,6 @@
   "tags": {
     "highway": "pedestrian",
     "name": "Paseo de la música",
-    "name:etymology:wikidata": "Q638",
     "surface": "paving_stones"
   }
 },
@@ -82857,8 +82824,7 @@
     "name:es": "Calle la Paz",
     "name:eu": "Bake kalea",
     "official_name": "Bake kalea / Calle la Paz",
-    "oneway": "yes",
-    "surface": "asphalt"
+    "oneway": "yes"
   }
 },
 {
@@ -83516,7 +83482,6 @@
     { "lat": 42.8904344, "lon": -2.6401165 }
   ],
   "tags": {
-    "cycleway:both": "no",
     "highway": "tertiary",
     "lane_markings": "yes",
     "lanes": "2",
@@ -83570,7 +83535,7 @@
     { "lat": 42.8446234, "lon": -2.6663922 }
   ],
   "tags": {
-    "cycleway": "opposite_lane",
+    "cycleway": "lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Urriaren Hamabiaren kalea",
@@ -84509,7 +84474,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "lit": "yes",
     "name": "Kristo kalea",
     "name:es": "Calle el Cristo",
     "name:eu": "Kristo kalea",
@@ -84719,11 +84683,10 @@
   },
   "geometry": [
     { "lat": 42.8471754, "lon": -2.6709280 },
-    { "lat": 42.8471643, "lon": -2.6709576 },
-    { "lat": 42.8471501, "lon": -2.6709844 },
-    { "lat": 42.8471234, "lon": -2.6710183 },
-    { "lat": 42.8470875, "lon": -2.6710371 },
-    { "lat": 42.8468986, "lon": -2.6710695 },
+    { "lat": 42.8471617, "lon": -2.6709576 },
+    { "lat": 42.8471465, "lon": -2.6709794 },
+    { "lat": 42.8471187, "lon": -2.6710148 },
+    { "lat": 42.8470911, "lon": -2.6710277 },
     { "lat": 42.8468385, "lon": -2.6710696 }
   ],
   "tags": {
@@ -85100,7 +85063,6 @@
     { "lat": 42.8510076, "lon": -2.6869819 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "foot": "no",
     "highway": "primary",
     "lanes": "2",
@@ -85118,16 +85080,15 @@
   "id": 729674311,
   "bounds": {
     "minlat": 42.8505450,
-    "minlon": -2.6846030,
-    "maxlat": 42.8506421,
+    "minlon": -2.6845740,
+    "maxlat": 42.8506274,
     "maxlon": -2.6839366
   },
   "geometry": [
     { "lat": 42.8505450, "lon": -2.6839366 },
     { "lat": 42.8506241, "lon": -2.6844877 },
-    { "lat": 42.8506295, "lon": -2.6845242 },
-    { "lat": 42.8506397, "lon": -2.6845882 },
-    { "lat": 42.8506421, "lon": -2.6846030 }
+    { "lat": 42.8506254, "lon": -2.6845264 },
+    { "lat": 42.8506274, "lon": -2.6845740 }
   ],
   "tags": {
     "foot": "no",
@@ -85159,7 +85120,6 @@
     { "lat": 42.8501200, "lon": -2.6811435 },
     { "lat": 42.8501311, "lon": -2.6812255 },
     { "lat": 42.8502146, "lon": -2.6818059 },
-    { "lat": 42.8502196, "lon": -2.6818405 },
     { "lat": 42.8502558, "lon": -2.6820918 },
     { "lat": 42.8503412, "lon": -2.6826285 },
     { "lat": 42.8503463, "lon": -2.6826607 },
@@ -85674,7 +85634,6 @@
     { "lat": 42.8546057, "lon": -2.6760192 }
   ],
   "tags": {
-    "cycleway:right": "no",
     "highway": "primary",
     "lanes": "3",
     "lit": "no",
@@ -87060,8 +87019,6 @@
     { "lat": 42.8563382, "lon": -2.6805614 }
   ],
   "tags": {
-    "cycleway:right": "lane",
-    "cycleway:right:oneway": "no",
     "highway": "primary",
     "lanes": "2",
     "lit": "yes",
@@ -87072,7 +87029,6 @@
     "name:eu": "Honduras kalea",
     "official_name": "Honduras kalea / Calle Honduras",
     "oneway": "yes",
-    "oneway:bicycle": "no",
     "sidewalk": "both",
     "surface": "asphalt"
   }
@@ -87809,7 +87765,6 @@
     "bus:lanes": "yes|yes|yes|designated",
     "highway": "primary",
     "lanes": "4",
-    "lanes:bus": "1",
     "lit": "yes",
     "maxspeed": "50",
     "maxspeed:type": "ES:urban",
@@ -89753,7 +89708,6 @@
   ],
   "tags": {
     "highway": "residential",
-    "junction": "circular",
     "lanes": "1",
     "name": "Luis Olariaga kalea",
     "name:es": "Calle Luis Olariaga",
@@ -90731,11 +90685,11 @@
   "bounds": {
     "minlat": 42.8491845,
     "minlon": -2.6890186,
-    "maxlat": 42.8493283,
-    "maxlon": -2.6889189
+    "maxlat": 42.8493354,
+    "maxlon": -2.6889304
   },
   "geometry": [
-    { "lat": 42.8493283, "lon": -2.6889189 },
+    { "lat": 42.8493354, "lon": -2.6889304 },
     { "lat": 42.8492922, "lon": -2.6889420 },
     { "lat": 42.8492577, "lon": -2.6889602 },
     { "lat": 42.8492280, "lon": -2.6889796 },
@@ -91027,13 +90981,13 @@
   "id": 964049058,
   "bounds": {
     "minlat": 42.8416022,
-    "minlon": -2.6565931,
-    "maxlat": 42.8416701,
+    "minlon": -2.6565971,
+    "maxlat": 42.8416696,
     "maxlon": -2.6565822
   },
   "geometry": [
     { "lat": 42.8416022, "lon": -2.6565822 },
-    { "lat": 42.8416701, "lon": -2.6565931 }
+    { "lat": 42.8416696, "lon": -2.6565971 }
   ],
   "tags": {
     "highway": "residential",
@@ -96413,6 +96367,7 @@
     { "lat": 42.8440521, "lon": -2.6677533 }
   ],
   "tags": {
+    "cycleway": "shared_lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Santa Barbara plaza",
@@ -96437,6 +96392,7 @@
   ],
   "tags": {
     "covered": "yes",
+    "cycleway": "shared_lane",
     "highway": "living_street",
     "maxspeed": "20",
     "name": "Santa Barbara plaza",
@@ -98775,345 +98731,6 @@
     "name:eu": "Julian Arrese kalea",
     "official_name": "Julian Arrese kalea / Calle Julián de Arrese",
     "oneway": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 1548289778,
-  "bounds": {
-    "minlat": 42.8456319,
-    "minlon": -2.6833958,
-    "maxlat": 42.8456414,
-    "maxlon": -2.6833304
-  },
-  "geometry": [
-    { "lat": 42.8456414, "lon": -2.6833958 },
-    { "lat": 42.8456365, "lon": -2.6833637 },
-    { "lat": 42.8456319, "lon": -2.6833304 }
-  ],
-  "tags": {
-    "highway": "footway",
-    "name": "Gerardo Armesto plaza",
-    "name:es": "Plaza Gerardo Armesto",
-    "name:eu": "Gerardo Armesto plaza",
-    "official_name": "Gerardo Armesto plaza / Plaza Gerardo Armesto",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1548289779,
-  "bounds": {
-    "minlat": 42.8454927,
-    "minlon": -2.6833304,
-    "maxlat": 42.8456319,
-    "maxlon": -2.6824090
-  },
-  "geometry": [
-    { "lat": 42.8456319, "lon": -2.6833304 },
-    { "lat": 42.8456188, "lon": -2.6832348 },
-    { "lat": 42.8455803, "lon": -2.6829847 },
-    { "lat": 42.8455480, "lon": -2.6827636 },
-    { "lat": 42.8454927, "lon": -2.6824090 }
-  ],
-  "tags": {
-    "highway": "footway",
-    "name": "Gerardo Armesto plaza",
-    "name:es": "Plaza Gerardo Armesto",
-    "name:eu": "Gerardo Armesto plaza",
-    "official_name": "Gerardo Armesto plaza / Plaza Gerardo Armesto",
-    "surface": "paving_stones"
-  }
-},
-{
-  "type": "way",
-  "id": 1549823785,
-  "bounds": {
-    "minlat": 42.8431148,
-    "minlon": -2.6840683,
-    "maxlat": 42.8445110,
-    "maxlon": -2.6836915
-  },
-  "geometry": [
-    { "lat": 42.8445110, "lon": -2.6836915 },
-    { "lat": 42.8444223, "lon": -2.6837086 },
-    { "lat": 42.8443636, "lon": -2.6837235 },
-    { "lat": 42.8437356, "lon": -2.6838898 },
-    { "lat": 42.8431808, "lon": -2.6840472 },
-    { "lat": 42.8431148, "lon": -2.6840683 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "maxspeed": "50",
-    "name": "Abendaño kalea",
-    "name:es": "Calle Abendaño",
-    "name:eu": "Abendaño kalea",
-    "official_name": "Abendaño kalea / Calle Abendaño",
-    "oneway": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 1567262140,
-  "bounds": {
-    "minlat": 42.8477089,
-    "minlon": -2.6827678,
-    "maxlat": 42.8501884,
-    "maxlon": -2.6820801
-  },
-  "geometry": [
-    { "lat": 42.8477089, "lon": -2.6827678 },
-    { "lat": 42.8501884, "lon": -2.6820801 }
-  ],
-  "tags": {
-    "cycleway:left": "shared_lane",
-    "cycleway:right": "lane",
-    "foot": "no",
-    "highway": "residential",
-    "lanes": "2",
-    "lit": "yes",
-    "maxspeed": "50",
-    "maxspeed:type": "sign",
-    "name": "Tomas Alfaro kalea",
-    "name:es": "Calle Tomás Alfaro",
-    "name:eu": "Tomas Alfaro kalea",
-    "official_name": "Tomas Alfaro kalea / Calle Tomás Alfaro",
-    "oneway": "yes",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1567262141,
-  "bounds": {
-    "minlat": 42.8501884,
-    "minlon": -2.6820918,
-    "maxlat": 42.8502558,
-    "maxlon": -2.6820789
-  },
-  "geometry": [
-    { "lat": 42.8501884, "lon": -2.6820801 },
-    { "lat": 42.8502200, "lon": -2.6820789 },
-    { "lat": 42.8502558, "lon": -2.6820918 }
-  ],
-  "tags": {
-    "foot": "no",
-    "highway": "residential",
-    "lanes": "2",
-    "lit": "yes",
-    "maxspeed": "50",
-    "maxspeed:type": "sign",
-    "name": "Tomas Alfaro kalea",
-    "name:es": "Calle Tomás Alfaro",
-    "name:eu": "Tomas Alfaro kalea",
-    "official_name": "Tomas Alfaro kalea / Calle Tomás Alfaro",
-    "oneway": "yes",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1578427248,
-  "bounds": {
-    "minlat": 42.8594871,
-    "minlon": -2.6704922,
-    "maxlat": 42.8596049,
-    "maxlon": -2.6698180
-  },
-  "geometry": [
-    { "lat": 42.8594871, "lon": -2.6698180 },
-    { "lat": 42.8594971, "lon": -2.6699056 },
-    { "lat": 42.8595070, "lon": -2.6699597 },
-    { "lat": 42.8596049, "lon": -2.6704922 }
-  ],
-  "tags": {
-    "highway": "pedestrian",
-    "name": "Barazar mendatearen kalea",
-    "name:es": "Calle Puerto de Barázar",
-    "name:eu": "Barazar mendatearen kalea",
-    "official_name": "Barazar mendatearen kalea / Calle Puerto de Barázar",
-    "oneway": "no",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1578427250,
-  "bounds": {
-    "minlat": 42.8569079,
-    "minlon": -2.6672150,
-    "maxlat": 42.8575611,
-    "maxlon": -2.6667757
-  },
-  "geometry": [
-    { "lat": 42.8569079, "lon": -2.6672150 },
-    { "lat": 42.8575268, "lon": -2.6667963 },
-    { "lat": 42.8575611, "lon": -2.6667757 }
-  ],
-  "tags": {
-    "cycleway:right": "lane",
-    "highway": "residential",
-    "name": "Amurrio kalea",
-    "name:es": "Calle Amurrio",
-    "name:eu": "Amurrio kalea",
-    "official_name": "Amurrio kalea / Calle Amurrio",
-    "oneway": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 1578427251,
-  "bounds": {
-    "minlat": 42.8570195,
-    "minlon": -2.6732452,
-    "maxlat": 42.8572348,
-    "maxlon": -2.6727482
-  },
-  "geometry": [
-    { "lat": 42.8570195, "lon": -2.6727482 },
-    { "lat": 42.8570904, "lon": -2.6729271 },
-    { "lat": 42.8571985, "lon": -2.6731746 },
-    { "lat": 42.8572107, "lon": -2.6732032 },
-    { "lat": 42.8572348, "lon": -2.6732452 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "name": "Gasteizko Taldearen kalea",
-    "name:es": "Calle Cuadrilla de Vitoria",
-    "name:eu": "Gasteizko Taldearen kalea",
-    "official_name": "Gasteizko Taldearen kalea / Calle Cuadrilla de Vitoria",
-    "oneway": "yes",
-    "sidewalk": "right",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1578427253,
-  "bounds": {
-    "minlat": 42.8569374,
-    "minlon": -2.6726626,
-    "maxlat": 42.8569623,
-    "maxlon": -2.6722782
-  },
-  "geometry": [
-    { "lat": 42.8569374, "lon": -2.6726626 },
-    { "lat": 42.8569398, "lon": -2.6725770 },
-    { "lat": 42.8569409, "lon": -2.6724787 },
-    { "lat": 42.8569503, "lon": -2.6723657 },
-    { "lat": 42.8569623, "lon": -2.6722782 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "name": "Gasteizko Taldearen kalea",
-    "name:es": "Calle Cuadrilla de Vitoria",
-    "name:eu": "Gasteizko Taldearen kalea",
-    "official_name": "Gasteizko Taldearen kalea / Calle Cuadrilla de Vitoria",
-    "oneway": "yes",
-    "sidewalk": "right",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1580069992,
-  "bounds": {
-    "minlat": 42.8595040,
-    "minlon": -2.6708546,
-    "maxlat": 42.8596182,
-    "maxlon": -2.6704922
-  },
-  "geometry": [
-    { "lat": 42.8595040, "lon": -2.6708546 },
-    { "lat": 42.8595151, "lon": -2.6708004 },
-    { "lat": 42.8596102, "lon": -2.6706100 },
-    { "lat": 42.8596182, "lon": -2.6705643 },
-    { "lat": 42.8596049, "lon": -2.6704922 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "name": "Barazar mendatearen kalea",
-    "name:es": "Calle Puerto de Barázar",
-    "name:eu": "Barazar mendatearen kalea",
-    "official_name": "Barazar mendatearen kalea / Calle Puerto de Barázar",
-    "oneway": "yes",
-    "sidewalk": "both",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1580070625,
-  "bounds": {
-    "minlat": 42.8598700,
-    "minlon": -2.6728816,
-    "maxlat": 42.8603656,
-    "maxlon": -2.6727531
-  },
-  "geometry": [
-    { "lat": 42.8603656, "lon": -2.6727531 },
-    { "lat": 42.8600325, "lon": -2.6728697 },
-    { "lat": 42.8599910, "lon": -2.6728816 },
-    { "lat": 42.8599549, "lon": -2.6728772 },
-    { "lat": 42.8598700, "lon": -2.6728383 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "name": "Azazeta mendatearen kalea",
-    "name:es": "Calle Puerto de Azáceta",
-    "name:eu": "Azazeta mendatearen kalea",
-    "official_name": "Azazeta mendatearen kalea / Calle Puerto de Azáceta",
-    "oneway": "no",
-    "sidewalk": "both"
-  }
-},
-{
-  "type": "way",
-  "id": 1580070626,
-  "bounds": {
-    "minlat": 42.8596049,
-    "minlon": -2.6704922,
-    "maxlat": 42.8597545,
-    "maxlon": -2.6704476
-  },
-  "geometry": [
-    { "lat": 42.8596049, "lon": -2.6704922 },
-    { "lat": 42.8597545, "lon": -2.6704476 }
-  ],
-  "tags": {
-    "highway": "residential",
-    "name": "Barazar mendatearen kalea",
-    "name:es": "Calle Puerto de Barázar",
-    "name:eu": "Barazar mendatearen kalea",
-    "official_name": "Barazar mendatearen kalea / Calle Puerto de Barázar",
-    "oneway": "no",
-    "sidewalk": "both",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 1584391107,
-  "bounds": {
-    "minlat": 42.8446234,
-    "minlon": -2.6663922,
-    "maxlat": 42.8452293,
-    "maxlon": -2.6662319
-  },
-  "geometry": [
-    { "lat": 42.8446234, "lon": -2.6663922 },
-    { "lat": 42.8447018, "lon": -2.6663715 },
-    { "lat": 42.8452293, "lon": -2.6662319 }
-  ],
-  "tags": {
-    "highway": "living_street",
-    "maxspeed": "20",
-    "name": "Santa Barbara plaza",
-    "name:es": "Plaza de Santa Bárbara",
-    "name:eu": "Santa Barbara plaza",
-    "official_name": "Santa Barbara plaza / Plaza de Santa Bárbara",
-    "oneway": "yes",
-    "surface": "asphalt"
   }
 }
 
