@@ -84,9 +84,9 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
   aside{position:fixed;left:0;right:0;bottom:0;max-height:58vh;gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px 22px 0 0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);overflow-y:auto;transition:max-height .25s}
   aside>*{flex:none!important}
   aside .card{background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-  .grab{display:block;position:sticky;top:0;z-index:2;width:100%;padding:10px 0 6px;border:0;background:#161718;color:var(--mute);font:500 12px Inter,sans-serif;cursor:pointer}
-  .grab::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:#45484c;margin:0 auto 6px}
-  aside.min{max-height:50px;overflow:hidden}
+  .grab{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:2;width:100%;height:60px;padding:0 14px 0 18px;border:0;background:#161718;color:var(--tx);font:600 14px Inter,sans-serif;cursor:pointer}
+  .grab b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font:400 26px/1 Inter,sans-serif}
+  aside.min{max-height:60px;overflow:hidden}
   .head{padding:4px 14px 12px}.lst{overflow:visible}#list{overflow:visible}
   .leaflet-popup-content{width:min(300px,calc(100vw - 80px))!important;max-height:calc(100svh - 300px);overflow-y:auto}
   .pp img{max-height:160px}
@@ -98,7 +98,7 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
 <body>
 <header class="banner"><h1>LUIren BIZIKLETAK — Buzon Ziudadano</h1><img src="cabecera.png" alt="LUIren BIZIKLETAK · bilatu, askatu, erabili · Buzon Ziudadano · asteartero 21:00etan Hala Bedi irratian"></header>
 <aside id="sh">
-  <button class="grab" id="bS" aria-expanded="true">Abisuen zerrenda</button>
+  <button class="grab" id="bS" aria-expanded="true"><span>Abisuen zerrenda</span><b aria-hidden="true">−</b></button>
   <div class="card head">
     <p class="intro">L.U.I.-k Herritarren Postontzian salatutako bizikleta abandonatuak, kalez kale eta argazkiekin. 2026/09/21 – 2026/11/30.</p>
     <div class="stats"><div><b id="sP">0</b>abisu</div><div><b id="sF">0</b>argazki</div><div><b id="sU">0</b>puntu</div></div>
@@ -207,8 +207,9 @@ if (all.length) map.fitBounds(L.latLngBounds(all.map(m => m.getLatLng())).pad(.0
 
 const list = document.getElementById('list');
 // mugikorrean: zerrenda behetik igotzen den panela da; abisu bat irekitzean jaisten da
-function sheet(on){ sh.classList.toggle('min', !on); bS.setAttribute('aria-expanded', on); bS.textContent = on ? 'Abisuen zerrenda' : 'Abisuen zerrenda ↑'; if (on) sh.scrollTop = 0; }
+function sheet(on){ sh.classList.toggle('min', !on); bS.setAttribute('aria-expanded', on); bS.lastChild.textContent = on ? '−' : '+'; if (on) sh.scrollTop = 0; }
 bS.onclick = () => sheet(sh.classList.contains('min'));
+if (MOB.matches) sheet(false);  // mugikorrean, hasieran bilduta
 list.addEventListener('click', e => { const it = e.target.closest('.it'); if (it) open(+it.dataset.i); });
 list.addEventListener('keydown', e => { const it = e.target.closest('.it'); if (it && e.key==='Enter') open(+it.dataset.i); });
 document.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { month = b.dataset.m; document.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x===b)); render(); });
