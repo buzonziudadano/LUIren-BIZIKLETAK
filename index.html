@@ -11,21 +11,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&display=swap" rel="stylesheet">
 <style>
 /* Buzon Ziudadano estetika: paper krema, tinta beltz higatua, makinaz idatzitako testua, boto-paper gorria */
-:root{--paper:#efeadd;--paper2:#e6e0cf;--ink:#161412;--red:#d63a2a;--mute:#5d574d}
+:root{--paper:#e7e2d3;--paper2:#ddd6c3;--ink:#161412;--red:#d63a2a;--mute:#5d574d}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{font:15px/1.5 'Special Elite','Courier New',monospace;color:var(--ink);background:var(--paper);display:grid;grid-template-columns:420px 1fr;overflow:hidden}
+body{font:15px/1.5 'Special Elite','Courier New',monospace;color:var(--ink);background:var(--paper);display:grid;grid-template-columns:420px 1fr;grid-template-rows:auto minmax(0,1fr);height:100vh;overflow:hidden}
+.banner{grid-column:1/-1;border-bottom:4px solid var(--ink);padding:10px max(2vw,12px) 8px;background:var(--paper)}
+.banner img{display:block;height:clamp(96px,19vh,200px);width:auto;max-width:100%;object-fit:contain}
+.banner h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.35;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-aside{display:flex;flex-direction:column;height:100vh;border-right:4px solid var(--ink);background:var(--paper)}
-header{padding:18px 18px 14px;border-bottom:4px solid var(--ink);display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center}
-header img{width:96px;height:96px;object-fit:cover;mix-blend-mode:multiply;filter:contrast(1.1)}
-.top{font-size:13px;letter-spacing:.04em;text-align:right;margin:0}
-h1{font:400 50px/.92 Anton,Impact,sans-serif;margin:2px 0 4px;filter:url(#rough);letter-spacing:.005em}
-h1 small{display:block;font-size:34px;text-transform:uppercase}
-.bot{font-size:12px;letter-spacing:.32em;text-align:center;margin:0}
-.intro{grid-column:1/-1;margin:6px 0 0;font-size:14px}
-.stats{grid-column:1/-1;display:flex;gap:0;border:3px solid var(--ink);margin-top:6px}
+aside{display:flex;flex-direction:column;min-height:0;border-right:4px solid var(--ink);background:var(--paper)}
+.head{padding:14px 18px;border-bottom:4px solid var(--ink)}
+.intro{margin:0 0 10px;font-size:14px}
+.stats{display:flex;border:3px solid var(--ink)}
 .stats div{flex:1;padding:6px 8px;font-size:12px;border-right:3px solid var(--ink)}.stats div:last-child{border:0}
 .stats b{display:block;font:400 30px/1 Anton,sans-serif;filter:url(#rough)}
 .stats div:first-child b{color:var(--red)}
@@ -49,7 +47,7 @@ h1 small{display:block;font-size:34px;text-transform:uppercase}
 .tools button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--paper)}
 .legend{font-size:12px;padding:0 18px 10px;color:var(--mute)}
 .sw{display:inline-block;width:11px;height:14px;border:2px solid var(--ink);vertical-align:-2px;margin:0 3px 0 6px}
-#map{height:100vh;background:var(--paper2)}
+#map{height:100%;min-height:0;background:var(--paper2)}
 .leaflet-tile-pane{filter:grayscale(1) sepia(.28) contrast(1.08) brightness(1.03)}
 .leaflet-container{font-family:'Special Elite',monospace}
 .leaflet-popup-content-wrapper{background:var(--paper);border:3px solid var(--ink);border-radius:0;box-shadow:6px 6px 0 var(--ink)}
@@ -68,23 +66,18 @@ h1 small{display:block;font-size:34px;text-transform:uppercase}
 #lb{position:fixed;inset:0;background:#161412ee;display:none;place-items:center;z-index:9999;cursor:zoom-out}
 #lb img{max-width:94vw;max-height:90vh;border:4px solid var(--paper)}
 #lb.on{display:grid}
-@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:48vh 1fr;overflow:auto;height:auto}#map{height:48vh;order:-1;border-bottom:4px solid var(--ink)}aside{height:auto;border-right:0}#list{overflow:visible}h1{font-size:40px}}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:auto 52vh auto;overflow:auto;height:auto}.banner img{height:auto;width:100%}#map{height:52vh;border-bottom:4px solid var(--ink)}aside{border-right:0;order:3}#list{overflow:visible}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<header class="banner"><h1>LUIren BIZIKLETAK — Buzon Ziudadano</h1><img src="cabecera.jpg" alt="LUIren BIZIKLETAK · Buzon Ziudadano · asteartero 21:00etan Hala Bedi irratian"></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="2.2"/></filter></svg>
 <aside>
-  <header>
-    <img src="logo-buzon-ziudadano.png" alt="Buzon Ziudadano">
-    <div>
-      <p class="top">2026/09/21 – 2026/11/30</p>
-      <h1>LUIren<small>bizikletak</small></h1>
-      <p class="bot">BUZON ZIUDADANO</p>
-    </div>
-    <p class="intro">L.U.I.-k Herritarren Postontzian salatutako bizikleta abandonatuak, kalez kale eta argazkiekin.</p>
+  <div class="head">
+    <p class="intro">L.U.I.-k Herritarren Postontzian salatutako bizikleta abandonatuak, kalez kale eta argazkiekin. 2026/09/21 – 2026/11/30.</p>
     <div class="stats"><div><b id="sP">0</b>abisu</div><div><b id="sF">0</b>argazki</div><div><b id="sU">0</b>puntu</div></div>
-  </header>
+  </div>
   <div class="ctl">
     <input type="search" id="q" placeholder="Bilatu kalea, izenburua…" aria-label="Bilatu">
     <button class="chip" data-m="all" aria-pressed="true">Denak</button>
