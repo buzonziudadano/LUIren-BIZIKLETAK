@@ -5,6 +5,11 @@ from pathlib import Path
 
 BASE = "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verAdjunto&claveComentario={}&archivoExtension=jpg&idBuzon=1"
 HDR = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/125 Safari/537.36", "Accept-Language": "es-ES,es;q=0.9"}
+def reducir(p):  # web-erako: 1400 px gehienez, metadatu gabe
+    from PIL import Image, ImageOps
+    im = ImageOps.exif_transpose(Image.open(p)).convert("RGB"); im.thumbnail((1400, 1400))
+    im.save(p, "JPEG", quality=80, optimize=True, progressive=True)
+
 OUT = Path("fotos"); OUT.mkdir(exist_ok=True)
 avisos = json.load(open("data/avisos.json", encoding="utf-8"))
 estado = {}
@@ -19,7 +24,7 @@ for a in avisos:
             r = op.open(urllib.request.Request(BASE.format(f), headers={**HDR, "Referer": a["url"]}), timeout=60)
             data, tipo = r.read(), r.headers.get("Content-Type", "")
             if data[:3] == b"\xff\xd8\xff" or "image" in tipo:
-                dest.write_bytes(data); estado[f] = "ok"
+                dest.write_bytes(data); reducir(dest); estado[f] = "ok"
             else:
                 estado[f] = f"no es imagen ({tipo}, {len(data)} bytes)"
         except Exception as e:
