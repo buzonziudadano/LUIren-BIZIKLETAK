@@ -1,0 +1,752 @@
+{
+ "Abendaño 42": {
+  "lat": 42.846398,
+  "lon": -2.682978,
+  "precision": "portal"
+ },
+ "Adriano VI | Pintor Vera Fajardo": {
+  "lat": 42.847789,
+  "lon": -2.683396,
+  "precision": "esquina"
+ },
+ "Aldabe 6": {
+  "lat": 42.850682,
+  "lon": -2.675297,
+  "precision": "portal"
+ },
+ "Andalucia 60": {
+  "lat": 42.854587,
+  "lon": -2.657976,
+  "precision": "portal"
+ },
+ "Andalucía 13 | Galicia": {
+  "lat": 42.849674,
+  "lon": -2.658592,
+  "precision": "portal"
+ },
+ "Arana 3": {
+  "lat": 42.850425,
+  "lon": -2.668047,
+  "precision": "portal"
+ },
+ "Arana 8": {
+  "lat": 42.850312,
+  "lon": -2.668306,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 17": {
+  "lat": 42.844502,
+  "lon": -2.682653,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 28 | Madre Vedruna": {
+  "lat": 42.845984,
+  "lon": -2.681864,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 42": {
+  "lat": 42.847037,
+  "lon": -2.681567,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 59": {
+  "lat": 42.84923,
+  "lon": -2.681552,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 70": {
+  "lat": 42.852017,
+  "lon": -2.680196,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 71": {
+  "lat": 42.850394,
+  "lon": -2.681269,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 76": {
+  "lat": 42.852623,
+  "lon": -2.68006,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 78": {
+  "lat": 42.852916,
+  "lon": -2.680011,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 82": {
+  "lat": 42.853552,
+  "lon": -2.67982,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 84": {
+  "lat": 42.853903,
+  "lon": -2.67977,
+  "precision": "portal"
+ },
+ "Avenida Gasteiz 90": {
+  "lat": 42.854628,
+  "lon": -2.679641,
+  "precision": "portal"
+ },
+ "Badaia 1": {
+  "lat": 42.850364,
+  "lon": -2.675419,
+  "precision": "portal"
+ },
+ "Badaia 18": {
+  "lat": 42.850843,
+  "lon": -2.677215,
+  "precision": "portal"
+ },
+ "Badaia 3": {
+  "lat": 42.850396,
+  "lon": -2.675612,
+  "precision": "portal"
+ },
+ "Basoa": {
+  "lat": 42.85522,
+  "lon": -2.679638,
+  "precision": "calle"
+ },
+ "Basoa 1": {
+  "lat": 42.854592,
+  "lon": -2.676854,
+  "precision": "portal"
+ },
+ "Basoa 14 | Plaza de la Constitución": {
+  "lat": 42.855065,
+  "lon": -2.67836,
+  "precision": "portal"
+ },
+ "Basoa 2": {
+  "lat": 42.854767,
+  "lon": -2.676749,
+  "precision": "portal"
+ },
+ "Basoa 5": {
+  "lat": 42.854683,
+  "lon": -2.677342,
+  "precision": "portal"
+ },
+ "Basoa 7": {
+  "lat": 42.854726,
+  "lon": -2.677573,
+  "precision": "portal"
+ },
+ "Basoa 8": {
+  "lat": 42.854916,
+  "lon": -2.677551,
+  "precision": "portal"
+ },
+ "Bastiturri 1": {
+  "lat": 42.8476,
+  "lon": -2.681496,
+  "precision": "calle"
+ },
+ "Bastiturri 2": {
+  "lat": 42.84829,
+  "lon": -2.680733,
+  "precision": "portal"
+ },
+ "Beato Tomás de Zumárraga | Siervas de Jesús": {
+  "lat": 42.849225,
+  "lon": -2.675354,
+  "precision": "esquina"
+ },
+ "Bruno Villarreal 14": {
+  "lat": 42.853968,
+  "lon": -2.678539,
+  "precision": "portal"
+ },
+ "Bruno Villarreal 5": {
+  "lat": 42.853628,
+  "lon": -2.677258,
+  "precision": "portal"
+ },
+ "Bruno Villarreal 5 | Beethoven": {
+  "lat": 42.85375,
+  "lon": -2.677393,
+  "precision": "esquina"
+ },
+ "Cantón de Anorbín 1": {
+  "lat": 42.849097,
+  "lon": -2.673879,
+  "precision": "portal"
+ },
+ "Cantón de San Francisco Javier 10": {
+  "lat": 42.848929,
+  "lon": -2.670001,
+  "precision": "portal"
+ },
+ "Cantón de San Francisco Javier 8": {
+  "lat": 42.848856,
+  "lon": -2.670323,
+  "precision": "portal"
+ },
+ "Cantón de San Roque | Herrería": {
+  "lat": 42.847455,
+  "lon": -2.672139,
+  "precision": "esquina"
+ },
+ "Cantón de la Soledad | Zapatería": {
+  "lat": 42.848382,
+  "lon": -2.674134,
+  "precision": "esquina"
+ },
+ "Cercas Bajas 4": {
+  "lat": 42.847808,
+  "lon": -2.676037,
+  "precision": "portal"
+ },
+ "Colegio San Prudencio": {
+  "lat": 42.848947,
+  "lon": -2.669716,
+  "precision": "portal"
+ },
+ "Coronación": {
+  "lat": 42.852962,
+  "lon": -2.67389,
+  "precision": "calle"
+ },
+ "Coronación 10": {
+  "lat": 42.85237,
+  "lon": -2.67603,
+  "precision": "portal"
+ },
+ "Coronación 14": {
+  "lat": 42.852582,
+  "lon": -2.675133,
+  "precision": "portal"
+ },
+ "Coronación 9": {
+  "lat": 42.85266,
+  "lon": -2.675751,
+  "precision": "portal"
+ },
+ "Cruz Blanca 2": {
+  "lat": 42.85233,
+  "lon": -2.677482,
+  "precision": "portal"
+ },
+ "Dato 11 | General Álava 7": {
+  "lat": 42.845192,
+  "lon": -2.672285,
+  "precision": "portal"
+ },
+ "Dato 38": {
+  "lat": 42.842886,
+  "lon": -2.672637,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 36": {
+  "lat": 42.852755,
+  "lon": -2.676983,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 41": {
+  "lat": 42.853978,
+  "lon": -2.676762,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 54": {
+  "lat": 42.854946,
+  "lon": -2.676244,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 6": {
+  "lat": 42.850139,
+  "lon": -2.67785,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 64": {
+  "lat": 42.855934,
+  "lon": -2.675913,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 65": {
+  "lat": 42.856344,
+  "lon": -2.676053,
+  "precision": "portal"
+ },
+ "Domingo Beltrán 65 | Perú": {
+  "lat": 42.856344,
+  "lon": -2.676053,
+  "precision": "portal"
+ },
+ "Fueros 17": {
+  "lat": 42.844658,
+  "lon": -2.66971,
+  "precision": "portal"
+ },
+ "Fueros 24": {
+  "lat": 42.842512,
+  "lon": -2.670305,
+  "precision": "portal"
+ },
+ "Galicia 10": {
+  "lat": 42.849459,
+  "lon": -2.659215,
+  "precision": "portal"
+ },
+ "Gorbea 16": {
+  "lat": 42.850149,
+  "lon": -2.679766,
+  "precision": "portal"
+ },
+ "Gorbea 20": {
+  "lat": 42.850409,
+  "lon": -2.679727,
+  "precision": "portal"
+ },
+ "Gorbea 24": {
+  "lat": 42.850643,
+  "lon": -2.679688,
+  "precision": "portal"
+ },
+ "Gorbea 26": {
+  "lat": 42.85075,
+  "lon": -2.67967,
+  "precision": "portal"
+ },
+ "Gorbea 30": {
+  "lat": 42.851016,
+  "lon": -2.679626,
+  "precision": "portal"
+ },
+ "Gorbea 31": {
+  "lat": 42.852903,
+  "lon": -2.679483,
+  "precision": "portal"
+ },
+ "Gorbea 32": {
+  "lat": 42.851352,
+  "lon": -2.67953,
+  "precision": "portal"
+ },
+ "Gorbea 35 | Navarro Villoslada": {
+  "lat": 42.853229,
+  "lon": -2.679412,
+  "precision": "portal"
+ },
+ "Gorbea 37": {
+  "lat": 42.85419,
+  "lon": -2.679183,
+  "precision": "portal"
+ },
+ "Gorbea 4": {
+  "lat": 42.848786,
+  "lon": -2.67997,
+  "precision": "portal"
+ },
+ "Gorbea 41": {
+  "lat": 42.854597,
+  "lon": -2.679097,
+  "precision": "portal"
+ },
+ "Gorbea 46": {
+  "lat": 42.8542,
+  "lon": -2.678902,
+  "precision": "portal"
+ },
+ "Gorbea 52": {
+  "lat": 42.854696,
+  "lon": -2.678794,
+  "precision": "portal"
+ },
+ "Gorbea 54": {
+  "lat": 42.854849,
+  "lon": -2.678761,
+  "precision": "portal"
+ },
+ "Hotel Ciudad de Vitoria": {
+  "lat": 42.84359,
+  "lon": -2.680237,
+  "precision": "calle"
+ },
+ "Julián de Apraiz 1 | Coronación": {
+  "lat": 42.853286,
+  "lon": -2.674173,
+  "precision": "portal"
+ },
+ "Lazkaray 2": {
+  "lat": 42.843719,
+  "lon": -2.680921,
+  "precision": "portal"
+ },
+ "Logroño 2": {
+  "lat": 42.849768,
+  "lon": -2.661516,
+  "precision": "portal"
+ },
+ "Londres | Avenida 8 de Marzo": {
+  "lat": 42.854849,
+  "lon": -2.654282,
+  "precision": "esquina"
+ },
+ "Los Herrán 31": {
+  "lat": 42.850056,
+  "lon": -2.666472,
+  "precision": "portal"
+ },
+ "Luis Heintz (colegio Marianistas)": {
+  "lat": 42.845166,
+  "lon": -2.679681,
+  "precision": "edificio"
+ },
+ "Magdalena | Vicente Goikoetxea": {
+  "lat": 42.845768,
+  "lon": -2.676582,
+  "precision": "esquina"
+ },
+ "Monseñor Estenaga 8": {
+  "lat": 42.851923,
+  "lon": -2.667511,
+  "precision": "portal"
+ },
+ "Nicaragua 4": {
+  "lat": 42.856067,
+  "lon": -2.677819,
+  "precision": "portal"
+ },
+ "Nicaragua 6": {
+  "lat": 42.856047,
+  "lon": -2.677664,
+  "precision": "portal"
+ },
+ "Nueva Fuera 1": {
+  "lat": 42.847356,
+  "lon": -2.669367,
+  "precision": "portal"
+ },
+ "Nueva Fuera 17": {
+  "lat": 42.848216,
+  "lon": -2.669364,
+  "precision": "portal"
+ },
+ "Nueva Fuera 23": {
+  "lat": 42.848712,
+  "lon": -2.669619,
+  "precision": "portal"
+ },
+ "Nueva Fuera 6": {
+  "lat": 42.847509,
+  "lon": -2.669116,
+  "precision": "portal"
+ },
+ "Obispo ballester 7": {
+  "lat": 42.856617,
+  "lon": -2.662131,
+  "precision": "portal"
+ },
+ "Olaguíbel (Delegación de Hacienda)": {
+  "lat": 42.846785,
+  "lon": -2.670287,
+  "precision": "edificio"
+ },
+ "Paraguay 5": {
+  "lat": 42.857182,
+  "lon": -2.678673,
+  "precision": "portal"
+ },
+ "Paraguay 5 | Puerto Rico": {
+  "lat": 42.857182,
+  "lon": -2.678673,
+  "precision": "portal"
+ },
+ "Pasaje de San Pedro": {
+  "lat": 42.848529,
+  "lon": -2.675123,
+  "precision": "calle"
+ },
+ "Pasaje de las Antillas | Honduras": {
+  "lat": 42.856773,
+  "lon": -2.679581,
+  "precision": "esquina"
+ },
+ "Pedro Orbea 10": {
+  "lat": 42.851595,
+  "lon": -2.668179,
+  "precision": "portal"
+ },
+ "Perú 2 | Domingo Beltrán": {
+  "lat": 42.856275,
+  "lon": -2.675656,
+  "precision": "portal"
+ },
+ "Plaza Pascual de Andagoya": {
+  "lat": 42.85423,
+  "lon": -2.676352,
+  "precision": "plaza"
+ },
+ "Plaza Pascual de Andagoya 1": {
+  "lat": 42.85423,
+  "lon": -2.676352,
+  "precision": "plaza"
+ },
+ "Plaza Pascual de Andagoya 3": {
+  "lat": 42.85423,
+  "lon": -2.676352,
+  "precision": "plaza"
+ },
+ "Plaza Venancio del Val": {
+  "lat": 42.84404,
+  "lon": -2.678945,
+  "precision": "plaza"
+ },
+ "Plaza Zaldiaran 15": {
+  "lat": 42.851313,
+  "lon": -2.678381,
+  "precision": "portal"
+ },
+ "Plaza de San Antón 7": {
+  "lat": 42.851103,
+  "lon": -2.66915,
+  "precision": "portal"
+ },
+ "Plaza de la Constitución 3": {
+  "lat": 42.85528,
+  "lon": -2.678632,
+  "precision": "portal"
+ },
+ "Plaza de la Constitución 8": {
+  "lat": 42.856061,
+  "lon": -2.678462,
+  "precision": "portal"
+ },
+ "Plaza de la Provincia": {
+  "lat": 42.847097,
+  "lon": -2.675476,
+  "precision": "plaza"
+ },
+ "Plaza de los Abogados de Oficio": {
+  "lat": 42.844236,
+  "lon": -2.682393,
+  "precision": "plaza"
+ },
+ "Plaza del Arca": {
+  "lat": 42.843938,
+  "lon": -2.672236,
+  "precision": "plaza"
+ },
+ "Plaza del Conde de Peñaflorida | Samaniego": {
+  "lat": 42.84772,
+  "lon": -2.67668,
+  "precision": "esquina"
+ },
+ "Plaza del General Loma": {
+  "lat": 42.845694,
+  "lon": -2.674099,
+  "precision": "plaza"
+ },
+ "Plaza del General Loma | General Álava": {
+  "lat": 42.845694,
+  "lon": -2.674099,
+  "precision": "esquina"
+ },
+ "Portal de Arriaga 12": {
+  "lat": 42.852915,
+  "lon": -2.673068,
+  "precision": "portal"
+ },
+ "Portal de Arriaga 9": {
+  "lat": 42.852912,
+  "lon": -2.673475,
+  "precision": "portal"
+ },
+ "Portal de Castilla 1": {
+  "lat": 42.843866,
+  "lon": -2.678508,
+  "precision": "portal"
+ },
+ "Portal de arriaga 12": {
+  "lat": 42.852915,
+  "lon": -2.673068,
+  "precision": "portal"
+ },
+ "Portal de betoño 6": {
+  "lat": 42.857727,
+  "lon": -2.661811,
+  "precision": "portal"
+ },
+ "Puerto Rico 2": {
+  "lat": 42.857434,
+  "lon": -2.680083,
+  "precision": "portal"
+ },
+ "Ramiro de Maeztu 16 | Samaniego": {
+  "lat": 42.848622,
+  "lon": -2.67836,
+  "precision": "portal"
+ },
+ "Ramiro de Maeztu 24": {
+  "lat": 42.849232,
+  "lon": -2.678087,
+  "precision": "portal"
+ },
+ "Ramiro de maeztu 24": {
+  "lat": 42.849232,
+  "lon": -2.678087,
+  "precision": "portal"
+ },
+ "Ramón y Cajal": {
+  "lat": 42.843483,
+  "lon": -2.675517,
+  "precision": "calle"
+ },
+ "Ramón y Cajal (frente al hotel General Álava)": {
+  "lat": 42.850902,
+  "lon": -2.681175,
+  "precision": "edificio"
+ },
+ "Ramón y Cajal 5": {
+  "lat": 42.843413,
+  "lon": -2.676902,
+  "precision": "portal"
+ },
+ "Reyes catolicos 25": {
+  "lat": 42.854097,
+  "lon": -2.665363,
+  "precision": "portal"
+ },
+ "Samaniego 6": {
+  "lat": 42.848004,
+  "lon": -2.676688,
+  "precision": "portal"
+ },
+ "San Francisco 18": {
+  "lat": 42.847138,
+  "lon": -2.669905,
+  "precision": "portal"
+ },
+ "San Francisco 9": {
+  "lat": 42.847279,
+  "lon": -2.66946,
+  "precision": "portal"
+ },
+ "San Ignacio de Loyola 1": {
+  "lat": 42.852279,
+  "lon": -2.67064,
+  "precision": "portal"
+ },
+ "Sancho el Sabio 2": {
+  "lat": 42.846883,
+  "lon": -2.679196,
+  "precision": "portal"
+ },
+ "Sancho el sabio 17": {
+  "lat": 42.847845,
+  "lon": -2.680179,
+  "precision": "portal"
+ },
+ "Serafín Ajuria 13 | Beato Tomás de Zumárraga": {
+  "lat": 42.850449,
+  "lon": -2.685001,
+  "precision": "portal"
+ },
+ "Simon de anda 19": {
+  "lat": 42.855104,
+  "lon": -2.6745,
+  "precision": "portal"
+ },
+ "Simón de Anda": {
+  "lat": 42.854606,
+  "lon": -2.676019,
+  "precision": "calle"
+ },
+ "Simón de Anda 2": {
+  "lat": 42.854559,
+  "lon": -2.675847,
+  "precision": "portal"
+ },
+ "Tenerías": {
+  "lat": 42.853977,
+  "lon": -2.674257,
+  "precision": "calle"
+ },
+ "Tenerías 1": {
+  "lat": 42.853648,
+  "lon": -2.67607,
+  "precision": "portal"
+ },
+ "Tenerías 10": {
+  "lat": 42.853662,
+  "lon": -2.675231,
+  "precision": "portal"
+ },
+ "Tenerías 11": {
+  "lat": 42.853876,
+  "lon": -2.675015,
+  "precision": "portal"
+ },
+ "Tenerías 12": {
+  "lat": 42.853705,
+  "lon": -2.675047,
+  "precision": "portal"
+ },
+ "Tenerías 14": {
+  "lat": 42.853746,
+  "lon": -2.674873,
+  "precision": "portal"
+ },
+ "Tenerías 15": {
+  "lat": 42.854101,
+  "lon": -2.674031,
+  "precision": "portal"
+ },
+ "Tenerías 18": {
+  "lat": 42.853808,
+  "lon": -2.67448,
+  "precision": "portal"
+ },
+ "Tenerías 2": {
+  "lat": 42.853486,
+  "lon": -2.67599,
+  "precision": "portal"
+ },
+ "Tenerías 3": {
+  "lat": 42.853702,
+  "lon": -2.675821,
+  "precision": "portal"
+ },
+ "Tenerías 4": {
+  "lat": 42.853536,
+  "lon": -2.675772,
+  "precision": "portal"
+ },
+ "Tenerías 5": {
+  "lat": 42.853747,
+  "lon": -2.675613,
+  "precision": "portal"
+ },
+ "Tenerías 6": {
+  "lat": 42.853582,
+  "lon": -2.675576,
+  "precision": "portal"
+ },
+ "Tenerías 7": {
+  "lat": 42.853793,
+  "lon": -2.6754,
+  "precision": "portal"
+ },
+ "Tenerías 9": {
+  "lat": 42.853843,
+  "lon": -2.675171,
+  "precision": "portal"
+ },
+ "Venezuela": {
+  "lat": 42.858286,
+  "lon": -2.677654,
+  "precision": "calle"
+ },
+ "Venezuela 1": {
+  "lat": 42.858906,
+  "lon": -2.674205,
+  "precision": "portal"
+ },
+ "Venezuela 2": {
+  "lat": 42.859123,
+  "lon": -2.674262,
+  "precision": "portal"
+ }
+}

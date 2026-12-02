@@ -9,3 +9,6 @@ abandonadas: un punto por cada portal, esquina o plaza que nombra, con las fotos
 - `index.html`: el mapa, con las coordenadas ya incluidas.
 
 Datos de mapa © colaboradores de OpenStreetMap (ODbL).
+
+`scripts/coordenadas.py` convierte cada dirección en coordenadas (`data/coordenadas.json`): portal exacto
+cuando existe en OSM, cruce de calles para las esquinas y punto medio de la calle cuando solo se nombra la calle.
