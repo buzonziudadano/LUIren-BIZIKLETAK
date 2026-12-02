@@ -1,0 +1,26 @@
+name: Fotos y publicar web
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['data/osm/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Descargar fotos que falten
+        run: python scripts/fotos.py
+      - name: Guardar fotos y publicar en gh-pages
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add fotos data/fotos.json
+          git commit -m "Fotos de los avisos [skip ci]" || echo "sin fotos nuevas"
+          git push origin HEAD:main
+          git push -f origin HEAD:gh-pages
