@@ -19,7 +19,7 @@ Cada **martes** (16:13 UTC) la Action *Actualizar avisos, fotos y web*:
 1. `scripts/actualizar.py` lee los avisos que recoge [buzon-irrati](https://github.com/BRRK-1312/buzon-irrati),
    coge los nuevos de L.U.I. sobre bicis, saca del texto calles/portales/esquinas y las geolocaliza con Nominatim.
 2. `scripts/fotos.py` descarga sus fotos (1400 px, sin metadatos).
-3. Publica en la rama `gh-pages` → https://brrk-1312.github.io/LUIren-BIZIKLETAK/
+3. Publica en la rama `gh-pages` → https://buzonziudadano.github.io/LUIren-BIZIKLETAK/
 
 `data/novedades.json` resume la última actualización: avisos añadidos, avisos sin ubicación y direcciones
 que no se han encontrado (para corregirlas a mano en `data/coordenadas.json`).

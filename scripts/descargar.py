@@ -4,7 +4,7 @@ import json, time, urllib.parse, urllib.request
 from pathlib import Path
 
 OUT = Path("data/osm"); OUT.mkdir(parents=True, exist_ok=True)
-UA = {"User-Agent": "LUIren-bizikletak/1.0 (github.com/BRRK-1312/LUIren-bizikletak)"}
+UA = {"User-Agent": "LUIren-bizikletak/1.0 (github.com/buzonziudadano/LUIren-BIZIKLETAK)"}
 BBOX = "42.815,-2.740,42.880,-2.620"  # sur,oeste,norte,este
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 

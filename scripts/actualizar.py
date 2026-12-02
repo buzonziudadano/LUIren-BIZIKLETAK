@@ -13,7 +13,7 @@ from pathlib import Path
 
 D = Path("data")
 FUENTE = "https://raw.githubusercontent.com/BRRK-1312/buzon-irrati/main/data/{}.json"
-UA = {"User-Agent": "LUIren-bizikletak/1.0 (github.com/BRRK-1312/LUIren-BIZIKLETAK)"}
+UA = {"User-Agent": "LUIren-bizikletak/1.0 (github.com/buzonziudadano/LUIren-BIZIKLETAK)"}
 WEB = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/125 Safari/537.36",
        "Accept-Language": "es-ES,es;q=0.9"}
 VIEWBOX = "-2.74,42.88,-2.62,42.815"
