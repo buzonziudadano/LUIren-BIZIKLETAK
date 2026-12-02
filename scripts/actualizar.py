@@ -7,7 +7,7 @@
 5. Guarda data/avisos.json, data/coordenadas.json y data/novedades.json.
 Solo librería estándar.
 """
-import http.cookiejar, json, math, re, time, unicodedata, urllib.parse, urllib.request
+import html as htmlmod, http.cookiejar, json, math, re, time, unicodedata, urllib.parse, urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -36,7 +36,9 @@ def limpiar(html):
                  ("&aacute;", "á"), ("&eacute;", "é"), ("&iacute;", "í"), ("&oacute;", "ó"), ("&uacute;", "ú"),
                  ("&ntilde;", "ñ"), ("&Ntilde;", "Ñ"), ("&ordm;", "º")]:
         t = t.replace(a, b)
-    return "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines() if l.strip())
+    t = htmlmod.unescape(t).replace("•", " ")
+    return "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines()
+                     if l.strip() and l.strip().lower() != "ver archivo adjunto")
 
 # ── 1-2. Avisos nuevos ────────────────────────────────────────────────────────
 avisos = json.load(open(D/"avisos.json", encoding="utf-8"))
@@ -106,10 +108,16 @@ def nominatim(q, poligono=False, limite=1):
     if poligono: p["polygon_geojson"] = 1
     time.sleep(1.2)
     return json.loads(get("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(p)))
+CALLES = {}
+if (D/"osm/calles.json").exists():   # geometría completa de las calles (descargada de OSM)
+    for e in json.load(open(D/"osm/calles.json"))["elements"]:
+        CALLES.setdefault(e["tags"]["name"], []).extend((g["lat"], g["lon"]) for g in e.get("geometry", []))
 def puntos_calle(nombre):
     res = [r for r in nominatim(nombre, True, 10) if r.get("category") == "highway"]
     if not res: return []
-    nom = res[0]["name"]; pts = []
+    nom = res[0]["name"]
+    if nom in CALLES: return CALLES[nom]
+    pts = []
     for r in res:
         if r["name"] != nom: continue
         g = r.get("geojson", {}); c = g.get("coordinates", [])

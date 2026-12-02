@@ -104,7 +104,7 @@ const REMOTE = id => `https://www.vitoria-gasteiz.org/wb021/was/comentarioAction
 const IMG = id => `fotos/${id}.jpg`;
 const PREC = {portal:'atari zehatza', esquina:'izkina', plaza:'plaza', edificio:'eraikina', calle:'kale osoa'};
 const CLS = {portal:'', esquina:'izkina', plaza:'plaza', edificio:'eraikina', calle:'kalea'};
-const AYTO = s => !s ? '' : /Retirada/.test(s) ? 'Ibilgailuak Kentzeko zerbitzura bidali du.' : /Movilidad/.test(s) ? 'Mugikortasun eta Garraio sailera bidali du.' : /comprobar/.test(s) ? 'Udal langileek bertan egiaztatuko dute.' : '';
+const AYTO = s => !s ? '' : /Retirada/.test(s) ? 'Ibilgailuak Kentzeko zerbitzura bidali du.' : /Movilidad/.test(s) ? 'Mugikortasun eta Garraio sailera bidali du.' : /comprob/.test(s) ? 'Udal langileek bertan egiaztatuko dute.' : 'Erantzuna eman du.';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
 const fmt = d => d.replaceAll('-','/');
