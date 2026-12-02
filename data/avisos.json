@@ -599,18 +599,6 @@
   ]
  },
  {
-  "id": "388144",
-  "fecha": "2026-11-09",
-  "titulo": "Protocolo de recogida de avisos por bicicletas abandonadas en el servicio 010",
-  "tema": "Retirada de vehículos",
-  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388144&claveAsuntoGestorCom=824279&claveAreaCom=",
-  "extracto": "Al intentar dar un aviso indicando la calle y el número donde se encuentra la bicicleta, se exige al ciudadano que facilite detalles como la marca,...",
-  "lugar": "",
-  "fotos": [],
-  "ayto": "",
-  "q": []
- },
- {
   "id": "388012",
   "fecha": "2026-11-08",
   "titulo": "Retirada de bicicletas",
@@ -656,6 +644,18 @@
   "q": [
    "Adriano VI | Pintor Vera Fajardo"
   ]
+ },
+ {
+  "id": "388144",
+  "fecha": "2026-11-09",
+  "titulo": "Protocolo de recogida de avisos por bicicletas abandonadas en el servicio 010",
+  "tema": "Retirada de vehículos",
+  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=388144&claveAsuntoGestorCom=824279&claveAreaCom=",
+  "extracto": "Al intentar dar un aviso indicando la calle y el número donde se encuentra la bicicleta, se exige al ciudadano que facilite detalles como la marca,...",
+  "lugar": "",
+  "fotos": [],
+  "ayto": "",
+  "q": []
  },
  {
   "id": "388179",
@@ -1282,22 +1282,6 @@
   ]
  },
  {
-  "id": "389687",
-  "fecha": "2026-11-25",
-  "titulo": "Bicis abandonadas",
-  "tema": "Retirada de vehículos",
-  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389687&claveAsuntoGestorCom=826532&claveAreaCom=",
-  "extracto": "Canton de san francisco javier 8",
-  "lugar": "Canton de san francisco javier 8",
-  "fotos": [
-   "909235"
-  ],
-  "ayto": "",
-  "q": [
-   "Cantón de San Francisco Javier 8"
-  ]
- },
- {
   "id": "389633",
   "fecha": "2026-11-24",
   "titulo": "Bicis abandonadas",
@@ -1311,6 +1295,22 @@
   "ayto": "",
   "q": [
    "Portal de arriaga 12"
+  ]
+ },
+ {
+  "id": "389687",
+  "fecha": "2026-11-25",
+  "titulo": "Bicis abandonadas",
+  "tema": "Retirada de vehículos",
+  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=389687&claveAsuntoGestorCom=826532&claveAreaCom=",
+  "extracto": "Canton de san francisco javier 8",
+  "lugar": "Canton de san francisco javier 8",
+  "fotos": [
+   "909235"
+  ],
+  "ayto": "",
+  "q": [
+   "Cantón de San Francisco Javier 8"
   ]
  },
  {
