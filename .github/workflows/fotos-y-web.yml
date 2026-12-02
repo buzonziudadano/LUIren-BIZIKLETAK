@@ -1,26 +1,34 @@
-name: Fotos y publicar web
+name: Actualizar avisos, fotos y web
 on:
+  schedule:
+    # Martes 16:13 UTC (17:13 en invierno, 18:13 en verano): después del refresco de
+    # la tarde de buzon-irrati y antes del programa de las 21:00.
+    - cron: '13 16 * * 2'
   push:
     branches: [main]
     paths-ignore: ['data/osm/**']
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: web
+  cancel-in-progress: false
 jobs:
   web:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - name: Añadir avisos nuevos de L.U.I.
+        run: python scripts/actualizar.py
       - name: Descargar fotos que falten
         run: pip install pillow && python scripts/fotos.py
-      - name: Guardar fotos y publicar en gh-pages
+      - name: Guardar y publicar en gh-pages
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add fotos data/fotos.json
-          git commit -m "Fotos de los avisos [skip ci]" || echo "sin fotos nuevas"
+          git add data fotos
+          git commit -m "Actualización $(date +%F) [skip ci]" || echo "sin cambios"
           git push origin HEAD:main
           git push -f origin HEAD:gh-pages
