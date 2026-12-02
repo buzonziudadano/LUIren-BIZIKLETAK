@@ -1,0 +1,5477 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T08:31:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 257921865,
+  "lat": 42.8427955,
+  "lon": -2.6706014,
+  "tags": {
+    "addr:housenumber": "46",
+    "addr:street": "Florida kalea",
+    "name": "400",
+    "note": "15 rooms",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 392302250,
+  "lat": 42.8436398,
+  "lon": -2.6726844,
+  "tags": {
+    "name": "Dato",
+    "rooms": "14",
+    "stars": "2",
+    "tourism": "hotel",
+    "wikidata": "Q111122745"
+  }
+},
+{
+  "type": "node",
+  "id": 392302251,
+  "lat": 42.8435786,
+  "lon": -2.6750092,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "7",
+    "addr:postcode": "01005",
+    "addr:street": "Florida kalea",
+    "check_date": "2024-06-16",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "abba Jazz Hotel",
+    "note": "25 rooms",
+    "old_name": "Almoneda",
+    "phone": "+34 945 101346",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://www.abbahoteles.com/es/destinos/abba-jazz-hotel/hotel.html"
+  }
+},
+{
+  "type": "node",
+  "id": 392302254,
+  "lat": 42.8435896,
+  "lon": -2.6802372,
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:postcode": "01008",
+    "addr:street": "Gaztelako atea",
+    "check_date": "2025-11-29",
+    "name": "Hotel Silken Ciudad de Vitoria",
+    "phone": "+34 945 14 11 00",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.hoteles-silken.com/es/hoteles-destino-vitoria",
+    "wikidata": "Q111388833"
+  }
+},
+{
+  "type": "node",
+  "id": 480859854,
+  "lat": 42.8521073,
+  "lon": -2.6699378,
+  "tags": {
+    "amenity": "driving_school",
+    "atm:network": "Euro 6000",
+    "education": "driving_school",
+    "name": "Autoescuela Claxon"
+  }
+},
+{
+  "type": "node",
+  "id": 490047532,
+  "lat": 42.8471491,
+  "lon": -2.6724931,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1",
+    "addr:postcode": "01001",
+    "addr:street": "Arkupeko ibilbidea",
+    "level": "2",
+    "name": "La Casa de Los Arquillos",
+    "phone": "+34 945 15 12 59",
+    "stars": "2",
+    "tourism": "hotel",
+    "website": "https://lacasadelosarquillos.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 500914933,
+  "lat": 42.8509023,
+  "lon": -2.6811753,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "79",
+    "addr:postcode": "01009",
+    "addr:street": "Gasteiz hiribidea",
+    "brand": "AC Hotel",
+    "brand:wikidata": "Q5653536",
+    "brand:wikipedia": "en:AC Hotels",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "AC Hotel General Álava",
+    "phone": "+34 945 215000",
+    "ref": "VITGE",
+    "rooms": "107",
+    "tourism": "hotel",
+    "website": "https://www.espanol.marriott.com/hotels/travel/vitge-ac-hotel-general-alava/"
+  }
+},
+{
+  "type": "node",
+  "id": 502897309,
+  "lat": 42.8434137,
+  "lon": -2.6738817,
+  "tags": {
+    "name": "Hotel Hito",
+    "note": "10 rooms",
+    "old_name": "Hotel Amárica",
+    "stars": "1",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 510159485,
+  "lat": 42.8501509,
+  "lon": -2.6736305,
+  "tags": {
+    "amenity": "music_school",
+    "check_date": "2026-11-30",
+    "education": "music_school",
+    "name": "Luis Aranburu musika eskola",
+    "name:es": "Escuela de Música Luis Aramburu",
+    "name:eu": "Luis Aranburu musika eskola"
+  }
+},
+{
+  "type": "node",
+  "id": 538313400,
+  "lat": 42.8426858,
+  "lon": -2.6687148,
+  "tags": {
+    "name": "Iradier",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 553308825,
+  "lat": 42.8420616,
+  "lon": -2.6714288,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "36",
+    "addr:postcode": "01005",
+    "addr:street": "Manuel Iradier kalea",
+    "name": "Emakunde",
+    "office": "government",
+    "operator": "Eusko Jaurlaritza"
+  }
+},
+{
+  "type": "node",
+  "id": 553308826,
+  "lat": 42.8422450,
+  "lon": -2.6719417,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "17",
+    "addr:postcode": "01005",
+    "addr:street": "Manuel Iradier kalea",
+    "name": "Arabako Ganbera",
+    "name:es": "Camara de Comercio de Álava",
+    "name:eu": "Arabako Ganbera",
+    "office": "government",
+    "phone": "+34 945141800"
+  }
+},
+{
+  "type": "node",
+  "id": 571529773,
+  "lat": 42.8457450,
+  "lon": -2.6748949,
+  "tags": {
+    "alt_name": "Ararteko",
+    "email": "arartekoa@ararteko.eus",
+    "government": "legislative",
+    "name": "Herriaren defendatzailea",
+    "name:es": "Defensor del Pueblo",
+    "name:eu": "Herriaren defendatzailea",
+    "office": "government",
+    "phone": "+34 945 13 51 18",
+    "website": "https://www.ararteko.eus/es",
+    "wheelchair": "yes",
+    "wikidata": "Q21480271",
+    "wikipedia": "es:Ararteko"
+  }
+},
+{
+  "type": "node",
+  "id": 579257336,
+  "lat": 42.8470257,
+  "lon": -2.6754278,
+  "tags": {
+    "government": "administrative",
+    "name": "Aldundiaren bulegoak",
+    "name:es": "Oficinas de la Diputación",
+    "name:eu": "Aldundiaren bulegoak",
+    "office": "government",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 581266208,
+  "lat": 42.8440276,
+  "lon": -2.6625771,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "9",
+    "addr:postcode": "01003",
+    "addr:street": "Jose Lejarreta kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Hegoalde euskaltegia"
+  }
+},
+{
+  "type": "node",
+  "id": 682291701,
+  "lat": 42.8447374,
+  "lon": -2.6942300,
+  "tags": {
+    "name": "Gorbea",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 685087461,
+  "lat": 42.8456782,
+  "lon": -2.6977972,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Kimba haur eskola"
+  }
+},
+{
+  "type": "node",
+  "id": 745972026,
+  "lat": 42.8429665,
+  "lon": -2.6879459,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Ariznavarra"
+  }
+},
+{
+  "type": "node",
+  "id": 755800166,
+  "lat": 42.8425867,
+  "lon": -2.6749073,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "7",
+    "addr:postcode": "01005",
+    "addr:street": "Manuel Iradier kalea",
+    "government": "administrative",
+    "name": "Eusko Jaularitza Dirubilketa Exekutiboa",
+    "name:es": "Agencia Ejecutiva Gobierno Vasco",
+    "name:eu": "Eusko Jaularitza Dirubilketa Exekutiboa",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 762002124,
+  "lat": 42.8436955,
+  "lon": -2.6828225,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "13",
+    "addr:postcode": "01008",
+    "addr:street": "Gasteiz hiribidea",
+    "addr:street:es": "Avenida de Gasteiz",
+    "addr:street:eu": "Gasteiz hiribidea",
+    "government": "transportation",
+    "name": "Arabako Probintziako Trafikoko Buruzagitza",
+    "name:es": "Jefatura Provincial de Tráfico",
+    "name:eu": "Arabako Probintziako Trafikoko Buruzagitza",
+    "office": "government",
+    "operator": "Ministerio del Interior",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 763044961,
+  "lat": 42.8478764,
+  "lon": -2.6818990,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "45",
+    "addr:postcode": "01008",
+    "addr:street": "Gasteiz hiribidea",
+    "addr:street:es": "Avenida de Gasteiz",
+    "addr:street:eu": "Gasteiz hiribidea",
+    "dog": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Apartahotel Líbere Vitoria",
+    "old_name": "Barceló Gasteiz",
+    "phone": "+34 945 880015",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.staylibere.com/es/apartahoteles/libere-vitoria"
+  }
+},
+{
+  "type": "node",
+  "id": 822619668,
+  "lat": 42.8714426,
+  "lon": -2.6533915,
+  "tags": {
+    "name": "Hotel Barrachi",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2063996959,
+  "lat": 42.8487965,
+  "lon": -2.6681998,
+  "tags": {
+    "name": "Hotel La Bilbaína",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2079779850,
+  "lat": 42.8454363,
+  "lon": -2.6714671,
+  "tags": {
+    "check_date": "2026-08-16",
+    "name": "Centro Vitoria",
+    "stars": "2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2089873933,
+  "lat": 42.8384074,
+  "lon": -2.6709535,
+  "tags": {
+    "amenity": "music_school",
+    "dispensing": "yes",
+    "education": "music_school",
+    "name": "Hiruki"
+  }
+},
+{
+  "type": "node",
+  "id": 2244990488,
+  "lat": 42.8459344,
+  "lon": -2.6635262,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "8",
+    "addr:postcode": "01003",
+    "addr:street": "Jose Mardones kalea",
+    "amenity": "language_school",
+    "education": "language_school",
+    "email": "aixkiria@aek.eus",
+    "language:eu": "main",
+    "name": "Aixkiria AEK Euskaltegia",
+    "operator": "AEK",
+    "phone": "+34 945 26 35 40",
+    "website": "https://www.aek.eus/eu/?option=com_content&view=article&id=1043%3Agasteiz"
+  }
+},
+{
+  "type": "node",
+  "id": 2244990489,
+  "lat": 42.8472698,
+  "lon": -2.6812765,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-08-12",
+    "education": "school",
+    "name": "Aratz IKA euskaltegia"
+  }
+},
+{
+  "type": "node",
+  "id": 2244990491,
+  "lat": 42.8466209,
+  "lon": -2.6815939,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Udaberria euskaltegia"
+  }
+},
+{
+  "type": "node",
+  "id": 2449418535,
+  "lat": 42.8471714,
+  "lon": -2.6810369,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Teknos"
+  }
+},
+{
+  "type": "node",
+  "id": 4103071234,
+  "lat": 42.8327414,
+  "lon": -2.7021377,
+  "tags": {
+    "addr:city": "Armentia",
+    "addr:housenumber": "36",
+    "addr:postcode": "01007",
+    "addr:street": "Armentiabidea",
+    "admin_level": "9",
+    "amenity": "townhall",
+    "name": "Junta Administrativa de Armentia",
+    "name:es": "Junta Administrativa de Armentia",
+    "source": "GEOVitoria-Gasteiz"
+  }
+},
+{
+  "type": "node",
+  "id": 4477930891,
+  "lat": 42.8458990,
+  "lon": -2.6681397,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "15",
+    "addr:postcode": "01002",
+    "addr:street": "Bake kalea",
+    "name": "Pensión Amaia",
+    "phone": "+34 945255497",
+    "tourism": "hotel",
+    "website": "http://pensionmania.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4498774333,
+  "lat": 42.8510184,
+  "lon": -2.6826779,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Autoescuela Leceta"
+  }
+},
+{
+  "type": "node",
+  "id": 4498785332,
+  "lat": 42.8509783,
+  "lon": -2.6823177,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Alianza Francesa"
+  }
+},
+{
+  "type": "node",
+  "id": 4498785335,
+  "lat": 42.8513405,
+  "lon": -2.6822353,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Helen Doron's English"
+  }
+},
+{
+  "type": "node",
+  "id": 5051068183,
+  "lat": 42.8566649,
+  "lon": -2.6851709,
+  "tags": {
+    "amenity": "dojo",
+    "description": "Dojo de Aikido AIKIKAI de ACAE línea de Yasunari Kitaura. Clases para adultos lunes, miércoles, jueves y viernes a las tardes y para niños los viernes. https://www.facebook.com/aikidoGasteiz",
+    "email": "gorbea0@gmail.com",
+    "leisure": "pitch",
+    "name": "Dojo Aikido Gazalbide",
+    "note": "https://aikidoalava.wordpress.com/",
+    "phone": "+34 649768553",
+    "sport": "aikido",
+    "website": "https://aikidoalava.wordpress.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5594631122,
+  "lat": 42.8453392,
+  "lon": -2.6713832,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "8",
+    "addr:postcode": "01001",
+    "addr:street": "Posta pasabidea",
+    "amenity": "school",
+    "education": "school",
+    "email": "dameswing@gmail.com",
+    "name": "DameSwing Ballroom",
+    "name:en": "DameSwing Ballroom - Dance Academy",
+    "opening_hours": "Su, We-Fr 19:30-23:00",
+    "phone": "+34 683290952",
+    "website": "http://dameswing.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5633460004,
+  "lat": 42.8513009,
+  "lon": -2.6879261,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Añua Nº3"
+  }
+},
+{
+  "type": "node",
+  "id": 5633715901,
+  "lat": 42.8500665,
+  "lon": -2.6778610,
+  "tags": {
+    "name": "Arabako Lanak",
+    "office": "government",
+    "website": "http://www.arabakolanak.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5633757209,
+  "lat": 42.8507852,
+  "lon": -2.6796481,
+  "tags": {
+    "addr:housenumber": "26",
+    "addr:postcode": "01012",
+    "addr:street": "Gorbeia kalea",
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "email": "info@ameztiautoeskola.com",
+    "name": "Academia Amezti",
+    "name:es": "Academia Amezti",
+    "name:eu": "Amezti autoeskola",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-13:00",
+    "phone": "+34 945 77 42 06",
+    "website": "http://ameztiacademia.com"
+  }
+},
+{
+  "type": "node",
+  "id": 5658612175,
+  "lat": 42.8469448,
+  "lon": -2.6758813,
+  "tags": {
+    "government": "transportation",
+    "name": "Garraio Zerbitzua",
+    "name:es": "Servicio de Transportes",
+    "name:eu": "Garraio Zerbitzua",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5664286600,
+  "lat": 42.8436274,
+  "lon": -2.6793323,
+  "tags": {
+    "name": "Instituto Nacional de Estadística",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5664286602,
+  "lat": 42.8433973,
+  "lon": -2.6800042,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Kids&Us",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5664292250,
+  "lat": 42.8437575,
+  "lon": -2.6789516,
+  "tags": {
+    "government": "cadaster",
+    "name": "Gasteizko Jabetza Erregistroa",
+    "name:es": "Registro de la Propiedad de Vitoria",
+    "name:eu": "Gasteizko Jabetza Erregistroa",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5664331393,
+  "lat": 42.8474731,
+  "lon": -2.6768480,
+  "tags": {
+    "government": "social_services",
+    "name": "Gazteriaren Foru Erakundea",
+    "name:es": "Instituto Foral de la Juventud",
+    "name:eu": "Gazteriaren Foru Erakundea",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5664351675,
+  "lat": 42.8474716,
+  "lon": -2.6787262,
+  "tags": {
+    "name": "Zuzenean",
+    "office": "government",
+    "website": "https://www.zuzenean.euskadi.eus/s68-home/es/"
+  }
+},
+{
+  "type": "node",
+  "id": 5664374109,
+  "lat": 42.8462607,
+  "lon": -2.6767829,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Hurry English Academy",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5666966927,
+  "lat": 42.8473118,
+  "lon": -2.6790641,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Konnos",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5666966929,
+  "lat": 42.8471368,
+  "lon": -2.6790775,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Boston",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5667192786,
+  "lat": 42.8491505,
+  "lon": -2.6784459,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Zaldívar"
+  }
+},
+{
+  "type": "node",
+  "id": 5937536595,
+  "lat": 42.8742791,
+  "lon": -2.6775586,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Abetxuko",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "node",
+  "id": 5948642423,
+  "lat": 42.8633579,
+  "lon": -2.7167058,
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Bolera de Gobeo",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "node",
+  "id": 5967733880,
+  "lat": 42.8472870,
+  "lon": -2.6822335,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "15",
+    "addr:postcode": "01008",
+    "addr:street": "Adriano VI.aren kalea",
+    "addr:unit": "bajo",
+    "amenity": "language_school",
+    "description": "Academia de Inglés para Niños y Adultos. Academia de Refuerzo Escolar integral: primaria - ESO - bachiller",
+    "education": "language_school",
+    "email": "vitoria@bostonacademia.com",
+    "image": "https://lh3.googleusercontent.com/p/AF1QipN0E2OsxxUqLa0OAiSNH7zFjdOULjYwpPq6ihbc=s680-w680-h510",
+    "language:en": "yes",
+    "language:es": "yes",
+    "language:eu": "yes",
+    "name": "Academia BOSTON",
+    "office": "educational_institution",
+    "opening_hours": "Mo-Fr 09:00-20:30",
+    "phone": "+34 945 288 655",
+    "website": "https://www.bostonacademia.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5967733881,
+  "lat": 42.8473531,
+  "lon": -2.6824391,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Ika Gasteiz",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 6004619381,
+  "lat": 42.8568543,
+  "lon": -2.6796778,
+  "tags": {
+    "government": "public_service",
+    "name": "AMVISA",
+    "name:eu": "Gasteizko Udal Ura",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 6153621851,
+  "lat": 42.8439475,
+  "lon": -2.6715222,
+  "tags": {
+    "email": "huisaregaraba@euskadi.eus",
+    "government": "education",
+    "name": "Arabako Hezkuntza Delegazioa",
+    "name:es": "Delegación Territorial de Educación de Álava",
+    "name:eu": "Arabako Hezkuntza Delegazioa",
+    "office": "government",
+    "phone": "+34 945017200"
+  }
+},
+{
+  "type": "node",
+  "id": 6218788341,
+  "lat": 42.8460168,
+  "lon": -2.6728319,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "18",
+    "addr:postcode": "01001",
+    "addr:street": "Posta kalea",
+    "addr:unit": "1º",
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "email": "info@autoescuelasanua.com",
+    "name": "Autoescuelas AÑUA",
+    "opening_hours": "Mo-Fr 10:00-20:00",
+    "operator": "José Luis Añua",
+    "phone": "+34 900200088",
+    "website": "https://autoescuelasanua.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6288283662,
+  "lat": 42.8472719,
+  "lon": -2.6656467,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Auto-Escuela Claxon"
+  }
+},
+{
+  "type": "node",
+  "id": 6834776805,
+  "lat": 42.8493120,
+  "lon": -2.6706197,
+  "tags": {
+    "name": "Enpresa hazitegia",
+    "name:es": "Semillero de Empresas",
+    "name:eu": "Enpresa hazitegia",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 7154667097,
+  "lat": 42.8661230,
+  "lon": -2.6913158,
+  "tags": {
+    "addr:housenumber": "64",
+    "addr:street": "Donostia kalea",
+    "amenity": "language_school",
+    "check_date": "2022-10-07",
+    "education": "language_school",
+    "name": "Kinsela",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 9505827224,
+  "lat": 42.8384097,
+  "lon": -2.6651115,
+  "tags": {
+    "amenity": "music_school",
+    "education": "music_school",
+    "name": "Zubia"
+  }
+},
+{
+  "type": "node",
+  "id": 10610757948,
+  "lat": 42.8427703,
+  "lon": -2.6775560,
+  "tags": {
+    "name": "Ingurugiro Gaietarako Ikastegia",
+    "name:es": "Centro de Estudios Ambientales",
+    "name:eu": "Ingurugiro Gaietarako Ikastegia",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 10610757949,
+  "lat": 42.8426784,
+  "lon": -2.6773624,
+  "tags": {
+    "name": "Ensanche 21 Zabalgunea",
+    "name:es": "Ensanche 21",
+    "name:eu": "21 Zabalgunea",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 10769330320,
+  "lat": 42.8552822,
+  "lon": -2.6691430,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Koldo Mitxelena DBH 1-2",
+    "name:es": "Koldo Mitxelena ESO 1-2",
+    "name:eu": "Koldo Mitxelena DBH 1-2"
+  }
+},
+{
+  "type": "node",
+  "id": 10773528476,
+  "lat": 42.8590345,
+  "lon": -2.6654912,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Koldo Mitxelena DBH 3-4",
+    "name:es": "Koldo Mitxelena ESO 3-4",
+    "name:eu": "Koldo Mitxelena DBH 3-4"
+  }
+},
+{
+  "type": "node",
+  "id": 10773532892,
+  "lat": 42.8554163,
+  "lon": -2.6684494,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Odón Apraiz"
+  }
+},
+{
+  "type": "node",
+  "id": 10773545105,
+  "lat": 42.8595340,
+  "lon": -2.6649492,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Koldo Mitxelena Batxillergoa",
+    "name:es": "Koldo Mitxelena Bachillerato",
+    "name:eu": "Koldo Mitxelena Batxillergoa"
+  }
+},
+{
+  "type": "node",
+  "id": 10833732918,
+  "lat": 42.8551727,
+  "lon": -2.6707796,
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "name": "Iker"
+  }
+},
+{
+  "type": "node",
+  "id": 10901351564,
+  "lat": 42.8600914,
+  "lon": -2.6949507,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "29",
+    "addr:postcode": "01010",
+    "addr:street": "Antonio Machado kalea",
+    "amenity": "music_school",
+    "education": "music_school",
+    "name": "Musika Amets"
+  }
+},
+{
+  "type": "node",
+  "id": 10901351580,
+  "lat": 42.8575536,
+  "lon": -2.6933361,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "language:de": "yes",
+    "language:en": "yes",
+    "language:eu": "yes",
+    "language:fr": "yes",
+    "language:it": "yes",
+    "language:pt": "yes",
+    "language:ru": "yes",
+    "name": "People",
+    "opening_hours": "Sep-Jul: Mo-Th 10:30-13:00,04:30-19:30; Sep-Jul: Sa,Su off"
+  }
+},
+{
+  "type": "node",
+  "id": 10901351581,
+  "lat": 42.8567316,
+  "lon": -2.6926007,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "People"
+  }
+},
+{
+  "type": "node",
+  "id": 10901384954,
+  "lat": 42.8441594,
+  "lon": -2.6510195,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Salburua"
+  }
+},
+{
+  "type": "node",
+  "id": 10903541591,
+  "lat": 42.8409899,
+  "lon": -2.6934887,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "London School of English"
+  }
+},
+{
+  "type": "node",
+  "id": 11006142831,
+  "lat": 42.8433007,
+  "lon": -2.6739522,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Mondragon Lingua"
+  }
+},
+{
+  "type": "node",
+  "id": 11121901617,
+  "lat": 42.8503924,
+  "lon": -2.6626918,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "30",
+    "addr:postcode": "01002",
+    "addr:street": "Arana kalea",
+    "amenity": "language_school",
+    "education": "language_school",
+    "email": "arana@aek.eus",
+    "language:eu": "main",
+    "name": "Arana AEK Euskaltegia",
+    "operator": "AEK",
+    "phone": "+34 945 25 24 00",
+    "website": "https://aek.eus/?option=com_content&view=article&id=1043%3Agasteiz"
+  }
+},
+{
+  "type": "node",
+  "id": 11479454441,
+  "lat": 42.8603305,
+  "lon": -2.6762260,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "14A",
+    "addr:postcode": "01012",
+    "addr:street": "Panama kalea",
+    "amenity": "music_school",
+    "education": "music_school",
+    "email": "tximurka@gmail.com",
+    "name": "Tximurka"
+  }
+},
+{
+  "type": "node",
+  "id": 11500396832,
+  "lat": 42.8486236,
+  "lon": -2.6811859,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Udaberria Euskaltegia",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 11634003624,
+  "lat": 42.8583486,
+  "lon": -2.6649533,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Mercedarias"
+  }
+},
+{
+  "type": "node",
+  "id": 11634016421,
+  "lat": 42.8564410,
+  "lon": -2.6687745,
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Ikasdemia"
+  }
+},
+{
+  "type": "node",
+  "id": 11937416896,
+  "lat": 42.8435960,
+  "lon": -2.6723623,
+  "tags": {
+    "description": "Horario Receción / Front desk hours 8-22",
+    "name": "Nirea",
+    "phone": "+34621281999",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12172587969,
+  "lat": 42.8177455,
+  "lon": -2.6506676,
+  "tags": {
+    "leisure": "park",
+    "name": "Pausetako parkea"
+  }
+},
+{
+  "type": "node",
+  "id": 12621393501,
+  "lat": 42.8427481,
+  "lon": -2.6592417,
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Oficina provincial Escolapios Emaús"
+  }
+},
+{
+  "type": "node",
+  "id": 13234950024,
+  "lat": 42.8484942,
+  "lon": -2.6741061,
+  "tags": {
+    "name": "Hezilan",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13234950037,
+  "lat": 42.8490285,
+  "lon": -2.6741577,
+  "tags": {
+    "name": "Hezilan",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13387229501,
+  "lat": 42.8412349,
+  "lon": -2.6665831,
+  "tags": {
+    "dog": "yes",
+    "name": "Kora Green City",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13428291058,
+  "lat": 42.8676639,
+  "lon": -2.6909902,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "28",
+    "addr:postcode": "01010",
+    "addr:street": "Bartzelona kalea",
+    "amenity": "language_school",
+    "education": "language_school",
+    "email": "zadorra@aek.eus",
+    "language:eu": "main",
+    "name": "Zadorra AEK Euskaltegia",
+    "operator": "AEK",
+    "phone": "+34 945 21 75 08",
+    "website": "https://www.aek.eus/eu/?option=com_content&view=article&id=1043%3Agasteiz"
+  }
+},
+{
+  "type": "node",
+  "id": 14020389458,
+  "lat": 42.8430677,
+  "lon": -2.6682119,
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "11",
+    "addr:postcode": "01005",
+    "addr:street": "Errioxa kalea",
+    "name": "Vas Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 14020411717,
+  "lat": 42.8465594,
+  "lon": -2.6713748,
+  "tags": {
+    "name": "Plaza de la Memoria",
+    "place": "square"
+  }
+},
+{
+  "type": "node",
+  "id": 14020411740,
+  "lat": 42.8479694,
+  "lon": -2.6731065,
+  "tags": {
+    "name": "Martin Ttipia lekua",
+    "name:es": "Espacio Martín Ttipia",
+    "name:eu": "Martin Ttipia lekua",
+    "official_name": "Martin Ttipia lekua / Espacio Martín Ttipia",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 23714763,
+  "center": {
+    "lat": 42.8464678,
+    "lon": -2.6724054
+  },
+  "tags": {
+    "alt_name:es": "Plaza Nueva",
+    "alt_name:eu": "Plaza Berria",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Espainia plaza",
+    "name:es": "Plaza de España",
+    "name:eu": "Espainia plaza",
+    "official_name": "Espainia plaza / Plaza de España",
+    "place": "square",
+    "surface": "paving_stones",
+    "wikidata": "Q7068646",
+    "wikipedia": "es:Plaza de España (Vitoria)"
+  }
+},
+{
+  "type": "way",
+  "id": 23726562,
+  "center": {
+    "lat": 42.8444080,
+    "lon": -2.6764582
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Florida parkea",
+    "name:es": "Parque de la Florida",
+    "name:eu": "Florida parkea",
+    "wikidata": "Q6462557",
+    "wikipedia": "es:Parque de la Florida"
+  }
+},
+{
+  "type": "way",
+  "id": 23731873,
+  "center": {
+    "lat": 42.8450082,
+    "lon": -2.6669178
+  },
+  "tags": {
+    "name": "Santa Barbara plaza",
+    "name:es": "Plaza de Santa Bárbara",
+    "name:eu": "Santa Barbara plaza",
+    "official_name": "Santa Barbara plaza / Plaza de Santa Bárbara",
+    "place": "square",
+    "wikidata": "Q118256241"
+  }
+},
+{
+  "type": "way",
+  "id": 23772280,
+  "center": {
+    "lat": 42.8451712,
+    "lon": -2.6752884
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:postcode": "01005",
+    "addr:street": "Becerro de Bengoa kalea",
+    "building": "yes",
+    "building:levels": "3",
+    "government": "parliament",
+    "name": "Eusko Legebiltzarra",
+    "name:es": "Parlamento Vasco",
+    "name:eu": "Eusko Legebiltzarra",
+    "nohousenumber": "yes",
+    "office": "government",
+    "phone": "+34 945004000",
+    "website": "https://www.legebiltzarra.eus/",
+    "wikidata": "Q1253965",
+    "wikipedia": "es:Parlamento Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 27083922,
+  "center": {
+    "lat": 42.8589693,
+    "lon": -2.6359278
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Salburuko parkea",
+    "name:es": "Parque de Salburua",
+    "name:eu": "Salburuko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 27456496,
+  "center": {
+    "lat": 42.8439791,
+    "lon": -2.6611277
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Judimendiko parkea",
+    "name:es": "Parque de Judizmendi",
+    "name:eu": "Judimendiko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 27493560,
+  "center": {
+    "lat": 42.8413634,
+    "lon": -2.6849869
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Prado parkea",
+    "name:es": "Parque del Prado",
+    "name:eu": "Prado parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 27503578,
+  "center": {
+    "lat": 42.8622231,
+    "lon": -2.6791158
+  },
+  "tags": {
+    "alt_name": "Parque San Juan de Arriaga",
+    "leisure": "park",
+    "name": "Arriagako parkea",
+    "name:es": "Parque de Arriaga",
+    "name:eu": "Arriagako parkea",
+    "wikimedia_commons": "Category:Parque de Arriaga, Vitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 34693624,
+  "center": {
+    "lat": 42.8468293,
+    "lon": -2.6723393
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Vitoria-Gasteizko Udaletxea",
+    "name:es": "Ayuntamiento de Vitoria-Gasteiz",
+    "name:eu": "Vitoria-Gasteizko Udaletxea",
+    "wikidata": "Q59142031"
+  }
+},
+{
+  "type": "way",
+  "id": 35694094,
+  "center": {
+    "lat": 42.8479949,
+    "lon": -2.6861298
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "17B",
+    "addr:postcode": "01008",
+    "addr:street": "Adriano VI.aren kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "San Martin ikastetxea",
+    "name:es": "Colegio San Martín",
+    "name:eu": "San Martin ikastetxea",
+    "short_name": "CEIP San Martín HLHI",
+    "source": "GEOVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 35694095,
+  "center": {
+    "lat": 42.8474266,
+    "lon": -2.6838192
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "39",
+    "addr:postcode": "01008",
+    "addr:street": "Abendaño kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "San Martin ikastetxea",
+    "name:es": "Colegio San Martín",
+    "name:eu": "San Martin ikastetxea",
+    "short_name": "CEIP San Martín HLHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 35975814,
+  "center": {
+    "lat": 42.8757978,
+    "lon": -2.6511495
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "39",
+    "addr:postcode": "01013",
+    "addr:street": "Barratxi kalea",
+    "leisure": "pitch",
+    "name": "Campo de Rugby del Parque de Gamarra",
+    "phone": "+34 945161528",
+    "sport": "rugby",
+    "website": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=entuo_8_1_2_6"
+  }
+},
+{
+  "type": "way",
+  "id": 36212544,
+  "center": {
+    "lat": 42.8534595,
+    "lon": -2.6607473
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Basilia Tarrios parkea",
+    "name:es": "Parque Basilia Tarrios",
+    "name:eu": "Basilia Tarrios parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 40010216,
+  "center": {
+    "lat": 42.8537364,
+    "lon": -2.6710800
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Molinuevo parkea",
+    "name:es": "Parque de Molinuevo",
+    "name:eu": "Molinuevo parkea",
+    "old_name": "Parque del Norte",
+    "wikidata": "Q24023490"
+  }
+},
+{
+  "type": "way",
+  "id": 40013058,
+  "center": {
+    "lat": 42.8455506,
+    "lon": -2.6656063
+  },
+  "tags": {
+    "name": "Jesus Maria Leizaola plaza",
+    "name:es": "Plaza Jesús María Leizaola",
+    "name:eu": "Jesus Maria Leizaola plaza",
+    "official_name": "Jesus Maria Leizaola plaza / Plaza Jesús María Leizaola",
+    "place": "square",
+    "wikidata": "Q118256219"
+  }
+},
+{
+  "type": "way",
+  "id": 40013228,
+  "center": {
+    "lat": 42.8463804,
+    "lon": -2.6765340
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Vicente Goikoetxea Plaza",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 40032380,
+  "center": {
+    "lat": 42.8582588,
+    "lon": -2.6624307
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Alas parkea",
+    "name:es": "Parque Alas",
+    "name:eu": "Alas parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 40147327,
+  "center": {
+    "lat": 42.8440288,
+    "lon": -2.6573037
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Ángel Ganivet ikastetxea",
+    "name:es": "Colegio Ángel Ganivet",
+    "name:eu": "Ángel Ganivet ikastetxea",
+    "short_name": "CEP Ángel Ganivet LHI",
+    "website": "https://www.angelganivet.eus/es/"
+  }
+},
+{
+  "type": "way",
+  "id": 40149181,
+  "center": {
+    "lat": 42.8422257,
+    "lon": -2.6595813
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Calasanz ikastetxea",
+    "name:es": "Colegio Calasanz",
+    "name:eu": "Calasanz ikastetxea",
+    "short_name": "CPEIPS Calasanz HLBHIP",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "website": "https://www.vitoria.escolapiosemaus.org/es/"
+  }
+},
+{
+  "type": "way",
+  "id": 40162652,
+  "center": {
+    "lat": 42.8381931,
+    "lon": -2.6967329
+  },
+  "tags": {
+    "foot": "yes",
+    "leisure": "park",
+    "name": "Rotonda de la Antonia",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 40163499,
+  "center": {
+    "lat": 42.8455838,
+    "lon": -2.6928363
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Ariznabarrako parkea",
+    "name:es": "Parque de Ariznabarra",
+    "name:eu": "Ariznabarrako parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 40969973,
+  "center": {
+    "lat": 42.8458809,
+    "lon": -2.6827446
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Gerardo Armesto plaza",
+    "name:es": "Plaza Gerardo Armesto",
+    "name:eu": "Gerardo Armesto plaza",
+    "official_name": "Gerardo Armesto plaza / Plaza Gerardo Armesto",
+    "wikidata": "Q118274617"
+  }
+},
+{
+  "type": "way",
+  "id": 40971865,
+  "center": {
+    "lat": 42.8560296,
+    "lon": -2.6872038
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Gazalbideko parkea",
+    "name:es": "Parque de Gazalbide",
+    "name:eu": "Gazalbideko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 41056179,
+  "center": {
+    "lat": 42.8491493,
+    "lon": -2.6861727
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Angel Saenz de Ugarte margolariaren parkea",
+    "name:es": "Parque Pintor Ángel Sáenz de Ugarte",
+    "name:eu": "Angel Saenz de Ugarte margolariaren parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 41265491,
+  "center": {
+    "lat": 42.8320853,
+    "lon": -2.7042822
+  },
+  "tags": {
+    "addr:city": "Armentia",
+    "addr:housenumber": "7",
+    "addr:postcode": "01007",
+    "addr:street": "Ostatu emaileen kalea",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "El Caserón",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 41400679,
+  "center": {
+    "lat": 42.8478359,
+    "lon": -2.6772537
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "college",
+    "education": "college",
+    "name": "Arte eta Lanbide Eskola",
+    "name:es": "Escuela de Artes y Oficios",
+    "name:eu": "Arte eta Lanbide Eskola",
+    "website": "https://w.escueladeartes.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 41683503,
+  "center": {
+    "lat": 42.8461251,
+    "lon": -2.6834695
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Abendaño"
+  }
+},
+{
+  "type": "way",
+  "id": 41683548,
+  "center": {
+    "lat": 42.8477228,
+    "lon": -2.6766807
+  },
+  "tags": {
+    "name": "Peñafloridako kondearen plaza",
+    "name:es": "Plaza del Conde de Peñaflorida",
+    "name:eu": "Peñafloridako kondearen plaza",
+    "official_name": "Peñafloridako kondearen plaza / Plaza del Conde de Peñaflorida",
+    "place": "square",
+    "wikidata": "Q118256188"
+  }
+},
+{
+  "type": "way",
+  "id": 41714812,
+  "center": {
+    "lat": 42.8408845,
+    "lon": -2.6789638
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "5",
+    "addr:postcode": "01007",
+    "addr:street": "Frai Francisco Vitoria ibilbidea",
+    "admin_level": "4",
+    "architect": "Alfredo Baeschlin",
+    "building": "yes",
+    "castle_type": "stately",
+    "government": "presidency",
+    "historic": "castle",
+    "name": "Ajuria Enea",
+    "office": "government",
+    "wikidata": "Q2828884",
+    "wikipedia": "es:Ajuria Enea"
+  }
+},
+{
+  "type": "way",
+  "id": 41791719,
+  "center": {
+    "lat": 42.8388073,
+    "lon": -2.6786201
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "2",
+    "addr:postcode": "01006",
+    "addr:street": "Nafarroa kalea",
+    "admin_level": "4",
+    "building": "yes",
+    "government": "presidency",
+    "name": "Lehendakaritza",
+    "office": "government",
+    "wikidata": "Q12262077",
+    "wikipedia": "es:Lehendakaritza"
+  }
+},
+{
+  "type": "way",
+  "id": 41909650,
+  "center": {
+    "lat": 42.8451656,
+    "lon": -2.6796809
+  },
+  "tags": {
+    "alt_name": "Marianistas; Marias",
+    "amenity": "school",
+    "education": "school",
+    "name": "Santa Maria ikastetxea",
+    "name:es": "Colegio Santa María",
+    "name:eu": "Santa Maria ikastetxea",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria Santa María",
+    "official_name:eu": "Santa María Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPEIPS Santa María HLBHIP",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 41924740,
+  "center": {
+    "lat": 42.8564388,
+    "lon": -2.6820439
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Montehermosoko markesaren lorategiak",
+    "name:es": "Jardínes de la marquesa de Montehermoso",
+    "name:eu": "Montehermosoko markesaren lorategiak"
+  }
+},
+{
+  "type": "way",
+  "id": 41981661,
+  "center": {
+    "lat": 42.8594335,
+    "lon": -2.6650702
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Koldo Mitxelena institutua",
+    "name:es": "Instituto Koldo Mitxelena",
+    "name:eu": "Koldo Mitxelena institutua",
+    "official_name": "Instituto de Educación Secundaria Koldo Mitxelena Bigarren Hezkuntzako Institutua"
+  }
+},
+{
+  "type": "way",
+  "id": 41982476,
+  "center": {
+    "lat": 42.8586669,
+    "lon": -2.6665275
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Zaramagako Udal Frontoia",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 41982477,
+  "center": {
+    "lat": 42.8581232,
+    "lon": -2.6663048
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Zaramaga Udal Futbol Zelaia",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+  }
+},
+{
+  "type": "way",
+  "id": 41982481,
+  "center": {
+    "lat": 42.8588433,
+    "lon": -2.6655935
+  },
+  "tags": {
+    "amenity": "college",
+    "barrier": "fence",
+    "education": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 41985641,
+  "center": {
+    "lat": 42.8572455,
+    "lon": -2.6752982
+  },
+  "tags": {
+    "alt_name": "Escuela Municipal Infantil María de Maeztu",
+    "amenity": "school",
+    "education": "school",
+    "name": "Divino Maestro ikastetxea",
+    "name:es": "Colegio Divino Maestro",
+    "name:eu": "Divino Maestro ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Divino Maestro-María de Maeztu",
+    "official_name:eu": "Divino Maestro-María de Maeztu Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Divino Maestro-María de Maeztu HLHI"
+  }
+},
+{
+  "type": "way",
+  "id": 41986016,
+  "center": {
+    "lat": 42.8580253,
+    "lon": -2.6755918
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Francisco de Vitoria institutua",
+    "name:es": "Instituto Francisco de Vitoria",
+    "name:eu": "Francisco de Vitoria institutua",
+    "official_name": "Instituto de Educación Secundaria Francisco de Vitoria Bigarren Hezkuntzako Institutua",
+    "official_name:es": "Instituto de Educación Secundaria Francisco de Vitoria",
+    "official_name:eu": "Francisco de Vitoria Bigarren Hezkuntzako Ikastetxea",
+    "short_name:es": "IES Francisco de Vitoria",
+    "short_name:eu": "Francisco de Vitoria BHI"
+  }
+},
+{
+  "type": "way",
+  "id": 42028324,
+  "center": {
+    "lat": 42.8524637,
+    "lon": -2.6559127
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Arantzabelako frontoia",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 42028549,
+  "center": {
+    "lat": 42.8498939,
+    "lon": -2.6563903
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Teresa Sánchez de Bilbao parkea",
+    "name:es": "Parque Teresa Sánchez de Bilbao",
+    "name:eu": "Teresa Sánchez de Bilbao parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 42066484,
+  "center": {
+    "lat": 42.8437918,
+    "lon": -2.6547738
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Campo de Futbol los Astrónomos",
+    "sport": "soccer",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 42102054,
+  "center": {
+    "lat": 42.8426283,
+    "lon": -2.6649601
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Ekialdea I institutua",
+    "name:es": "Instituto Ekialdea I",
+    "name:eu": "Ekialdea I institutua",
+    "official_name": "Instituto de Educación Secundaria Ekialde I Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Ekialde I BHI"
+  }
+},
+{
+  "type": "way",
+  "id": 42153709,
+  "center": {
+    "lat": 42.8597134,
+    "lon": -2.6906569
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "San Prudencio ikastetxea",
+    "name:es": "Colegio San Prudencio",
+    "name:eu": "San Prudencio ikastetxea",
+    "short_name": "CPEIPS San Prudencio HLBHIP",
+    "website": "https://colegiosanprudencio.net/es"
+  }
+},
+{
+  "type": "way",
+  "id": 42153953,
+  "center": {
+    "lat": 42.8606592,
+    "lon": -2.6911264
+  },
+  "tags": {
+    "alt_name": "TokiEder Ikastola Herri Ikastetxea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Toki Eder ikastola",
+    "short_name": "CEIP Toki Eder Ikastola HLHI",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 42403634,
+  "center": {
+    "lat": 42.8530059,
+    "lon": -2.6784451
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Presentación de María ikastetxea",
+    "name:es": "Colegio Presentación de María",
+    "name:eu": "Presentación de María ikastetxea",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria Presentación de María",
+    "official_name:eu": "Presentación de María Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPEIPS Presentación de María HLBHIP",
+    "website": "https://presentaciondemaria.org/vitoria/"
+  }
+},
+{
+  "type": "way",
+  "id": 42979176,
+  "center": {
+    "lat": 42.8582170,
+    "lon": -2.6937520
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:postcode": "01010",
+    "addr:street": "Espoz y Mina kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Barrutia ikastola",
+    "nohousenumber": "yes",
+    "short_name": "CEIP Barrutia Ikastola HLHI",
+    "website": "https://www.barrutia.eus/"
+  }
+},
+{
+  "type": "way",
+  "id": 42979178,
+  "center": {
+    "lat": 42.8588458,
+    "lon": -2.6930346
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Barrutia ikastola",
+    "short_name": "CEIP Barrutia Ikastola HLHI",
+    "website": "https://www.barrutia.eus/"
+  }
+},
+{
+  "type": "way",
+  "id": 43711151,
+  "center": {
+    "lat": 42.8370439,
+    "lon": -2.6862477
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Beti Jai frontoiak",
+    "name:es": "Frontones Beti Jai",
+    "name:eu": "Beti Jai frontoiak",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 43711440,
+  "center": {
+    "lat": 42.8435203,
+    "lon": -2.6594941
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "17",
+    "addr:postcode": "01003",
+    "addr:street": "Federico Baraibar kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Ángel Ganivet ikastetxea",
+    "name:es": "Colegio Ángel Ganivet",
+    "name:eu": "Ángel Ganivet ikastetxea",
+    "short_name": "CEP Ángel Ganivet LHI",
+    "website": "https://www.angelganivet.eus/es/"
+  }
+},
+{
+  "type": "way",
+  "id": 43793699,
+  "center": {
+    "lat": 42.8331784,
+    "lon": -2.7013460
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Armentiako zelaiak",
+    "name:es": "Campas de Armentia",
+    "name:eu": "Armentiako zelaiak"
+  }
+},
+{
+  "type": "way",
+  "id": 44598456,
+  "center": {
+    "lat": 42.8438505,
+    "lon": -2.6681800
+  },
+  "tags": {
+    "area": "yes",
+    "highway": "pedestrian",
+    "name": "Babesgabetuen Andre Mariaren plaza",
+    "name:es": "Plaza de Nuestra Señora de los Desamparados",
+    "name:eu": "Babesgabetuen Andre Mariaren plaza",
+    "official_name": "Babesgabetuen Andre Mariaren plaza / Plaza de Nuestra Señora de los Desamparados",
+    "place": "square",
+    "wikidata": "Q116031827",
+    "wikipedia": "es:Plaza de Nuestra Señora de los Desamparados"
+  }
+},
+{
+  "type": "way",
+  "id": 44674003,
+  "center": {
+    "lat": 42.8571963,
+    "lon": -2.6982086
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Sansomendi parkea",
+    "name:es": "Parque de Sansomendi",
+    "name:eu": "Sansomendi parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 44784854,
+  "center": {
+    "lat": 42.8566769,
+    "lon": -2.6994423
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Sansomendi ikastetxea",
+    "name:es": "Colegio Sansomendi",
+    "name:eu": "Sansomendi ikastetxea",
+    "old_name": "IES Miguel de Unamuno BHI",
+    "short_name": "CPI Sansomendi IPI"
+  }
+},
+{
+  "type": "way",
+  "id": 44784857,
+  "center": {
+    "lat": 42.8561742,
+    "lon": -2.7007783
+  },
+  "tags": {
+    "alt_name": "Escolapias Vitoria",
+    "amenity": "school",
+    "education": "school",
+    "name": "Paula Montal ikastetxea",
+    "name:es": "Colegio Paula Montal",
+    "name:eu": "Paula Montal ikastetxea",
+    "short_name": "CPEIPS Paula Montal HLBHIP",
+    "website": "https://escolapiasvitoria.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 44785058,
+  "center": {
+    "lat": 42.8576608,
+    "lon": -2.6951637
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Antonio Forniés-Manuel de Falla ikastetxea",
+    "name:es": "Colegio Antonio Forniés-Manuel de Falla",
+    "name:eu": "Antonio Forniés-Manuel de Falla ikastetxea",
+    "short_name": "CEP Antonio Forniés - Manuel de Falla LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 44821252,
+  "center": {
+    "lat": 42.8480251,
+    "lon": -2.6763445
+  },
+  "tags": {
+    "building": "yes",
+    "government": "administrative",
+    "name": "Eusko Jaurlaritzako ordezkaritza",
+    "name:es": "Delegación del Gobierno Vasco",
+    "name:eu": "Eusko Jaurlaritzako ordezkaritza",
+    "note": "L-M-X-J 9a13h V 9a12h",
+    "office": "government",
+    "phone": "+34 945016865"
+  }
+},
+{
+  "type": "way",
+  "id": 44950268,
+  "center": {
+    "lat": 42.8502907,
+    "lon": -2.6607402
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "San Jose plaza",
+    "name:es": "Plaza de San José",
+    "name:eu": "San Jose plaza",
+    "official_name": "San Jose plaza / Plaza de San José",
+    "place": "square",
+    "surface": "asphalt",
+    "wikidata": "Q118368612"
+  }
+},
+{
+  "type": "way",
+  "id": 44954125,
+  "center": {
+    "lat": 42.8672971,
+    "lon": -2.6906434
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Katalunia plaza",
+    "name:ca": "Plaça de Catalunya",
+    "name:es": "Plaza de Cataluña",
+    "name:eu": "Katalunia plaza",
+    "official_name": "Katalunia plaza / Plaza de Cataluña"
+  }
+},
+{
+  "type": "way",
+  "id": 45017050,
+  "center": {
+    "lat": 42.8702153,
+    "lon": -2.7040458
+  },
+  "tags": {
+    "alt_name:es": "Parque de Atxa",
+    "alt_name:eu": "Atxako parkea",
+    "leisure": "park",
+    "name": "Zadorrako parkea",
+    "name:es": "Parque del Zadorra",
+    "name:eu": "Zadorrako parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 45099839,
+  "center": {
+    "lat": 42.8291502,
+    "lon": -2.6603896
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Olarizuko lorategi botanikoa",
+    "name:es": "Jardín botánico de Olarizu",
+    "name:eu": "Olarizuko lorategi botanikoa",
+    "wikidata": "Q12265086"
+  }
+},
+{
+  "type": "way",
+  "id": 45202239,
+  "center": {
+    "lat": 42.8456194,
+    "lon": -2.6608937
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "15B",
+    "addr:postcode": "01003",
+    "addr:street": "Judimendi hiribidea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Judimendi ikastetxea",
+    "name:es": "Colegio Judimendi",
+    "name:eu": "Judimendi ikastetxea",
+    "operator": "Eusko Jaurlaritza / Gobierno Vasco",
+    "short_name": "CEP Judimendi LHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 45202992,
+  "center": {
+    "lat": 42.8379432,
+    "lon": -2.6640356
+  },
+  "tags": {
+    "foot": "yes",
+    "leisure": "park",
+    "name": "Karta plazatxoa",
+    "name:es": "Plazuela de los Naipes",
+    "name:eu": "Karta plazatxoa",
+    "official_name": "Karta plazatxoa / Plazuela de los Naipes"
+  }
+},
+{
+  "type": "way",
+  "id": 45314351,
+  "center": {
+    "lat": 42.8543712,
+    "lon": -2.6260524
+  },
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Arkaute Nekazaritza lanbide heziketa",
+    "name:es": "Formación Profesional Agrario Arkaute",
+    "name:eu": "Arkaute Nekazaritza lanbide heziketa",
+    "old_name": "IES Agrario Arkaute BHI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "website": "https://arkaute.hezkuntza.net/es/presentacion-e-historia"
+  }
+},
+{
+  "type": "way",
+  "id": 45342714,
+  "center": {
+    "lat": 42.8224725,
+    "lon": -2.6976727
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "101",
+    "addr:postcode": "01194",
+    "addr:street": "Lasarteko atea",
+    "amenity": "school",
+    "contact:email": "posta@olabide.eus",
+    "contact:phone": "+34 945 01 19 63",
+    "education": "school",
+    "isced:level": "0;1;2;3",
+    "name": "Olabide ikastola",
+    "name:etymology": "Padre Raimundo Olabide",
+    "name:etymology:wikidata": "Q3417752",
+    "name:etymology:wikipedia": "eu:Erramun Olabide",
+    "official_name": "Centro Privado de Educación Infantil, Primaria y Secundaria Padre Raimundo Olabide Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria Padre Raimundo Olabide",
+    "official_name:eu": "Padre Raimundo Olabide Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "operator:type": "cooperative",
+    "ref": "010188",
+    "short_name": "CPEIPS Padre Raimundo Olabide HLBHIP",
+    "short_name:es": "CPEIPS Padre Raimundo Olabide",
+    "short_name:eu": "Padre Raimundo Olabide HLBHIP",
+    "website": "https://www.olabideikastola.eus/",
+    "wikidata": "Q7082907",
+    "wikipedia": "eu:Olabide ikastola"
+  }
+},
+{
+  "type": "way",
+  "id": 45474575,
+  "center": {
+    "lat": 42.8473176,
+    "lon": -2.6756890
+  },
+  "tags": {
+    "alt_name": "DFA",
+    "building": "government",
+    "building:levels": "3",
+    "government": "administrative",
+    "height": "9",
+    "name": "Arabako Foru Aldundia",
+    "name:es": "Diputación Foral de Álava",
+    "name:eu": "Arabako Foru Aldundia",
+    "nohousenumber": "yes",
+    "office": "government",
+    "wheelchair": "yes",
+    "wikidata": "Q3036440",
+    "wikipedia": "es:Diputación Foral de Álava"
+  }
+},
+{
+  "type": "way",
+  "id": 45514353,
+  "center": {
+    "lat": 42.8463579,
+    "lon": -2.6776707
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Urkide ikastetxea",
+    "name:es": "Colegio Urkide",
+    "name:eu": "Urkide ikastetxea",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria Urkide",
+    "official_name:eu": "Urkide Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPEIPS Urkide HLBHIP"
+  }
+},
+{
+  "type": "way",
+  "id": 45657903,
+  "center": {
+    "lat": 42.8546217,
+    "lon": -2.6828803
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "San Viator ikastetxea",
+    "name:es": "Colegio San Viator",
+    "name:eu": "San Viator ikastetxea",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria San Viator",
+    "official_name:eu": "San Viator Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPEIPS San Viator HLBHIP",
+    "website": "https://sanviator.es/"
+  }
+},
+{
+  "type": "way",
+  "id": 45661413,
+  "center": {
+    "lat": 42.8585703,
+    "lon": -2.6884216
+  },
+  "tags": {
+    "government": "administrative",
+    "landuse": "commercial",
+    "name": "Eusko Jaurlaritza",
+    "name:es": "Gobierno Vasco",
+    "name:eu": "Eusko Jaurlaritza",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 45690003,
+  "center": {
+    "lat": 42.8480447,
+    "lon": -2.6728657
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "3",
+    "addr:postcode": "01001",
+    "addr:street": "Frai Zacarias Martinez kalea",
+    "building": "yes",
+    "check_date:opening_hours": "2024-08-18",
+    "description": "Udal bulegoak",
+    "name": "Edificio Fray Zacarías",
+    "office": "government",
+    "opening_hours:signed": "no",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 45690012,
+  "center": {
+    "lat": 42.8493453,
+    "lon": -2.6753259
+  },
+  "tags": {
+    "name": "Alamedako Markesaren plaza",
+    "name:es": "Plaza Marqués de la Alameda",
+    "name:eu": "Alamedako Markesaren plaza",
+    "official_name": "Alamedako Markesaren plaza / Plaza Marqués de la Alameda",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 45690013,
+  "center": {
+    "lat": 42.8476442,
+    "lon": -2.6718624
+  },
+  "tags": {
+    "building": "yes",
+    "check_date:opening_hours": "2024-08-18",
+    "description": "Udal bulegoak",
+    "name": "Casa abierta - piso de acogida - Aterpe",
+    "office": "government",
+    "opening_hours:signed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 45756026,
+  "center": {
+    "lat": 42.8359630,
+    "lon": -2.6846230
+  },
+  "tags": {
+    "alt_name": "Mendizabala ikastetxea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Mendizabala institutua",
+    "name:es": "Instituto Mendizabala",
+    "name:eu": "Mendizabala institutua",
+    "short_name": "IEFPS Mendizabala GLHBI",
+    "website": "https://www.mendizabala.eus/"
+  }
+},
+{
+  "type": "way",
+  "id": 45774160,
+  "center": {
+    "lat": 42.8675487,
+    "lon": -2.6462732
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "18",
+    "addr:postcode": "01013",
+    "addr:street": "Urrundi kalea",
+    "building": "yes",
+    "name": "Osalan",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 47083059,
+  "center": {
+    "lat": 42.8471031,
+    "lon": -2.6674869
+  },
+  "tags": {
+    "area": "yes",
+    "highway": "pedestrian",
+    "name": "Ospitale plaza",
+    "name:es": "Plaza del Hospital",
+    "name:eu": "Ospitale plaza",
+    "official_name": "Ospitale plaza / Plaza del Hospital",
+    "old_name": "Plaza de los guardias",
+    "place": "square",
+    "wikidata": "Q116180448",
+    "wikipedia": "es:Plaza del Hospital (Vitoria)"
+  }
+},
+{
+  "type": "way",
+  "id": 47932350,
+  "center": {
+    "lat": 42.8533993,
+    "lon": -2.6736734
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Santo Domingo plaza",
+    "name:es": "Plaza Santo Domingo",
+    "name:eu": "Santo Domingo plaza",
+    "official_name": "Santo Domingo plaza / Plaza Santo Domingo",
+    "place": "square",
+    "surface": "concrete",
+    "wikidata": "Q115402590",
+    "wikipedia": "es:Plaza de Santo Domingo (Vitoria)"
+  }
+},
+{
+  "type": "way",
+  "id": 49186355,
+  "center": {
+    "lat": 42.8521000,
+    "lon": -2.6886758
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "9",
+    "addr:postcode": "01009",
+    "addr:street": "Mexiko kalea",
+    "addr:street:es": "Calle México",
+    "addr:street:eu": "Mexiko kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Abendaño ikastola",
+    "short_name": "CEP Abendaño Ikastola LHI",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://www.abendanoikastola.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 53802167,
+  "center": {
+    "lat": 42.8518135,
+    "lon": -2.6543497
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Arantzabela ikastola",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Arantzabela Ikastola",
+    "official_name:eu": "Arantzabela Ikastola Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Arantzabela Ikastola HLHI",
+    "website": "https://arantzabelaikastola.hezkuntza.net/eu/inicio1"
+  }
+},
+{
+  "type": "way",
+  "id": 53802664,
+  "center": {
+    "lat": 42.8497526,
+    "lon": -2.6524561
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Salburua ikastetxea",
+    "name:es": "Colegio Salburua",
+    "name:eu": "Salburua ikastetxea",
+    "short_name": "CEP Salburua LHI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 55297101,
+  "center": {
+    "lat": 42.8452969,
+    "lon": -2.6519092
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Ekialdeko parkea",
+    "name:es": "Parque del Este",
+    "name:eu": "Ekialdeko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 55847941,
+  "center": {
+    "lat": 42.8685461,
+    "lon": -2.6906663
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Ibaiondo ikastetxea",
+    "name:es": "Colegio Ibaiondo",
+    "name:eu": "Ibaiondo ikastetxea",
+    "short_name": "CEP Ibaiondo LHI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 57928283,
+  "center": {
+    "lat": 42.8323794,
+    "lon": -2.6853524
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "IVEF Futbol Zelaia",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 76829362,
+  "center": {
+    "lat": 42.8577332,
+    "lon": -2.6771344
+  },
+  "tags": {
+    "amenity": "language_school",
+    "building": "yes",
+    "education": "language_school",
+    "name": "Udaberria euskaltegia",
+    "website": "https://www.udaberria.eus/es/"
+  }
+},
+{
+  "type": "way",
+  "id": 77465599,
+  "center": {
+    "lat": 42.8605220,
+    "lon": -2.6633795
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "3",
+    "addr:postcode": "01013",
+    "addr:street": "Zaramaga kalea",
+    "building": "yes",
+    "check_date": "2025-02-22",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Sercotel Boulevard Vitoria Hotel",
+    "phone": "+34 945 180400",
+    "rooms": "90",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.sercotelhoteles.com/hotel-boulevard-vitoria/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 77615432,
+  "center": {
+    "lat": 42.8377008,
+    "lon": -2.6675454
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Maurice Ravel lorategia",
+    "name:es": "Jardines Maurice Ravel",
+    "name:eu": "Maurice Ravel lorategia",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 79598452,
+  "center": {
+    "lat": 42.8377567,
+    "lon": -2.6737496
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Maria Maeztu parkea",
+    "name:es": "Parque María de Maestu",
+    "name:eu": "Maria Maeztu parkea",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 79679500,
+  "center": {
+    "lat": 42.8393872,
+    "lon": -2.6756613
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "14",
+    "addr:postcode": "01006",
+    "addr:street": "Nieves Cano kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Federico Baraibar institutua",
+    "name:es": "Instituto Federico Baraibar",
+    "name:eu": "Federico Baraibar institutua",
+    "short_name": "IES Federico Baraibar BHI"
+  }
+},
+{
+  "type": "way",
+  "id": 81102766,
+  "center": {
+    "lat": 42.8614914,
+    "lon": -2.6579995
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "23",
+    "addr:postcode": "01013",
+    "addr:street": "Betoñuko atea",
+    "amenity": "college",
+    "building": "yes",
+    "description": "Arte eta Goimailako Diseinu Eskola",
+    "education": "college",
+    "name": "IDarte",
+    "name:es": "IDarte",
+    "name:eu": "IDarte",
+    "website": "https://www.idarte.eus/"
+  }
+},
+{
+  "type": "way",
+  "id": 81245294,
+  "center": {
+    "lat": 42.8566816,
+    "lon": -2.6838301
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "4",
+    "addr:postcode": "01009",
+    "addr:street": "San Viator kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Luis Dorao ikastetxea",
+    "name:es": "Colegio Luis Dorao",
+    "name:eu": "Luis Dorao ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Luis Dorao",
+    "official_name:eu": "Luis Dorao Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Luis Dorao HLHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 81245303,
+  "center": {
+    "lat": 42.8556215,
+    "lon": -2.6863687
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Luis Dorao ikastetxea",
+    "name:es": "Colegio Luis Dorao",
+    "name:eu": "Luis Dorao ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Luis Dorao",
+    "official_name:eu": "Luis Dorao Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Luis Dorao HLHI"
+  }
+},
+{
+  "type": "way",
+  "id": 82077854,
+  "center": {
+    "lat": 42.8432036,
+    "lon": -2.6894837
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "10",
+    "addr:postcode": "01007",
+    "addr:street": "Ariznabarra kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Miguel de Cervantes ikastetxea",
+    "name:es": "Colegio Miguel de Cervantes",
+    "name:eu": "Miguel de Cervantes ikastetxea",
+    "short_name": "CEP Miguel de Cervantes LHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 82254379,
+  "center": {
+    "lat": 42.8358454,
+    "lon": -2.6774154
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Ramiro de Maeztu institutua",
+    "name:es": "Instituto Ramiro de Maeztu",
+    "name:eu": "Ramiro de Maeztu institutua",
+    "short_name": "IBD Ramiro De Maeztu UBI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 82254384,
+  "center": {
+    "lat": 42.8350289,
+    "lon": -2.6810982
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Virgen Niña ikastetxea",
+    "name:es": "Colegio Virgen Niña",
+    "name:eu": "Virgen Niña ikastetxea",
+    "short_name": "CPEIPS Virgen Niña HLBHIP",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 82254392,
+  "center": {
+    "lat": 42.8400362,
+    "lon": -2.6812761
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Delegación del Gobierno",
+    "office": "government",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 93947366,
+  "center": {
+    "lat": 42.8313883,
+    "lon": -2.7137444
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Tiro zelaia",
+    "name:es": "Campo de tiro",
+    "name:eu": "Tiro zelaia",
+    "sport": "shooting"
+  }
+},
+{
+  "type": "way",
+  "id": 94961654,
+  "center": {
+    "lat": 42.8388524,
+    "lon": -2.6634342
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "10",
+    "addr:postcode": "01006",
+    "addr:street": "Triana kalea",
+    "amenity": "college",
+    "barrier": "fence",
+    "education": "college",
+    "name": "Ignacio Ellacuria Udal Ikastegia",
+    "name:es": "Centro Municipal Ignacio Ellacuría",
+    "name:eu": "Ignacio Ellacuria Udal Ikastegia",
+    "website": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?lang=es&locale=es&idioma=es&uid=7f66540b_121cd8dcb13__7fbf"
+  }
+},
+{
+  "type": "way",
+  "id": 99806336,
+  "center": {
+    "lat": 42.8446326,
+    "lon": -2.6551797
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1",
+    "addr:postcode": "01003",
+    "addr:street": "Astronomo kalea",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Astronomoak trinketea",
+    "name:es": "Trinquete Los Astrónomos",
+    "name:eu": "Astronomoak trinketea",
+    "source": "GeoVitoria-Gasteiz",
+    "sport": "pelota",
+    "wikidata": "Q118342206"
+  }
+},
+{
+  "type": "way",
+  "id": 122282222,
+  "center": {
+    "lat": 42.8365845,
+    "lon": -2.6648048
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "education": "college",
+    "name": "Adurtza Lanerako Zentroa",
+    "operator": "Arabako Foru Aldundia",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 122282230,
+  "center": {
+    "lat": 42.8365737,
+    "lon": -2.6644258
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "building:levels": "2",
+    "education": "school",
+    "name": "Paulo Freire (Adurtza) helduen ezkuntzako ikastetxea",
+    "name:es": "Centro de Educación de Personas Adultas Paulo Freire (Adurza)",
+    "name:eu": "Paulo Freire (Adurtza) helduen ezkuntzako ikastetxea",
+    "short_name": "CEPA Paulo Freire HHI",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 154096652,
+  "center": {
+    "lat": 42.8506888,
+    "lon": -2.6973229
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Borinbizkarreko parkea",
+    "name:es": "Parque de Borinbizkarra",
+    "name:eu": "Borinbizkarreko parkea",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 154096655,
+  "center": {
+    "lat": 42.8470653,
+    "lon": -2.6991449
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Zabalgana ikastetxea",
+    "name:es": "Colegio Zabalgana",
+    "name:eu": "Zabalgana ikastetxea",
+    "short_name": "CEIP Zabalgana HLHI",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 154913601,
+  "center": {
+    "lat": 42.8523084,
+    "lon": -2.6910328
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Máximo Casado lorategia",
+    "name:es": "Jardines Máximo Casado",
+    "name:eu": "Máximo Casado lorategia"
+  }
+},
+{
+  "type": "way",
+  "id": 157422605,
+  "center": {
+    "lat": 42.8535761,
+    "lon": -2.6859722
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:postcode": "01009",
+    "addr:street": "Vicente Gonzalez de Etxabarri kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Miguel de Unamuno institutua",
+    "name:es": "Instituto Miguel de Unamuno",
+    "name:eu": "Miguel de Unamuno institutua",
+    "official_name": "Instituto de Educación Secundaria Miguel de Unamuno Bigarren Hezkuntzako Institutua",
+    "official_name:es": "Instituto de Educación Secundaria Miguel de Unamuno",
+    "official_name:eu": "Miguel de Unamuno Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Miguel de Unamuno BHI",
+    "website": "https://migueldeunamunovitoria.hezkuntza.net/es",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 160759964,
+  "center": {
+    "lat": 42.8539962,
+    "lon": -2.7062902
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "33",
+    "addr:postcode": "01010",
+    "addr:street": "Oto hiribidea",
+    "amenity": "college",
+    "barrier": "fence",
+    "education": "college",
+    "name": "Eraiken",
+    "old_name": "IES Construcción BHI",
+    "website": "https://eraiken.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 165816643,
+  "center": {
+    "lat": 42.8591429,
+    "lon": -2.6719524
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Cándido Ruiz de Garibay ikastetxea",
+    "name:es": "Colegio Cándido Ruiz de Garibay",
+    "name:eu": "Cándido Ruiz de Garibay ikastetxea",
+    "official_name:es": "Colegio Público Cándido Ruíz de Garibay",
+    "short_name": "CEP Candido Ruiz de Garibay-Andra Mari LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 165818054,
+  "center": {
+    "lat": 42.8551664,
+    "lon": -2.6692984
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Koldo Mitxelena institutua",
+    "name:es": "Instituto Koldo Mitxelena",
+    "name:eu": "Koldo Mitxelena institutua",
+    "official_name": "Instituto de Educación Secundaria Koldo Mitxelena Bigarren Hezkuntzako Institutua",
+    "official_name:es": "Instituto de Educación Secundaria Koldo Mitxelena",
+    "official_name:eu": "Koldo Mitxelena Bigarren Hezkuntzako Institutua"
+  }
+},
+{
+  "type": "way",
+  "id": 203556299,
+  "center": {
+    "lat": 42.8612909,
+    "lon": -2.6988548
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Lakuabizkarra ikastetxea",
+    "name:es": "Colegio Lakuabizkarra",
+    "name:eu": "Lakuabizkarra ikastetxea",
+    "short_name": "CEP Lakuabizkarra LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 203557927,
+  "center": {
+    "lat": 42.8603533,
+    "lon": -2.6887026
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Mendebaldea institutua",
+    "name:es": "Instituto Mendebaldea",
+    "name:eu": "Mendebaldea institutua",
+    "official_name": "Instituto de Educación Secundaria Mendebaldea Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Mendebaldea BHI"
+  }
+},
+{
+  "type": "way",
+  "id": 205023004,
+  "center": {
+    "lat": 42.8513055,
+    "lon": -2.6628562
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Antonio López de Guereñu ikastetxea",
+    "name:es": "Colegio Antonio López de Guereñu",
+    "name:eu": "Antonio López de Guereñu ikastetxea",
+    "short_name": "CEP Antonio López de Guereñu LHI",
+    "website": "http://www.euskalnet.net/guerenu/eskola_cas.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 205030902,
+  "center": {
+    "lat": 42.8339592,
+    "lon": -2.6955488
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Jardines de Uleta",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 207855626,
+  "center": {
+    "lat": 42.8423116,
+    "lon": -2.6694947
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "31",
+    "addr:postcode": "01005",
+    "addr:street": "Manuel Iradier kalea",
+    "alt_name": "Corazonistas Vitoria; Colegio Carmelitas Sagrado Corazón",
+    "amenity": "school",
+    "education": "school",
+    "name": "Sagrado Corazón ikastetxea",
+    "name:es": "Colegio Sagrado Corazón",
+    "name:eu": "Sagrado Corazón ikastetxea",
+    "short_name": "CPEIPS Sagrado Corazón HLBHIP",
+    "website": "http://www.sagradocorazoncarmelitas.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 208044326,
+  "center": {
+    "lat": 42.8497278,
+    "lon": -2.6879188
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Abendaño ikastola",
+    "short_name": "CEP Abendaño Ikastola LHI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "website": "https://www.abendanoikastola.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 208511039,
+  "center": {
+    "lat": 42.8635228,
+    "lon": -2.6815096
+  },
+  "tags": {
+    "addr:street": "Fracisco Xabier Landaburu",
+    "amenity": "school",
+    "education": "school",
+    "name": "Arriagako Haritza Eskola HLHI",
+    "old_name:-2025": "Padre Orbiso ikastetxea/Colegio Padre Orbiso",
+    "old_name:es": "Colegio Padre Orbiso",
+    "old_name:eu": "Padre Orbiso ikastetxea",
+    "short_name": "CEP Padre Orbiso LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 208511040,
+  "center": {
+    "lat": 42.8643481,
+    "lon": -2.6792562
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-03-28",
+    "education": "school",
+    "name": "Arriagako Haritza",
+    "short_name": "CEP Umandi Ikastola LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 208968641,
+  "center": {
+    "lat": 42.8379915,
+    "lon": -2.6936706
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Armentia ikastola",
+    "short_name": "CPEIPS Armentia Ikastola HLBHIP",
+    "source": "geoeuskadi",
+    "website": "https://armentiaikastola.eus/es",
+    "wikidata": "Q21533954",
+    "wikipedia": "eu:Armentia ikastola"
+  }
+},
+{
+  "type": "way",
+  "id": 213131179,
+  "center": {
+    "lat": 42.8589104,
+    "lon": -2.6674859
+  },
+  "tags": {
+    "name": "Laudio plaza",
+    "name:es": "Plaza de Llodio",
+    "name:eu": "Laudio plaza",
+    "official_name": "Laudio plaza / Plaza de Llodio",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 213415483,
+  "center": {
+    "lat": 42.8575189,
+    "lon": -2.7175082
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "62",
+    "addr:postcode": "01010",
+    "addr:street": "Oto hiribidea",
+    "building": "yes",
+    "name": "Domaika",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 214375875,
+  "center": {
+    "lat": 42.8759889,
+    "lon": -2.6786969
+  },
+  "tags": {
+    "addr:street": "Iturrizabala",
+    "amenity": "school",
+    "education": "school",
+    "name": "Abetxuko ikastola",
+    "nohousenumber": "yes",
+    "short_name": "CEP Abetxuko Ikastola LHI"
+  }
+},
+{
+  "type": "way",
+  "id": 215018354,
+  "center": {
+    "lat": 42.8558002,
+    "lon": -2.7018108
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "7",
+    "addr:postcode": "01010",
+    "addr:street": "Paula Montal kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Sansomendi ikastetxea",
+    "name:es": "Colegio Sansomendi",
+    "name:eu": "Sansomendi ikastetxea",
+    "short_name": "CPI Sansomendi IPI",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://ipisansomendi.net/"
+  }
+},
+{
+  "type": "way",
+  "id": 235126609,
+  "center": {
+    "lat": 42.8573208,
+    "lon": -2.6928069
+  },
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Loreto Arriolako bolatokia",
+    "name:es": "Bolera de Loreto Arriola",
+    "name:eu": "Loreto Arriolako bolatokia",
+    "sport": "bowls",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 235127679,
+  "center": {
+    "lat": 42.8608943,
+    "lon": -2.6860145
+  },
+  "tags": {
+    "access": "yes",
+    "covered": "no",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "Bolera de Gabriel Celaya",
+    "note": "1) Bowling alley is poorly maintained and may not be usable. No balls or pins are available on-site.\n2) This alley is for the 'Alaves' variety of bowling.",
+    "sport": "bowls",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 235130698,
+  "center": {
+    "lat": 42.8433451,
+    "lon": -2.6608098
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Judimendi",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235134147,
+  "center": {
+    "lat": 42.8326261,
+    "lon": -2.7036634
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Bolera de Armentia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235134159,
+  "center": {
+    "lat": 42.8524723,
+    "lon": -2.7027566
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Ehariko bolatokia",
+    "name:es": "Bolera de Ali",
+    "name:eu": "Ehariko bolatokia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235203073,
+  "center": {
+    "lat": 42.8169192,
+    "lon": -2.6524047
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Mendiola",
+    "name:es": "Bolera de Mendiola",
+    "name:eu": "Mendiolako Bolatokia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235203522,
+  "center": {
+    "lat": 42.8320998,
+    "lon": -2.6276665
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Otazuko bolatokia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235203608,
+  "center": {
+    "lat": 42.8417111,
+    "lon": -2.6333852
+  },
+  "tags": {
+    "addr:city": "Arkaia",
+    "addr:place": "Arkaia",
+    "addr:postcode": "01193",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Bolera de Arkaia",
+    "nohousenumber": "yes",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235204553,
+  "center": {
+    "lat": 42.8760548,
+    "lon": -2.6548288
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Bolera del Parque de Gamarra",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235204568,
+  "center": {
+    "lat": 42.8775074,
+    "lon": -2.6573952
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Gamarra Mayor",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235366353,
+  "center": {
+    "lat": 42.8391201,
+    "lon": -2.7228966
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Zuazo de Vitoria",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 235960123,
+  "center": {
+    "lat": 42.8359112,
+    "lon": -2.6613216
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Adurtzako parkea",
+    "name:es": "Parque de Adurza",
+    "name:eu": "Adurtzako parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 236828690,
+  "center": {
+    "lat": 42.8492159,
+    "lon": -2.6727224
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Teresa Sánchez de Bilbao parkea",
+    "name:es": "Parque Teresa Sánchez de Bilbao",
+    "name:eu": "Teresa Sánchez de Bilbao parkea",
+    "opening_hours": "Oct-Mar 10:00-20:00; Apr-Sep 10:00-22:00",
+    "wikidata": "Q58280003"
+  }
+},
+{
+  "type": "way",
+  "id": 236865864,
+  "center": {
+    "lat": 42.8682436,
+    "lon": -2.6749099
+  },
+  "tags": {
+    "building": "yes",
+    "government": "building_control",
+    "name": "Eraikuntza Kalitatearen Kontrolerako Laborategia",
+    "name:es": "Laboratorio de Control de la Calidad en la Edificación",
+    "name:eu": "Eraikuntza Kalitatearen Kontrolerako Laborategia",
+    "office": "government",
+    "phone": "+34 945 11 18 00",
+    "website": "https://www.euskadi.eus/gobierno-vasco/laboratorio-control-calidad-vivienda/"
+  }
+},
+{
+  "type": "way",
+  "id": 236866813,
+  "center": {
+    "lat": 42.8765730,
+    "lon": -2.6744777
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Campo Municipal del Abetxuko",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 236867532,
+  "center": {
+    "lat": 42.8780333,
+    "lon": -2.6802240
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Inmaculada Concepción ikastetxea",
+    "name:es": "Colegio Inmaculada Concepción",
+    "name:eu": "Inmaculada Concepción ikastetxea",
+    "short_name": "CPEIPS Inmaculada Concepción HLBHIP",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 239342618,
+  "center": {
+    "lat": 42.8347432,
+    "lon": -2.6500826
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Errekaleorreko frontoia",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 239438218,
+  "center": {
+    "lat": 42.8509428,
+    "lon": -2.6410343
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Palacio de Elorriaga",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 239438483,
+  "center": {
+    "lat": 42.8496721,
+    "lon": -2.6416535
+  },
+  "tags": {
+    "addr:city": "Elorriaga",
+    "addr:housenumber": "9",
+    "addr:place": "Elorriaga",
+    "addr:postcode": "01192",
+    "alt_name:eu": "Zaldunen Batzarraren artxiboa",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Elorriagako Batzar Etxea",
+    "name:es": "Casa de Juntas de Elorriaga",
+    "name:eu": "Elorriagako Batzar Etxea",
+    "phone": "+34 945 28 17 70",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://acoa-ake.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 239440683,
+  "center": {
+    "lat": 42.8619189,
+    "lon": -2.6559169
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Betoñuko bolatokia",
+    "name:es": "Bolera de Betoño",
+    "name:eu": "Betoñuko bolatokia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 240376807,
+  "center": {
+    "lat": 42.8566095,
+    "lon": -2.7111793
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "48",
+    "addr:postcode": "01010",
+    "addr:street": "Oto hiribidea",
+    "building": "yes",
+    "name": "Hotel Gobeo Park",
+    "source": "GeoVitoria-Gasteiz",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 249377578,
+  "center": {
+    "lat": 42.8475623,
+    "lon": -2.6880074
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de San Martín",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 254389742,
+  "center": {
+    "lat": 42.8421513,
+    "lon": -2.6862344
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Ural-Mendi parkea",
+    "name:es": "Parque de Ural-Mendi",
+    "name:eu": "Ural-Mendi parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 261383873,
+  "center": {
+    "lat": 42.8367322,
+    "lon": -2.6773104
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "39",
+    "addr:postcode": "01006",
+    "addr:street": "Araba kalea",
+    "amenity": "college",
+    "education": "college",
+    "name": "Ciudad Jardín lanbide heziketa",
+    "name:es": "Formación Profesional Ciudad Jardín",
+    "name:eu": "Ciudad Jardín lanbide heziketa",
+    "website": "https://ciudadjardin.hezkuntza.net/eu/"
+  }
+},
+{
+  "type": "way",
+  "id": 289526060,
+  "center": {
+    "lat": 42.8660319,
+    "lon": -2.6969309
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "31",
+    "addr:postcode": "01010",
+    "addr:street": "Wellingtongo dukearen kalea",
+    "building": "government",
+    "government": "tax",
+    "name": "Gizarte segurantzaren diruzaintza orokorra",
+    "name:es": "Tesorería General de la Seguridad Social",
+    "name:eu": "Gizarte segurantzaren diruzaintza orokorra",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 290809212,
+  "center": {
+    "lat": 42.8355800,
+    "lon": -2.7085703
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Biñasperi parkea",
+    "name:es": "Parque de Viñaspre",
+    "name:eu": "Biñasperi parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 291175247,
+  "center": {
+    "lat": 42.8719556,
+    "lon": -2.6400832
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Dulantzi ibaiko parkea",
+    "name:es": "Parque del Río Alegría",
+    "name:eu": "Dulantzi ibaiko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 291298879,
+  "center": {
+    "lat": 42.8784830,
+    "lon": -2.6611528
+  },
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Escuela de Hostelería de Gamarra"
+  }
+},
+{
+  "type": "way",
+  "id": 291328190,
+  "center": {
+    "lat": 42.8348529,
+    "lon": -2.6911838
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Parque del Mineral"
+  }
+},
+{
+  "type": "way",
+  "id": 299124504,
+  "center": {
+    "lat": 42.8273100,
+    "lon": -2.7324884
+  },
+  "tags": {
+    "addr:city": "Gometxa",
+    "addr:housenumber": "14",
+    "addr:place": "Gometxa",
+    "addr:postcode": "01195",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Bolera de Gometxa",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 300066494,
+  "center": {
+    "lat": 42.8479174,
+    "lon": -2.7061163
+  },
+  "tags": {
+    "landuse": "allotments",
+    "leisure": "park",
+    "name": "Zabalortu"
+  }
+},
+{
+  "type": "way",
+  "id": 307715745,
+  "center": {
+    "lat": 42.8443225,
+    "lon": -2.6859423
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "25",
+    "addr:postcode": "01008",
+    "addr:street": "Teodoro Dublang margolariaren kalea",
+    "building": "public",
+    "name": "Udal bulegoak",
+    "name:es": "Oficinas municipales",
+    "name:eu": "Udal bulegoak",
+    "office": "government",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 316668890,
+  "center": {
+    "lat": 42.8458609,
+    "lon": -2.6761612
+  },
+  "tags": {
+    "building": "yes",
+    "government": "legislative",
+    "name": "Arabako Biltzar Nagusiak",
+    "name:es": "Juntas Generales de Álava",
+    "name:eu": "Arabako Biltzar Nagusiak",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 365923636,
+  "center": {
+    "lat": 42.8558844,
+    "lon": -2.6608236
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Aranbizkarra ikastola",
+    "short_name": "CEP Aranbizkarra Ikastola LHI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco"
+  }
+},
+{
+  "type": "way",
+  "id": 375123378,
+  "center": {
+    "lat": 42.8483644,
+    "lon": -2.6780263
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "18",
+    "addr:postcode": "01008",
+    "addr:street": "Félix María Samaniego kalea",
+    "building": "service",
+    "government": "tax",
+    "name": "Arabako Ogasun Forala",
+    "name:es": "Hacienda Foral de Álava",
+    "name:eu": "Arabako Ogasun Forala",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 383806386,
+  "center": {
+    "lat": 42.8346420,
+    "lon": -2.6496543
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Saguen plaza",
+    "name:es": "Plaza de los Ratones",
+    "name:eu": "Saguen plaza",
+    "official_name": "Saguen plaza / Plaza de los Ratones"
+  }
+},
+{
+  "type": "way",
+  "id": 407300712,
+  "center": {
+    "lat": 42.8488604,
+    "lon": -2.6730783
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "5",
+    "addr:postcode": "01001",
+    "addr:street": "Frai Zacarias Martinez kalea",
+    "alt_name": "Alde Zaharreko pilotalekua",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Auzolana pilotalekua",
+    "name:es": "Frontón Auzolana",
+    "name:eu": "Auzolana pilotalekua",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 407446680,
+  "center": {
+    "lat": 42.8555003,
+    "lon": -2.6773210
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-11-30",
+    "education": "school",
+    "name": "Luis Elejalde-Rogelia de Álvaro ikastetxea",
+    "name:es": "Colegio Luis Elejalde-Rogelia de Álvaro",
+    "name:eu": "Luis Elejalde-Rogelia de Álvaro ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Luis Elejalde-Rogelia de Álvaro",
+    "official_name:eu": "Luis Elejalde-Rogelia de Álvaro Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Luis Elejalde-Rogelia de Álvaro HLHI"
+  }
+},
+{
+  "type": "way",
+  "id": 408371146,
+  "center": {
+    "lat": 42.8379176,
+    "lon": -2.7088119
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Mariturri ikastetxea",
+    "name:es": "Colegio Mariturri",
+    "name:eu": "Mariturri ikastetxea",
+    "short_name": "CEP Mariturri LHI",
+    "website": "https://www.mariturrieskola.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 409235829,
+  "center": {
+    "lat": 42.8524615,
+    "lon": -2.6678160
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "3",
+    "addr:postcode": "01002",
+    "addr:street": "Estenaga apezpikuaren kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Samaniego ikastetxea",
+    "name:es": "Colegio Samaniego",
+    "name:eu": "Samaniego ikastetxea",
+    "old_name": "CEP Samaniego LHI",
+    "old_name:es": "Colegio de Educación Primaria Samaniego",
+    "old_name:eu": "Samaniego Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CPI Samaniego IPI",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://cpisamaniegoipi.hezkuntza.net/es/inicio1"
+  }
+},
+{
+  "type": "way",
+  "id": 409441465,
+  "center": {
+    "lat": 42.8688337,
+    "lon": -2.6892850
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Gran Hotel Lakua",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "tourism": "hotel",
+    "wheelchair": "yes",
+    "wikidata": "Q111662122"
+  }
+},
+{
+  "type": "way",
+  "id": 409446271,
+  "center": {
+    "lat": 42.8619848,
+    "lon": -2.6865242
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Plaza Ignacio Aldekoa"
+  }
+},
+{
+  "type": "way",
+  "id": 411016097,
+  "center": {
+    "lat": 42.8584342,
+    "lon": -2.6715921
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Paulo Freire (Zaramaga) helduen ezkuntzako ikastetxea",
+    "name:es": "Centro de Educación de Personas Adultas Paulo Freire (Zaramaga)",
+    "name:eu": "Paulo Freire (Zaramaga) helduen ezkuntzako ikastetxea",
+    "short_name": "CEPA Paulo Freire HHI"
+  }
+},
+{
+  "type": "way",
+  "id": 411022863,
+  "center": {
+    "lat": 42.8593187,
+    "lon": -2.6795831
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Paulo Freire (Pío Baroja) helduen ezkuntzako ikastetxea",
+    "name:es": "Centro de Educación de Personas Adultas Paulo Freire (Pío Baroja)",
+    "name:eu": "Paulo Freire (Pío Baroja) helduen ezkuntzako ikastetxea",
+    "old_name": "Pio Baroja ikastetxea",
+    "short_name": "CEPA Paulo Freire HHI",
+    "source": "GeoEuskadi",
+    "website": "https://cepapaulofreire.hezkuntza.net/es/inicio"
+  }
+},
+{
+  "type": "way",
+  "id": 412780961,
+  "center": {
+    "lat": 42.8443670,
+    "lon": -2.6587828
+  },
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Skate Santa Luzia",
+    "sport": "skateboard",
+    "surface": "concrete",
+    "wikidata": "Q56740158"
+  }
+},
+{
+  "type": "way",
+  "id": 416511596,
+  "center": {
+    "lat": 42.8695687,
+    "lon": -2.6847565
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Senda de Aranmangelu"
+  }
+},
+{
+  "type": "way",
+  "id": 442449714,
+  "center": {
+    "lat": 42.8219359,
+    "lon": -2.6976235
+  },
+  "tags": {
+    "access": "private",
+    "leisure": "pitch",
+    "name": "Olabide futbol zelaia",
+    "sport": "soccer",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 460979155,
+  "center": {
+    "lat": 42.8502928,
+    "lon": -2.6789815
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Niño Jesús ikastetxea",
+    "name:es": "Colegio Niño Jesús",
+    "name:eu": "Niño Jesús ikastetxea",
+    "official_name:es": "Centro Privado de Educación Infantil, Primaria y Secundaria Niño Jesús",
+    "official_name:eu": "Niño Jesús Haur, Lehen eta Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPEIPS Niño Jesús HLBHIP",
+    "website": "https://njesusikastetxea.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 461399501,
+  "center": {
+    "lat": 42.8521509,
+    "lon": -2.6702173
+  },
+  "tags": {
+    "name": "Bilbo plaza",
+    "name:es": "Plaza de Bilbao",
+    "name:eu": "Bilbo plaza",
+    "official_name": "Bilbo plaza / Plaza de Bilbao",
+    "place": "square",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 469652081,
+  "center": {
+    "lat": 42.8426380,
+    "lon": -2.6782781
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "dog_park",
+    "name": "Paseo de la Música",
+    "name:etymology:wikidata": "Q638"
+  }
+},
+{
+  "type": "way",
+  "id": 494916015,
+  "center": {
+    "lat": 42.8492426,
+    "lon": -2.6690394
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "education": "school",
+    "name": "Paulo Freire (Frantzia) helduen ezkuntzako ikastetxea",
+    "name:es": "Centro de Educación de Personas Adultas Paulo Freire (Francia)",
+    "name:eu": "Paulo Freire (Frantzia) helduen ezkuntzako ikastetxea",
+    "official_name:es": "Centro de Educación de Personas Adultas Paulo Freire",
+    "official_name:eu": "Helduen Hezkuntzako Ikastetxea",
+    "short_name": "CEPA Paulo Freire HHI"
+  }
+},
+{
+  "type": "way",
+  "id": 498372282,
+  "center": {
+    "lat": 42.8517144,
+    "lon": -2.6873042
+  },
+  "tags": {
+    "name": "San Martin Abendañokoaren plaza",
+    "name:es": "Plaza San Martín de Abendaño",
+    "name:eu": "San Martin Abendañokoaren plaza",
+    "official_name": "San Martin Abendañokoaren plaza / Plaza San Martín de Abendaño",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 498892166,
+  "center": {
+    "lat": 42.8391036,
+    "lon": -2.6726122
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Egibide-Nieves Cano",
+    "old_name:es": "Instituto Diocesanas Nieves Cano",
+    "old_name:eu": "Diocesanas Nieves Cano institutua",
+    "short_name": "CPES Egibide-Nieves Cano BHIP",
+    "website": "https://www.egibide.org/campus-nieves-cano/"
+  }
+},
+{
+  "type": "way",
+  "id": 504797229,
+  "center": {
+    "lat": 42.8468552,
+    "lon": -2.6885197
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "San Martin parkea",
+    "name:es": "Parque de San Martín",
+    "name:eu": "San Martin parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 509847385,
+  "center": {
+    "lat": 42.8565919,
+    "lon": -2.6751672
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-11-30",
+    "education": "school",
+    "name": "Divino Maestro ikastetxea",
+    "name:es": "Colegio Divino Maestro",
+    "name:eu": "Divino Maestro ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Divino Maestro-María de Maeztu",
+    "official_name:eu": "Divino Maestro-María de Maeztu Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Divino Maestro-María de Maeztu HLHI"
+  }
+},
+{
+  "type": "way",
+  "id": 516707396,
+  "center": {
+    "lat": 42.8795087,
+    "lon": -2.6365884
+  },
+  "tags": {
+    "addr:city": "Arzubiaga",
+    "addr:postcode": "01520",
+    "addr:street": "Azuako errepidea",
+    "landuse": "animal_keeping",
+    "leisure": "dog_park",
+    "name": "Centro Canino Zurbano",
+    "nohousenumber": "yes",
+    "phone": "+34 945100557",
+    "website": "https://www.centrocaninozurbano.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 544133928,
+  "center": {
+    "lat": 42.8363854,
+    "lon": -2.6764670
+  },
+  "tags": {
+    "alt_name": "Salesianas Vitoria",
+    "amenity": "school",
+    "education": "school",
+    "name": "Nazareth ikastetxea",
+    "name:es": "Colegio Nazareth",
+    "name:eu": "Nazareth ikastetxea",
+    "short_name": "CPEIPS Nazareth HLBHIP",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "website": "https://vitoria.salesianas.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 550008723,
+  "center": {
+    "lat": 42.8542305,
+    "lon": -2.6763524
+  },
+  "tags": {
+    "name": "Pascual Andagoia plaza",
+    "name:es": "Plaza de Pascual de Andagoya",
+    "name:eu": "Pascual Andagoia plaza",
+    "official_name": "Plaza de Pascual de Andagoya / Pascual Andagoia plaza",
+    "place": "square",
+    "short_name": "Plaza Andagoya"
+  }
+},
+{
+  "type": "way",
+  "id": 559070951,
+  "center": {
+    "lat": 42.8692372,
+    "lon": -2.6845213
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Las Casitas"
+  }
+},
+{
+  "type": "way",
+  "id": 563331264,
+  "center": {
+    "lat": 42.8334291,
+    "lon": -2.6608203
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Jose Maria Egiluz parkea",
+    "name:es": "Parque José María Eguíluz",
+    "name:eu": "Jose Maria Egiluz parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 570392416,
+  "center": {
+    "lat": 42.8403637,
+    "lon": -2.6782512
+  },
+  "tags": {
+    "alt_name": "Corazonistas Vitoria; Colegio Carmelitas Sagrado Corazón",
+    "amenity": "school",
+    "education": "school",
+    "name": "Sagrado Corazón ikastetxea",
+    "name:es": "Colegio Sagrado Corazón",
+    "name:eu": "Sagrado Corazón ikastetxea",
+    "short_name": "CPEIPS Sagrado Corazón HLBHIP",
+    "source": "GeoEuskadi"
+  }
+},
+{
+  "type": "way",
+  "id": 570463058,
+  "center": {
+    "lat": 42.8404552,
+    "lon": -2.6806763
+  },
+  "tags": {
+    "alt_name": "Vera Cruz ikastetxea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Vera-Cruz ikastetxea",
+    "name:es": "Colegio Vera-Cruz",
+    "name:eu": "Vera-Cruz ikastetxea",
+    "short_name": "CPEIPS Vera Cruz HLBHIP",
+    "source": "GeoEuskadi",
+    "website": "https://www.colegioveracruz.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 570790911,
+  "center": {
+    "lat": 42.8370219,
+    "lon": -2.6846060
+  },
+  "tags": {
+    "amenity": "language_school",
+    "education": "language_school",
+    "name": "Gasteizko hizkuntza-eskola ofiziala",
+    "name:es": "Escuela Oficial de Idiomas de Vitoria",
+    "name:eu": "Gasteizko hizkuntza-eskola ofiziala",
+    "network": "Escuelas Oficiales de Idiomas",
+    "network:short": "EOI",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "website": "https://eoivitoriaheo.hezkuntza.net/es/hasiera",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 571732712,
+  "center": {
+    "lat": 42.8440393,
+    "lon": -2.7073582
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Zabalgana institutua",
+    "name:es": "Instituto Zabalgana",
+    "name:eu": "Zabalgana institutua",
+    "official_name": "Instituto de Educación Secundaria Zabalgana Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Zabalgana BHI",
+    "source": "GEOEuskadi",
+    "website": "http://www.zabalganabhi.hezkuntza.net/es/inicio1"
+  }
+},
+{
+  "type": "way",
+  "id": 572627717,
+  "center": {
+    "lat": 42.8535142,
+    "lon": -2.6719321
+  },
+  "tags": {
+    "alt_name": "Diocesanas Molinuevo",
+    "amenity": "school",
+    "education": "school",
+    "name": "Egibide-Molinuevo",
+    "official_name:es": "Centro Privado de Educación Secundaria Egibide-Molinuevo",
+    "official_name:eu": "Egibide-Molinuevo Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "short_name": "CPES Egibide-Molinuevo BHIP",
+    "website": "https://www.egibide.org/campus-molinuevo/"
+  }
+},
+{
+  "type": "way",
+  "id": 574872055,
+  "center": {
+    "lat": 42.8333733,
+    "lon": -2.6991829
+  },
+  "tags": {
+    "name": "Mendibe plaza",
+    "name:es": "Plaza Mendibe",
+    "name:eu": "Mendibe plaza",
+    "official_name": "Mendibe plaza / Plaza Mendibe",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 574876767,
+  "center": {
+    "lat": 42.8550546,
+    "lon": -2.6705713
+  },
+  "tags": {
+    "name": "Martin Salinas plaza",
+    "name:es": "Plaza Martín de Salinas",
+    "name:eu": "Martin Salinas plaza",
+    "official_name": "Martin Salinas plaza / Plaza Martín de Salinas",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 574876769,
+  "center": {
+    "lat": 42.8769094,
+    "lon": -2.6784918
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Plaza Nagusia",
+    "name:es": "Plaza Mayor",
+    "name:eu": "Plaza Nagusia",
+    "official_name": "Plaza Nagusia / Plaza Mayor",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 575593471,
+  "center": {
+    "lat": 42.8411085,
+    "lon": -2.6898459
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1A",
+    "addr:postcode": "01007",
+    "addr:street": "Ariznabarra kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "San Jose ikastetxea",
+    "name:es": "Colegio Hogar San José",
+    "name:eu": "San Jose ikastetxea",
+    "short_name": "CPEIPS Hogar San José HLBHIP",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://hsanjosevitoria.wordpress.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 575633368,
+  "center": {
+    "lat": 42.8516545,
+    "lon": -2.6602491
+  },
+  "tags": {
+    "alt_name": "Escuela Municipal de Danza",
+    "amenity": "college",
+    "barrier": "fence",
+    "education": "college",
+    "name": "José Uruñuela udal dantza kontserbatorioa",
+    "name:es": "Conservatorio Municipal de Danza José Uruñuela",
+    "name:eu": "José Uruñuela udal dantza kontserbatorioa",
+    "short_name": "CPD José Uruñuela DKP"
+  }
+},
+{
+  "type": "way",
+  "id": 584183978,
+  "center": {
+    "lat": 42.8426704,
+    "lon": -2.7065808
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Buradon Gatzaga parkea",
+    "name:es": "Parque de Salinillas de Buradón",
+    "name:eu": "Buradon Gatzaga parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 584451463,
+  "center": {
+    "lat": 42.8336871,
+    "lon": -2.6648092
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "4",
+    "addr:postcode": "01006",
+    "addr:street": "Iturritxu kalea",
+    "building": "yes",
+    "leisure": "pitch",
+    "name": "Adurtzako frontoia",
+    "sport": "pelota"
+  }
+},
+{
+  "type": "way",
+  "id": 584451468,
+  "center": {
+    "lat": 42.8333024,
+    "lon": -2.6636369
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "CEIP Olarizu Auzo Eskola HLHI",
+    "short_name": "Olarizu Auzo Eskola"
+  }
+},
+{
+  "type": "way",
+  "id": 584455422,
+  "center": {
+    "lat": 42.8491345,
+    "lon": -2.6775063
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Landazuri Ikastola",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Landazuri Ikastola",
+    "official_name:eu": "Landazuri Ikastola Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Landazuri Ikastola HLHI",
+    "website": "https://landazurikastola.hezkuntza.net/eu/hasiera1"
+  }
+},
+{
+  "type": "way",
+  "id": 584458579,
+  "center": {
+    "lat": 42.8555374,
+    "lon": -2.6678795
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Odón de Apraiz ikastola",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Odón de Apraiz",
+    "official_name:eu": "Odón de Apraiz Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Odón de Apraiz HLHI",
+    "website": "https://odondeapraiz.hezkuntza.net/es/inicio1"
+  }
+},
+{
+  "type": "way",
+  "id": 584459152,
+  "center": {
+    "lat": 42.8494299,
+    "lon": -2.6718065
+  },
+  "tags": {
+    "alt_name": "Gasteiz-Ramon Bajo",
+    "amenity": "school",
+    "education": "school",
+    "name": "Ramón Bajo ikastetxea",
+    "name:es": "Colegio Ramón Bajo",
+    "name:eu": "Ramón Bajo ikastetxea",
+    "note": "Centro escolar de referencia en el Casco Viejo y en la red comunitaria Goian",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Ramón Bajo",
+    "official_name:eu": "Ramón Bajo Haur eta Lehen Hezkuntzako Ikastetxea",
+    "short_name": "CEIP Ramón Bajo HLHI",
+    "wikidata": "Q57387571"
+  }
+},
+{
+  "type": "way",
+  "id": 587305695,
+  "center": {
+    "lat": 42.8426716,
+    "lon": -2.7169234
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Zabalganeko parkea",
+    "name:es": "Parque de Zabalgana",
+    "name:eu": "Zabalganeko parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 587925355,
+  "center": {
+    "lat": 42.8580717,
+    "lon": -2.6649478
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1",
+    "addr:postcode": "01013",
+    "addr:street": "Arabar Errioxako Taldearen kalea",
+    "alt_name": "Colegio Nuestra Señora de las Mercedes",
+    "amenity": "school",
+    "denomination": "roman_catholic",
+    "education": "school",
+    "name": "Mercedarias Vitoria",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "+34 945 25 69 22",
+    "religion": "christian",
+    "short_name": "CPEIPS Nuestra Señora de las Mercedes HLBHIP",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://nsm.vitoria.mercedariasdelacaridad.es/"
+  }
+},
+{
+  "type": "way",
+  "id": 588489768,
+  "center": {
+    "lat": 42.8519707,
+    "lon": -2.6690801
+  },
+  "tags": {
+    "amenity": "school",
+    "denomination": "roman_catholic",
+    "education": "school",
+    "name": "Egibide-Jesús Obrero",
+    "official_name:es": "Centro Privado de Educación Secundaria Egibide-Jesús Obrero",
+    "official_name:eu": "Egibide-Jesús Obrero Bigarren Hezkuntzako Ikastetxe Pribatua",
+    "old_name": "Jesús Obrero",
+    "religion": "christian",
+    "short_name": "CPES Egibide-Jesús Obrero BHIP",
+    "website": "https://www.egibide.org/campus-jesus-obrero/",
+    "wikidata": "Q28450766"
+  }
+},
+{
+  "type": "way",
+  "id": 593446213,
+  "center": {
+    "lat": 42.8432967,
+    "lon": -2.6768407
+  },
+  "tags": {
+    "building": "yes",
+    "email": "nhcancillerayalavitoria@nh-hotels.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "NH Canciller Ayala",
+    "phone": "+34 94 5130000",
+    "rooms": "174",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.nh-hotels.com/en/hotel/nh-canciller-ayala-vitoria"
+  }
+},
+{
+  "type": "way",
+  "id": 594656075,
+  "center": {
+    "lat": 42.8493373,
+    "lon": -2.6866095
+  },
+  "tags": {
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "Skate Park San Martín",
+    "sport": "skateboard",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 595857661,
+  "center": {
+    "lat": 42.8360588,
+    "lon": -2.7062305
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "email": "010617aa@hezkuntza.net",
+    "name": "CEIP Aldaialde HLHI",
+    "name:es": "Colegio Aldaialde",
+    "name:eu": "Aldaialde ikastetxea",
+    "phone": "+34 945198350",
+    "short_name": "CEIP Aldaialde HLHI",
+    "website": "https://aldaiaberri.eus/ceip-aldaialde-hlhi-2/"
+  }
+},
+{
+  "type": "way",
+  "id": 598783680,
+  "center": {
+    "lat": 42.8491582,
+    "lon": -2.6778871
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Santa María de Vitoria ikastetxea",
+    "name:es": "Colegio Santa María de Vitoria",
+    "name:eu": "Santa María de Vitoria ikastetxea",
+    "short_name": "CEIP Santa María de Vitoria HLHI",
+    "website": "http://santamargasteiz.blogspot.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 598878448,
+  "center": {
+    "lat": 42.8452976,
+    "lon": -2.6776444
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Ramon Fernandez de Pierola Apeizpikuaren lorategiak",
+    "name:es": "Jardines Obispo Ramón Fernández de Piérola",
+    "name:eu": "Ramon Fernandez de Pierola Apeizpikuaren lorategiak"
+  }
+},
+{
+  "type": "way",
+  "id": 628882013,
+  "center": {
+    "lat": 42.8555818,
+    "lon": -2.6686717
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Zaramaga",
+    "sport": "bowls",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 629003855,
+  "center": {
+    "lat": 42.8408855,
+    "lon": -2.6217377
+  },
+  "tags": {
+    "amenity": "driving_school",
+    "education": "driving_school",
+    "landuse": "commercial",
+    "name": "Pista de Tráfico",
+    "operator": "DGT"
+  }
+},
+{
+  "type": "way",
+  "id": 629993131,
+  "center": {
+    "lat": 42.8614044,
+    "lon": -2.7308829
+  },
+  "tags": {
+    "condition": "poor",
+    "leisure": "pitch",
+    "name": "Bolera de Asteguieta",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 630323108,
+  "center": {
+    "lat": 42.8184965,
+    "lon": -2.6905599
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Bolera de Lasarte",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 631950339,
+  "center": {
+    "lat": 42.8427827,
+    "lon": -2.6509390
+  },
+  "tags": {
+    "name": "Anaheim plaza",
+    "name:es": "Plaza de Anaheim",
+    "name:eu": "Anaheim plaza",
+    "official_name": "Anaheim plaza / Plaza de Anaheim",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 636651556,
+  "center": {
+    "lat": 42.8730521,
+    "lon": -2.6205431
+  },
+  "tags": {
+    "addr:city": "Zurbano / Zurbao",
+    "addr:housenumber": "3",
+    "addr:postcode": "01520",
+    "addr:street": "Goiko auzoa",
+    "admin_level": "9",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "Zurbaoko biltzarra",
+    "name:es": "Junta Administrativa de Zurbano",
+    "name:eu": "Zurbaoko biltzarra"
+  }
+},
+{
+  "type": "way",
+  "id": 653929533,
+  "center": {
+    "lat": 42.8612810,
+    "lon": -2.6897041
+  },
+  "tags": {
+    "alt_name": "Gorbeialde Herri Ikastetxea; Colegio Público Gorbeialde",
+    "amenity": "school",
+    "education": "school",
+    "name": "Gorbeialde ikastetxea",
+    "name:es": "Colegio Gorbeialde",
+    "name:eu": "Gorbeialde ikastetxea",
+    "short_name": "CEP Gorbeialde BHI"
+  }
+},
+{
+  "type": "way",
+  "id": 654353154,
+  "center": {
+    "lat": 42.8485167,
+    "lon": -2.6609610
+  },
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "El Carmen oinarrizko lanbide heziketa",
+    "name:es": "Formación Profesional Básica El Carmen",
+    "name:eu": "El Carmen oinarrizko lanbide heziketa",
+    "short_name": "CEPA El Carmen HHI",
+    "website": "https://www.cepaelcarmen.eus/"
+  }
+},
+{
+  "type": "way",
+  "id": 654567684,
+  "center": {
+    "lat": 42.8551418,
+    "lon": -2.6634871
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Gregorio Altube plaza",
+    "name:es": "Plaza Gregorio Altube",
+    "name:eu": "Gregorio Altube plaza",
+    "official_name": "Gregorio Altube plaza / Plaza Gregorio Altube",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 656985925,
+  "center": {
+    "lat": 42.8437371,
+    "lon": -2.6705862
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "30",
+    "addr:postcode": "01005",
+    "addr:street": "San Prudentzio kalea",
+    "building": "yes",
+    "government": "social_services",
+    "name": "Gizarte Ongizaterako Foru Erakundea",
+    "name:es": "Instituto Foral de Bienestar Social",
+    "name:eu": "Gizarte Ongizaterako Foru Erakundea",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 664332933,
+  "center": {
+    "lat": 42.8433420,
+    "lon": -2.6477497
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Errekabarri ikastetxea",
+    "name:es": "Colegio Errekabarri",
+    "name:eu": "Errekabarri ikastetxea",
+    "official_name:es": "Colegio de Educación Infantil y Primaria Errekabarri",
+    "short_name": "CEIP Errekabarri HLHI"
+  }
+},
+{
+  "type": "way",
+  "id": 671367455,
+  "center": {
+    "lat": 42.8489468,
+    "lon": -2.6697156
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "2",
+    "addr:postcode": "01001",
+    "addr:street": "San Prudentzio ikastetxeko kalea",
+    "building": "yes",
+    "check_date": "2024-04-16",
+    "name": "Hotel Arts-Gasteiz",
+    "old_name": "Hotel Desiderio",
+    "phone": "+34 945251700",
+    "tourism": "hotel",
+    "website": "https://hotelarts-gasteizcentro.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 715926447,
+  "center": {
+    "lat": 42.8457140,
+    "lon": -2.6699351
+  },
+  "tags": {
+    "leisure": "pitch",
+    "location": "underground",
+    "name": "Foru bolatokia",
+    "name:es": "Bolera de los Fueros",
+    "name:eu": "Foru bolatokia",
+    "sport": "bowls"
+  }
+},
+{
+  "type": "way",
+  "id": 729190267,
+  "center": {
+    "lat": 42.8467852,
+    "lon": -2.6702869
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "5",
+    "addr:postcode": "01001",
+    "addr:street": "Olagibel kalea",
+    "building": "yes",
+    "government": "tax",
+    "name": "Delegación de Hacienda",
+    "office": "government",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 729190269,
+  "center": {
+    "lat": 42.8467759,
+    "lon": -2.6706874
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1",
+    "addr:postcode": "01001",
+    "addr:street": "Olagibel kalea",
+    "building": "yes",
+    "check_date": "2025-11-30",
+    "name": "Gobernuaren Arabako Ordezkariordetza",
+    "name:es": "Subdelegación del Gobierno en Álava",
+    "name:eu": "Gobernuaren Arabako Ordezkariordetza",
+    "office": "government",
+    "source": "Eusko Jaurlaritza-Gobierno Vasco",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 761802040,
+  "center": {
+    "lat": 42.8395555,
+    "lon": -2.6768481
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "18",
+    "addr:postcode": "01006",
+    "addr:street": "Nieves Cano kalea",
+    "amenity": "school",
+    "education": "school",
+    "name": "Ekialdea II institutua",
+    "name:es": "Instituto Ekialdea II",
+    "name:eu": "Ekialdea II institutua",
+    "official_name": "Instituto de Educación Secundaria Ekialde II Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Ekialde II BHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 816472801,
+  "center": {
+    "lat": 42.8503148,
+    "lon": -2.6894690
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "Campo de tiro con arco Seminario",
+    "sport": "archery",
+    "surface": "grass"
+  }
+},
+{
+  "type": "way",
+  "id": 822237448,
+  "center": {
+    "lat": 42.8635392,
+    "lon": -2.6979399
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "1",
+    "addr:postcode": "01010",
+    "addr:street": "Xabier kalea",
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Lakua institutua",
+    "name:es": "Instituto Lakua",
+    "name:eu": "Lakua institutua",
+    "official_name": "Instituto de Educación Secundaria Lakua Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Lakua BHI",
+    "source": "GeoVitoria-Gasteiz"
+  }
+},
+{
+  "type": "way",
+  "id": 864667253,
+  "center": {
+    "lat": 42.8445927,
+    "lon": -2.6812725
+  },
+  "tags": {
+    "addr:street": "Arantzabal kalea",
+    "leisure": "park",
+    "name": "Arantzabal parkea",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 986697105,
+  "center": {
+    "lat": 42.8636741,
+    "lon": -2.6520498
+  },
+  "tags": {
+    "barrier": "fence",
+    "landuse": "commercial",
+    "name": "Aparthotel Jardines de Aristi",
+    "phone": "+34 945 20 54 78",
+    "smoking": "no",
+    "stars": "2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 997111725,
+  "center": {
+    "lat": 42.8438681,
+    "lon": -2.6935666
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "name": "Ariznabarrako frontoia",
+    "name:es": "Frontón de Ariznabarra",
+    "name:eu": "Ariznabarrako frontoia",
+    "sport": "pelota",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 999243273,
+  "center": {
+    "lat": 42.8536658,
+    "lon": -2.7005853
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "17",
+    "addr:postcode": "01010",
+    "addr:street": "Oto hiribidea",
+    "landuse": "commercial",
+    "name": "Araba",
+    "tourism": "hotel",
+    "website": "https://www.hotelaraba.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1035916894,
+  "center": {
+    "lat": 42.8442711,
+    "lon": -2.6680443
+  },
+  "tags": {
+    "area": "yes",
+    "highway": "pedestrian",
+    "name": "María Sarmiento plaza",
+    "name:es": "Plaza María Sarmiento",
+    "name:eu": "María Sarmiento plaza",
+    "official_name": "María Sarmiento plaza / Plaza María Sarmiento",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 1035916895,
+  "center": {
+    "lat": 42.8492846,
+    "lon": -2.6682961
+  },
+  "tags": {
+    "name": "Juncal Ballestín plaza",
+    "name:es": "Plaza Juncal Ballestín",
+    "name:eu": "Juncal Ballestín plaza",
+    "official_name": "Juncal Ballestín plaza / Plaza Juncal Ballestín",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 1035916897,
+  "center": {
+    "lat": 42.8423757,
+    "lon": -2.6750174
+  },
+  "tags": {
+    "name": "Mª Concepción López de Arroiabe plaza",
+    "name:es": "Plaza Mª Concepción López de Arroyabe",
+    "name:eu": "Mª Concepción López de Arroiabe plaza",
+    "official_name": "Mª Concepción López de Arroiabe plaza / Plaza Mª Concepción López de Arroyabe",
+    "place": "square"
+  }
+},
+{
+  "type": "way",
+  "id": 1035916898,
+  "center": {
+    "lat": 42.8619266,
+    "lon": -2.6960924
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Daría Imbert parkea",
+    "name:es": "Parque Daría Imbert",
+    "name:eu": "Daría Imbert parkea"
+  }
+},
+{
+  "type": "way",
+  "id": 1107857107,
+  "center": {
+    "lat": 42.8559143,
+    "lon": -2.6923959
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2026-05-17",
+    "name": "Ibis Budget Vitoria-Gasteiz",
+    "tourism": "hotel",
+    "website": "https://all.accor.com/hotel/B4Y9/index.es.shtml"
+  }
+},
+{
+  "type": "way",
+  "id": 1202385978,
+  "center": {
+    "lat": 42.8433201,
+    "lon": -2.6728226
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "36",
+    "addr:postcode": "01005",
+    "addr:street": "Eduardo Dato kalea",
+    "building": "yes",
+    "government": "social_security",
+    "name": "Gizarte Segurantza",
+    "name:es": "Seguridad Social",
+    "name:eu": "Gizarte Segurantza",
+    "office": "government",
+    "official_name": "Dirección Provincial de Vitoria-Gasteiz del Instituto Nacional de la Seguridad Social",
+    "phone": "+34 945160700",
+    "source": "GeoVitoria-Gasteiz",
+    "website": "https://www.mites.gob.es/es/informacion/infgral/provin/contenidos/01htm.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 1202385991,
+  "center": {
+    "lat": 42.8440631,
+    "lon": -2.6741389
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "17",
+    "addr:postcode": "01005",
+    "addr:street": "San Antonio kalea",
+    "building": "yes",
+    "name": "Dato 2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1356957908,
+  "center": {
+    "lat": 42.8504625,
+    "lon": -2.7001399
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Aldaialde herri ikastetxea",
+    "name:es": "Colegio público Aldaialde",
+    "name:eu": "Aldaialde herri ikastetxea",
+    "website": "https://sites.google.com/view/aldaialdehlhi"
+  }
+},
+{
+  "type": "way",
+  "id": 1362256901,
+  "center": {
+    "lat": 42.8397467,
+    "lon": -2.6534857
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "education": "school",
+    "name": "Salburua institutua",
+    "name:es": "Instituto Salburua",
+    "name:eu": "Salburua institutua",
+    "short_name": "Salburua BHI;IES Salburua"
+  }
+},
+{
+  "type": "way",
+  "id": 1549588303,
+  "center": {
+    "lat": 42.8406401,
+    "lon": -2.6751359
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:housenumber": "11",
+    "addr:postcode": "01006",
+    "addr:street": "Unibertsitateko ibilbidea",
+    "amenity": "school",
+    "name": "Colegio Arenales Nclic"
+  }
+},
+{
+  "type": "relation",
+  "id": 6548640,
+  "center": {
+    "lat": 42.8480380,
+    "lon": -2.6782619
+  },
+  "tags": {
+    "name": "Francisco Juan Aiala plaza",
+    "name:es": "Plaza Francisco Juan de Ayala",
+    "name:eu": "Francisco Juan Aiala plaza",
+    "official_name": "Francisco Juan Aiala plaza / Plaza Francisco Juan de Ayala",
+    "place": "square",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 6665910,
+  "center": {
+    "lat": 42.8456816,
+    "lon": -2.6741040
+  },
+  "tags": {
+    "foot": "yes",
+    "highway": "pedestrian",
+    "name": "Loma Jeneralaren plaza",
+    "name:es": "Plaza del General Loma",
+    "name:eu": "Loma Jeneralaren plaza",
+    "official_name": "Loma Jeneralaren plaza / Plaza del General Loma",
+    "place": "square",
+    "type": "multipolygon",
+    "wikidata": "Q116179854",
+    "wikipedia": "es:Plaza del General Loma"
+  }
+},
+{
+  "type": "relation",
+  "id": 6831083,
+  "center": {
+    "lat": 42.8419767,
+    "lon": -2.6669906
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Green Capital plaza",
+    "name:es": "Plaza Green Capital",
+    "name:eu": "Green Capital plaza",
+    "official_name": "Green Capital plaza / Plaza Green Capital",
+    "place": "square",
+    "type": "multipolygon",
+    "wikidata": "Q118256202"
+  }
+},
+{
+  "type": "relation",
+  "id": 6831157,
+  "center": {
+    "lat": 42.8414917,
+    "lon": -2.6654708
+  },
+  "tags": {
+    "name": "Kartagileen plaza",
+    "name:es": "Plaza de Las Naiperas",
+    "name:eu": "Kartagileen plaza",
+    "official_name": "Kartagileen plaza / Plaza de Las Naiperas",
+    "place": "square",
+    "source": "GeoEuskadi",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8126178,
+  "center": {
+    "lat": 42.8367866,
+    "lon": -2.6786312
+  },
+  "tags": {
+    "addr:city": "Vitoria-Gasteiz",
+    "addr:full": "Araba 45",
+    "addr:postcode": "01006",
+    "building": "public",
+    "email": "coordinacion@osakidetza.eus",
+    "fax": "+34 945006195",
+    "government": "healthcare",
+    "name": "Osakidetza Zuzendaritza Nagusia",
+    "name:es": "Dirección General de Osakidetza",
+    "name:eu": "Osakidetza Zuzendaritza Nagusia",
+    "note": "osasun-zentroaren ordutegitik kanpo eta premiaz artatu beharreko kasu arinetarako, begiratu https://www.osakidetza.euskadi.eus/informazioa/etengabeko-arretako-guneak-eag/ab84-oskcon/eu",
+    "office": "government",
+    "operator": "Osakidetza",
+    "operator:type": "government",
+    "operator:wikidata": "Q3822645",
+    "operator:wikipedia": "es:Osakidetza-Servicio Vasco de Salud",
+    "phone": "+34 945006000",
+    "ref:osakidetza": "direccion_general_osakidetza",
+    "source": "Open Data Euskadi",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8134670,
+  "center": {
+    "lat": 42.8438946,
+    "lon": -2.6860483
+  },
+  "tags": {
+    "bicycle": "yes",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "place": "square",
+    "surface": "paved",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8254655,
+  "center": {
+    "lat": 42.8415264,
+    "lon": -2.7035071
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Arkupeduna plaza",
+    "name:es": "Plaza Porticada",
+    "name:eu": "Arkupeduna plaza",
+    "official_name": "Arkupeduna plaza / Plaza Porticada",
+    "place": "square",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8268393,
+  "center": {
+    "lat": 42.8558177,
+    "lon": -2.6795226
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Konstituzio plaza",
+    "name:es": "Plaza de la Constitución",
+    "name:eu": "Konstituzio plaza",
+    "official_name": "Konstituzio plaza / Plaza de la Constitución",
+    "place": "square",
+    "surface": "paving_stones",
+    "type": "multipolygon",
+    "wikidata": "Q118256170"
+  }
+},
+{
+  "type": "relation",
+  "id": 8781997,
+  "center": {
+    "lat": 42.8660019,
+    "lon": -2.6943066
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "José Miguel Fernández de Pinedo parkea",
+    "name:es": "Parque José Miguel Fernández de Pinedo",
+    "name:eu": "José Miguel Fernández de Pinedo parkea",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9582783,
+  "center": {
+    "lat": 42.8470724,
+    "lon": -2.6595262
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Pepe Ubis plaza",
+    "name:es": "Plaza Pepe Ubis",
+    "name:eu": "Pepe Ubis plaza",
+    "official_name": "Pepe Ubis plaza / Plaza Pepe Ubis",
+    "place": "square",
+    "type": "multipolygon",
+    "wikidata": "Q118664999"
+  }
+},
+{
+  "type": "relation",
+  "id": 9675218,
+  "center": {
+    "lat": 42.8489677,
+    "lon": -2.6646433
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Los Herrán institutua",
+    "name:es": "Instituto los Herrán",
+    "name:eu": "Los Herrán institutua",
+    "official_name": "Instituto de Educación Secundaria Los Herrán Bigarren Hezkuntzako Institutua",
+    "short_name": "IES Los Herrán BHI",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9675362,
+  "center": {
+    "lat": 42.8485393,
+    "lon": -2.6626840
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "name": "Simon Bolibar plaza",
+    "name:es": "Plaza Simón Bolívar",
+    "name:eu": "Simon Bolibar plaza",
+    "official_name": "Simon Bolibar plaza / Plaza Simón Bolívar",
+    "place": "square",
+    "type": "multipolygon",
+    "wikidata": "Q118256230"
+  }
+},
+{
+  "type": "relation",
+  "id": 16282962,
+  "center": {
+    "lat": 42.8521306,
+    "lon": -2.6770514
+  },
+  "tags": {
+    "highway": "pedestrian",
+    "lit": "no",
+    "name": "Ziudadela plaza",
+    "name:es": "Plaza de la Ciudadela",
+    "name:eu": "Ziudadela plaza",
+    "official_name": "Ziudadela plaza / Plaza de la Ciudadela",
+    "place": "square",
+    "surface": "paving_stones",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

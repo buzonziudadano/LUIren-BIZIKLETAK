@@ -1,0 +1,3342 @@
+{
+ "Abendaño 42": [
+  {
+   "place_id": 289942385,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4130909082,
+   "lat": "42.8463979",
+   "lon": "-2.6829784",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "42, Abendaño kalea, Abendaño, San Martín, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8463479",
+    "42.8464479",
+    "-2.6830284",
+    "-2.6829284"
+   ]
+  }
+ ],
+ "Adriano VI | Pintor Vera Fajardo": [
+  {
+   "place_id": 293806494,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 213712474,
+   "lat": "42.8482847",
+   "lon": "-2.6848706",
+   "category": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "primary",
+   "name": "Adriano VI.aren kalea",
+   "display_name": "Adriano VI.aren kalea, Abendaño, San Martín, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8477151",
+    "42.8488559",
+    "-2.6865698",
+    "-2.6831708"
+   ]
+  }
+ ],
+ "Aldabe 6": [
+  {
+   "place_id": 291135738,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117096733,
+   "lat": "42.8506821",
+   "lon": "-2.6752966",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Aldabe kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8506321",
+    "42.8507321",
+    "-2.6753466",
+    "-2.6752466"
+   ]
+  }
+ ],
+ "Andalucia 60": [
+  {
+   "place_id": 292262458,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 36213678,
+   "lat": "42.8545867",
+   "lon": "-2.6579756",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "60, Andaluzia kalea, Arantzabela, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8545196",
+    "42.8546536",
+    "-2.6580824",
+    "-2.6578687"
+   ]
+  }
+ ],
+ "Andalucía 13 | Galicia": [
+  {
+   "place_id": 290097272,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4142403573,
+   "lat": "42.8496737",
+   "lon": "-2.6585922",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "13, Andaluzia kalea, Arana, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01003, España",
+   "boundingbox": [
+    "42.8496237",
+    "42.8497237",
+    "-2.6586422",
+    "-2.6585422"
+   ]
+  }
+ ],
+ "Arana 3": [
+  {
+   "place_id": 293337297,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4088977888,
+   "lat": "42.8504253",
+   "lon": "-2.6680468",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "3, Arana kalea, Anglo-Vasco, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8503753",
+    "42.8504753",
+    "-2.6680968",
+    "-2.6679968"
+   ]
+  }
+ ],
+ "Arana 8": [
+  {
+   "place_id": 291498268,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4088979707,
+   "lat": "42.8503116",
+   "lon": "-2.6683057",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "8, Arana kalea, Anglo-Vasco, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8502616",
+    "42.8503616",
+    "-2.6683557",
+    "-2.6682557"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 17": [
+  {
+   "place_id": 292189890,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 514926869,
+   "lat": "42.8445022",
+   "lon": "-2.6826532",
+   "category": "amenity",
+   "type": "bank",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "amenity",
+   "name": "Rural Kutxa",
+   "display_name": "Rural Kutxa, 17, Gasteiz hiribidea, Abendaño, San Martín, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8444522",
+    "42.8445522",
+    "-2.6827032",
+    "-2.6826032"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 28 | Madre Vedruna": [
+  {
+   "place_id": 289285977,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 763031352,
+   "lat": "42.8459839",
+   "lon": "-2.6818641",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "28, Gasteiz hiribidea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8459339",
+    "42.8460339",
+    "-2.6819141",
+    "-2.6818141"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 42": [
+  {
+   "place_id": 292507156,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183711168,
+   "lat": "42.8470374",
+   "lon": "-2.6815675",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "42, Gasteiz hiribidea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8469874",
+    "42.8470874",
+    "-2.6816175",
+    "-2.6815175"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 59": [
+  {
+   "place_id": 292230791,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4128566393,
+   "lat": "42.8492296",
+   "lon": "-2.6815524",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "59, Gasteiz hiribidea, Abendaño, San Martín, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8491796",
+    "42.8492796",
+    "-2.6816024",
+    "-2.6815024"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 70": [
+  {
+   "place_id": 291761837,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183711174,
+   "lat": "42.8520169",
+   "lon": "-2.6801959",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "70, Gasteiz hiribidea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8519669",
+    "42.8520669",
+    "-2.6802459",
+    "-2.6801459"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 71": [
+  {
+   "place_id": 292358432,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183711175,
+   "lat": "42.8503944",
+   "lon": "-2.6812688",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "71, Gasteiz hiribidea, Txagorritxu, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01009, España",
+   "boundingbox": [
+    "42.8503444",
+    "42.8504444",
+    "-2.6813188",
+    "-2.6812188"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 76": [
+  {
+   "place_id": 291044478,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183711180,
+   "lat": "42.8526234",
+   "lon": "-2.6800598",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "76, Gasteiz hiribidea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8525734",
+    "42.8526734",
+    "-2.6801098",
+    "-2.6800098"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 78": [
+  {
+   "place_id": 289949099,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183711181,
+   "lat": "42.8529161",
+   "lon": "-2.6800107",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "78, Gasteiz hiribidea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8528661",
+    "42.8529661",
+    "-2.6800607",
+    "-2.6799607"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 82": [
+  {
+   "place_id": 290980183,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3592000907,
+   "lat": "42.8535516",
+   "lon": "-2.6798205",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "82, Gasteiz hiribidea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8535016",
+    "42.8536016",
+    "-2.6798705",
+    "-2.6797705"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 84": [
+  {
+   "place_id": 291577197,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4168005620,
+   "lat": "42.8461065",
+   "lon": "-2.7079865",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "84, Iruña-Veleia hiribidea, Aldaia, Zabalgana, Ali / Ehari, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01015, España",
+   "boundingbox": [
+    "42.8460565",
+    "42.8461565",
+    "-2.7080365",
+    "-2.7079365"
+   ]
+  }
+ ],
+ "Avenida Gasteiz 90": [
+  {
+   "place_id": 291020435,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4183714791,
+   "lat": "42.8546283",
+   "lon": "-2.6796412",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "90, Gasteiz hiribidea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8545783",
+    "42.8546783",
+    "-2.6796912",
+    "-2.6795912"
+   ]
+  }
+ ],
+ "Badaia 1": [
+  {
+   "place_id": 291397941,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4124252826,
+   "lat": "42.8503638",
+   "lon": "-2.6754186",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, Badaia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8503138",
+    "42.8504138",
+    "-2.6754686",
+    "-2.6753686"
+   ]
+  }
+ ],
+ "Badaia 18": [
+  {
+   "place_id": 292829965,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4124252850,
+   "lat": "42.8508430",
+   "lon": "-2.6772152",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "18, Badaia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8507930",
+    "42.8508930",
+    "-2.6772652",
+    "-2.6771652"
+   ]
+  }
+ ],
+ "Badaia 3": [
+  {
+   "place_id": 292208384,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4124252877,
+   "lat": "42.8503956",
+   "lon": "-2.6756122",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "3, Badaia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8503456",
+    "42.8504456",
+    "-2.6756622",
+    "-2.6755622"
+   ]
+  }
+ ],
+ "Basoa": [
+  {
+   "place_id": 291023142,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2239868114,
+   "lat": "42.8547536",
+   "lon": "-2.6768576",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "highway",
+   "name": "Basoa",
+   "display_name": "Basoa, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8547036",
+    "42.8548036",
+    "-2.6769076",
+    "-2.6768076"
+   ]
+  }
+ ],
+ "Basoa 1": [
+  {
+   "place_id": 288393480,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080455,
+   "lat": "42.8545920",
+   "lon": "-2.6768543",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8545420",
+    "42.8546420",
+    "-2.6769043",
+    "-2.6768043"
+   ]
+  }
+ ],
+ "Basoa 14 | Plaza de la Constitución": [
+  {
+   "place_id": 291760220,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080473,
+   "lat": "42.8550654",
+   "lon": "-2.6783597",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "14, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8550154",
+    "42.8551154",
+    "-2.6784097",
+    "-2.6783097"
+   ]
+  }
+ ],
+ "Basoa 2": [
+  {
+   "place_id": 291182547,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080486,
+   "lat": "42.8547670",
+   "lon": "-2.6767491",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8547170",
+    "42.8548170",
+    "-2.6767991",
+    "-2.6766991"
+   ]
+  }
+ ],
+ "Basoa 5": [
+  {
+   "place_id": 292238261,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080609,
+   "lat": "42.8546826",
+   "lon": "-2.6773422",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "5, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8546326",
+    "42.8547326",
+    "-2.6773922",
+    "-2.6772922"
+   ]
+  }
+ ],
+ "Basoa 7": [
+  {
+   "place_id": 291488704,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080616,
+   "lat": "42.8547255",
+   "lon": "-2.6775734",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "7, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8546755",
+    "42.8547755",
+    "-2.6776234",
+    "-2.6775234"
+   ]
+  }
+ ],
+ "Basoa 8": [
+  {
+   "place_id": 292245237,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080619,
+   "lat": "42.8549156",
+   "lon": "-2.6775510",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "8, Basoa kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8548656",
+    "42.8549656",
+    "-2.6776010",
+    "-2.6775010"
+   ]
+  }
+ ],
+ "Bastiturri 1": [
+  {
+   "place_id": 290976643,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 378016839,
+   "lat": "42.8479524",
+   "lon": "-2.6809467",
+   "category": "highway",
+   "type": "pedestrian",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "pedestrian",
+   "name": "Bastiturri kalea",
+   "display_name": "Bastiturri kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8475861",
+    "42.8483205",
+    "-2.6815222",
+    "-2.6803722"
+   ]
+  }
+ ],
+ "Bastiturri 2": [
+  {
+   "place_id": 292198142,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1238084488,
+   "lat": "42.8482903",
+   "lon": "-2.6807327",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "2, Bastiturri kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8482008",
+    "42.8483802",
+    "-2.6808615",
+    "-2.6806021"
+   ]
+  }
+ ],
+ "Beato Tomás de Zumárraga | Siervas de Jesús": [
+  {
+   "place_id": 292236882,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5633715905,
+   "lat": "42.8495968",
+   "lon": "-2.6774497",
+   "category": "office",
+   "type": "association",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "office",
+   "name": "Instituto de Relaciones Humanas Vitoria-Gasteiz",
+   "display_name": "Instituto de Relaciones Humanas Vitoria-Gasteiz, Tomas Zumarraga dohatsuaren kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8495468",
+    "42.8496468",
+    "-2.6774997",
+    "-2.6773997"
+   ]
+  }
+ ],
+ "Bruno Villarreal 14": [
+  {
+   "place_id": 291056656,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080474,
+   "lat": "42.8539675",
+   "lon": "-2.6785391",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "14, Bruno Villarreal kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8539175",
+    "42.8540175",
+    "-2.6785891",
+    "-2.6784891"
+   ]
+  }
+ ],
+ "Bruno Villarreal 5": [
+  {
+   "place_id": 291058948,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 42228216,
+   "lat": "42.8538235",
+   "lon": "-2.6779341",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Bruno Villarreal kalea",
+   "display_name": "Bruno Villarreal kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536531",
+    "42.8539750",
+    "-2.6790986",
+    "-2.6767721"
+   ]
+  }
+ ],
+ "Bruno Villarreal 5 | Beethoven": [
+  {
+   "place_id": 291058948,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 42228216,
+   "lat": "42.8538235",
+   "lon": "-2.6779341",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Bruno Villarreal kalea",
+   "display_name": "Bruno Villarreal kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536531",
+    "42.8539750",
+    "-2.6790986",
+    "-2.6767721"
+   ]
+  }
+ ],
+ "Cantón de Anorbín 1": [
+  {
+   "place_id": 292429546,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1442410172,
+   "lat": "42.8490973",
+   "lon": "-2.6738791",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "1, Anorbin kantoia, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8490682",
+    "42.8491214",
+    "-2.6739711",
+    "-2.6737877"
+   ]
+  }
+ ],
+ "Cantón de San Francisco Javier 10": [
+  {
+   "place_id": 292938415,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1289448126,
+   "lat": "42.8489293",
+   "lon": "-2.6700014",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "10, San Frantzisko Xabierkoaren kantoia, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8488963",
+    "42.8489617",
+    "-2.6700788",
+    "-2.6699230"
+   ]
+  }
+ ],
+ "Cantón de San Francisco Javier 8": [
+  {
+   "place_id": 287886694,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1289448125,
+   "lat": "42.8488561",
+   "lon": "-2.6703234",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "8, San Frantzisko Xabierkoaren kantoia, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8487825",
+    "42.8489275",
+    "-2.6704418",
+    "-2.6702016"
+   ]
+  }
+ ],
+ "Cantón de San Roque | Herrería": [
+  {
+   "place_id": 291912699,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 458681720,
+   "lat": "42.8473749",
+   "lon": "-2.6741282",
+   "category": "highway",
+   "type": "footway",
+   "place_rank": 27,
+   "importance": 0.04006813076981765,
+   "addresstype": "road",
+   "name": "San Roke kantoia",
+   "display_name": "San Roke kantoia, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8471826",
+    "42.8475167",
+    "-2.6747551",
+    "-2.6734873"
+   ]
+  }
+ ],
+ "Cantón de la Soledad | Zapatería": [
+  {
+   "place_id": 291397326,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 729738806,
+   "lat": "42.8485206",
+   "lon": "-2.6731057",
+   "category": "highway",
+   "type": "footway",
+   "place_rank": 27,
+   "importance": 0.13618373728802152,
+   "addresstype": "road",
+   "name": "Bakardade kantoia",
+   "display_name": "Bakardade kantoia, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8485023",
+    "42.8485388",
+    "-2.6732441",
+    "-2.6729673"
+   ]
+  }
+ ],
+ "Cercas Bajas 4": [
+  {
+   "place_id": 292674680,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 594306311,
+   "lat": "42.8478085",
+   "lon": "-2.6760372",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "4, Zerkabarren kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8477359",
+    "42.8479627",
+    "-2.6761128",
+    "-2.6759280"
+   ]
+  }
+ ],
+ "Colegio San Prudencio": [
+  {
+   "place_id": 291755880,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 42153709,
+   "lat": "42.8598032",
+   "lon": "-2.6907243",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "amenity",
+   "name": "San Prudencio ikastetxea",
+   "display_name": "San Prudencio ikastetxea, Pedro Salinas kalea, Arriaga, Arriaga-Lakua, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01010, España",
+   "boundingbox": [
+    "42.8588223",
+    "42.8606045",
+    "-2.6918525",
+    "-2.6894613"
+   ]
+  }
+ ],
+ "Coronación": [
+  {
+   "place_id": 288392402,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 6410067,
+   "lat": "42.8521034",
+   "lon": "-2.6770328",
+   "category": "place",
+   "type": "suburb",
+   "place_rank": 19,
+   "importance": 0.3202715765630289,
+   "addresstype": "suburb",
+   "name": "Coronación",
+   "display_name": "Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, España",
+   "boundingbox": [
+    "42.8491844",
+    "42.8553004",
+    "-2.6809618",
+    "-2.6731262"
+   ]
+  }
+ ],
+ "Coronación 10": [
+  {
+   "place_id": 291815028,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080458,
+   "lat": "42.8523702",
+   "lon": "-2.6760300",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "10, Andre Maria Zuriaren Koroatzearen kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8523202",
+    "42.8524202",
+    "-2.6760800",
+    "-2.6759800"
+   ]
+  }
+ ],
+ "Coronación 14": [
+  {
+   "place_id": 290983168,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080472,
+   "lat": "42.8525817",
+   "lon": "-2.6751332",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "14, Andre Maria Zuriaren Koroatzearen kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8525317",
+    "42.8526317",
+    "-2.6751832",
+    "-2.6750832"
+   ]
+  }
+ ],
+ "Coronación 9": [
+  {
+   "place_id": 289286958,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080622,
+   "lat": "42.8526604",
+   "lon": "-2.6757514",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "9, Andre Maria Zuriaren Koroatzearen kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8526104",
+    "42.8527104",
+    "-2.6758014",
+    "-2.6757014"
+   ]
+  }
+ ],
+ "Cruz Blanca 2": [
+  {
+   "place_id": 291881588,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4124252862,
+   "lat": "42.8523303",
+   "lon": "-2.6774824",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Gurutze Zuriko kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8522803",
+    "42.8523803",
+    "-2.6775324",
+    "-2.6774324"
+   ]
+  }
+ ],
+ "Dato 11 | General Álava 7": [
+  {
+   "place_id": 291376774,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4114554213,
+   "lat": "42.8451918",
+   "lon": "-2.6722852",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "11, Eduardo Dato kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8451418",
+    "42.8452418",
+    "-2.6723352",
+    "-2.6722352"
+   ]
+  }
+ ],
+ "Dato 38": [
+  {
+   "place_id": 291061015,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4114554267,
+   "lat": "42.8428862",
+   "lon": "-2.6726373",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "38, Eduardo Dato kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8428362",
+    "42.8429362",
+    "-2.6726873",
+    "-2.6725873"
+   ]
+  }
+ ],
+ "Domingo Beltrán 36": [
+  {
+   "place_id": 291169965,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938071,
+   "lat": "42.8527552",
+   "lon": "-2.6769829",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "36, Domingo Beltran de Otazu kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8527052",
+    "42.8528052",
+    "-2.6770329",
+    "-2.6769329"
+   ]
+  }
+ ],
+ "Domingo Beltrán 41": [
+  {
+   "place_id": 290269243,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938078,
+   "lat": "42.8539782",
+   "lon": "-2.6767618",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "41, Domingo Beltran de Otazu kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8539282",
+    "42.8540282",
+    "-2.6768118",
+    "-2.6767118"
+   ]
+  }
+ ],
+ "Domingo Beltrán 54": [
+  {
+   "place_id": 288355518,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938793,
+   "lat": "42.8549461",
+   "lon": "-2.6762441",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "54, Domingo Beltran de Otazu kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8548961",
+    "42.8549961",
+    "-2.6762941",
+    "-2.6761941"
+   ]
+  }
+ ],
+ "Domingo Beltrán 6": [
+  {
+   "place_id": 287883587,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938799,
+   "lat": "42.8501389",
+   "lon": "-2.6778500",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Domingo Beltran de Otazu kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8500889",
+    "42.8501889",
+    "-2.6779000",
+    "-2.6778000"
+   ]
+  }
+ ],
+ "Domingo Beltrán 64": [
+  {
+   "place_id": 291311914,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938805,
+   "lat": "42.8559345",
+   "lon": "-2.6759126",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "64, Domingo Beltran de Otazu kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8558845",
+    "42.8559845",
+    "-2.6759626",
+    "-2.6758626"
+   ]
+  }
+ ],
+ "Domingo Beltrán 65": [
+  {
+   "place_id": 292333519,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938806,
+   "lat": "42.8563439",
+   "lon": "-2.6760533",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "65, Domingo Beltran de Otazu kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8562939",
+    "42.8563939",
+    "-2.6761033",
+    "-2.6760033"
+   ]
+  }
+ ],
+ "Domingo Beltrán 65 | Perú": [
+  {
+   "place_id": 292333519,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938806,
+   "lat": "42.8563439",
+   "lon": "-2.6760533",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "65, Domingo Beltran de Otazu kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8562939",
+    "42.8563939",
+    "-2.6761033",
+    "-2.6760033"
+   ]
+  }
+ ],
+ "Fueros 17": [
+  {
+   "place_id": 293814849,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4109264137,
+   "lat": "42.8446584",
+   "lon": "-2.6697103",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "17, Foru kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8446084",
+    "42.8447084",
+    "-2.6697603",
+    "-2.6696603"
+   ]
+  }
+ ],
+ "Fueros 24": [
+  {
+   "place_id": 291029186,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4109264164,
+   "lat": "42.8425115",
+   "lon": "-2.6703052",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "24, Foru kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8424615",
+    "42.8425615",
+    "-2.6703552",
+    "-2.6702552"
+   ]
+  }
+ ],
+ "Galicia 10": [
+  {
+   "place_id": 291050546,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4142403563,
+   "lat": "42.8494587",
+   "lon": "-2.6592146",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "10, Galizia kalea, Arana, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01003, España",
+   "boundingbox": [
+    "42.8494087",
+    "42.8495087",
+    "-2.6592646",
+    "-2.6591646"
+   ]
+  }
+ ],
+ "Gorbea 16": [
+  {
+   "place_id": 291088151,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219747,
+   "lat": "42.8501492",
+   "lon": "-2.6797662",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "16, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8500992",
+    "42.8501992",
+    "-2.6798162",
+    "-2.6797162"
+   ]
+  }
+ ],
+ "Gorbea 20": [
+  {
+   "place_id": 292198180,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219754,
+   "lat": "42.8504086",
+   "lon": "-2.6797266",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "20, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8503586",
+    "42.8504586",
+    "-2.6797766",
+    "-2.6796766"
+   ]
+  }
+ ],
+ "Gorbea 24": [
+  {
+   "place_id": 291122278,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219758,
+   "lat": "42.8506427",
+   "lon": "-2.6796877",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "24, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8505927",
+    "42.8506927",
+    "-2.6797377",
+    "-2.6796377"
+   ]
+  }
+ ],
+ "Gorbea 26": [
+  {
+   "place_id": 291082293,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219760,
+   "lat": "42.8507497",
+   "lon": "-2.6796699",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "26, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8506997",
+    "42.8507997",
+    "-2.6797199",
+    "-2.6796199"
+   ]
+  }
+ ],
+ "Gorbea 30": [
+  {
+   "place_id": 291713983,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219765,
+   "lat": "42.8510156",
+   "lon": "-2.6796261",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "30, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8509656",
+    "42.8510656",
+    "-2.6796761",
+    "-2.6795761"
+   ]
+  }
+ ],
+ "Gorbea 31": [
+  {
+   "place_id": 293822953,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219766,
+   "lat": "42.8529030",
+   "lon": "-2.6794834",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "31, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8528530",
+    "42.8529530",
+    "-2.6795334",
+    "-2.6794334"
+   ]
+  }
+ ],
+ "Gorbea 32": [
+  {
+   "place_id": 291657727,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219767,
+   "lat": "42.8513517",
+   "lon": "-2.6795301",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "32, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8513017",
+    "42.8514017",
+    "-2.6795801",
+    "-2.6794801"
+   ]
+  }
+ ],
+ "Gorbea 35 | Navarro Villoslada": [
+  {
+   "place_id": 291912495,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219770,
+   "lat": "42.8532286",
+   "lon": "-2.6794118",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "35, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8531786",
+    "42.8532786",
+    "-2.6794618",
+    "-2.6793618"
+   ]
+  }
+ ],
+ "Gorbea 37": [
+  {
+   "place_id": 289668526,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219772,
+   "lat": "42.8541899",
+   "lon": "-2.6791826",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "37, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8541399",
+    "42.8542399",
+    "-2.6792326",
+    "-2.6791326"
+   ]
+  }
+ ],
+ "Gorbea 4": [
+  {
+   "place_id": 291019409,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219775,
+   "lat": "42.8487862",
+   "lon": "-2.6799703",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "4, Gorbeia kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8487362",
+    "42.8488362",
+    "-2.6800203",
+    "-2.6799203"
+   ]
+  }
+ ],
+ "Gorbea 41": [
+  {
+   "place_id": 291068173,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219777,
+   "lat": "42.8545971",
+   "lon": "-2.6790970",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "41, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8545471",
+    "42.8546471",
+    "-2.6791470",
+    "-2.6790470"
+   ]
+  }
+ ],
+ "Gorbea 46": [
+  {
+   "place_id": 292279288,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219780,
+   "lat": "42.8541996",
+   "lon": "-2.6789016",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "46, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8541496",
+    "42.8542496",
+    "-2.6789516",
+    "-2.6788516"
+   ]
+  }
+ ],
+ "Gorbea 52": [
+  {
+   "place_id": 291228446,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219784,
+   "lat": "42.8546957",
+   "lon": "-2.6787945",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "52, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8546457",
+    "42.8547457",
+    "-2.6788445",
+    "-2.6787445"
+   ]
+  }
+ ],
+ "Gorbea 54": [
+  {
+   "place_id": 291008138,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4100219785,
+   "lat": "42.8548489",
+   "lon": "-2.6787614",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "54, Gorbeia kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8547989",
+    "42.8548989",
+    "-2.6788114",
+    "-2.6787114"
+   ]
+  }
+ ],
+ "Hotel Ciudad de Vitoria": [
+  {
+   "place_id": 289299682,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 392302254,
+   "lat": "42.8435896",
+   "lon": "-2.6802372",
+   "category": "tourism",
+   "type": "hotel",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "tourism",
+   "name": "Hotel Silken Ciudad de Vitoria",
+   "display_name": "Hotel Silken Ciudad de Vitoria, 8, Gaztelako atea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8435396",
+    "42.8436396",
+    "-2.6802872",
+    "-2.6801872"
+   ]
+  }
+ ],
+ "Julián de Apraiz 1 | Coronación": [
+  {
+   "place_id": 290825988,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284393,
+   "lat": "42.8532860",
+   "lon": "-2.6741734",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, Julian Apraiz kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8532360",
+    "42.8533360",
+    "-2.6742234",
+    "-2.6741234"
+   ]
+  }
+ ],
+ "Lazkaray 2": [],
+ "Logroño 2": [
+  {
+   "place_id": 289292901,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4142380006,
+   "lat": "42.8497679",
+   "lon": "-2.6615160",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Logroño kalea, Done Jakue, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8497179",
+    "42.8498179",
+    "-2.6615660",
+    "-2.6614660"
+   ]
+  }
+ ],
+ "Londres | Avenida 8 de Marzo": [
+  {
+   "place_id": 288600303,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 42015556,
+   "lat": "42.8561071",
+   "lon": "-2.6538550",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Londres hiribidea",
+   "display_name": "Londres hiribidea, Santo Tomas, Salburua, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8551730",
+    "42.8570409",
+    "-2.6541737",
+    "-2.6535353"
+   ]
+  }
+ ],
+ "Los Herrán 31": [
+  {
+   "place_id": 289286883,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4125419923,
+   "lat": "42.8500562",
+   "lon": "-2.6664725",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "31, Herrandarren kalea, Anglo-Vasco, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8500062",
+    "42.8501062",
+    "-2.6665225",
+    "-2.6664225"
+   ]
+  }
+ ],
+ "Luis Heintz (colegio Marianistas)": [
+  {
+   "place_id": 291582572,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 387159106,
+   "lat": "42.8453082",
+   "lon": "-2.6787972",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "secondary",
+   "name": "Louis Heintz kalea",
+   "display_name": "Louis Heintz kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8444180",
+    "42.8462016",
+    "-2.6791030",
+    "-2.6784825"
+   ]
+  }
+ ],
+ "Magdalena | Vicente Goikoetxea": [
+  {
+   "place_id": 291435220,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 214150278,
+   "lat": "42.8460017",
+   "lon": "-2.6778005",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Magdalena kalea",
+   "display_name": "Magdalena kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8457678",
+    "42.8463369",
+    "-2.6789884",
+    "-2.6765822"
+   ]
+  }
+ ],
+ "Monseñor Estenaga 8": [
+  {
+   "place_id": 291330302,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4125394443,
+   "lat": "42.8519233",
+   "lon": "-2.6675106",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "8, Estenaga apezpikuaren kalea, Anglo-Vasco, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8518733",
+    "42.8519733",
+    "-2.6675606",
+    "-2.6674606"
+   ]
+  }
+ ],
+ "Nicaragua 4": [
+  {
+   "place_id": 292333472,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4128533289,
+   "lat": "42.8560668",
+   "lon": "-2.6778190",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "4, Nikaragua kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8560168",
+    "42.8561168",
+    "-2.6778690",
+    "-2.6777690"
+   ]
+  }
+ ],
+ "Nicaragua 6": [
+  {
+   "place_id": 291208339,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4128533307,
+   "lat": "42.8560472",
+   "lon": "-2.6776639",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Nikaragua kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8559972",
+    "42.8560972",
+    "-2.6777139",
+    "-2.6776139"
+   ]
+  }
+ ],
+ "Nueva Fuera 1": [
+  {
+   "place_id": 288388764,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 671367464,
+   "lat": "42.8473557",
+   "lon": "-2.6693675",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "1, Kanpokale Berria, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8473194",
+    "42.8473906",
+    "-2.6694366",
+    "-2.6692946"
+   ]
+  }
+ ],
+ "Nueva Fuera 17": [
+  {
+   "place_id": 292519692,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 671367438,
+   "lat": "42.8482163",
+   "lon": "-2.6693636",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "17, Kanpokale Berria, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8481515",
+    "42.8483044",
+    "-2.6694300",
+    "-2.6693019"
+   ]
+  }
+ ],
+ "Nueva Fuera 23": [
+  {
+   "place_id": 289293177,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 671367449,
+   "lat": "42.8487116",
+   "lon": "-2.6696187",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "23, Kanpokale Berria, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8486639",
+    "42.8487660",
+    "-2.6697567",
+    "-2.6694800"
+   ]
+  }
+ ],
+ "Nueva Fuera 6": [
+  {
+   "place_id": 291508597,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4114974086,
+   "lat": "42.8475091",
+   "lon": "-2.6691162",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Kanpokale Berria, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8474591",
+    "42.8475591",
+    "-2.6691662",
+    "-2.6690662"
+   ]
+  }
+ ],
+ "Obispo ballester 7": [
+  {
+   "place_id": 291049975,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 27107364,
+   "lat": "42.8573708",
+   "lon": "-2.6623390",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Ballester apezpikuaren kalea",
+   "display_name": "Ballester apezpikuaren kalea, Aranbizkarra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8567445",
+    "42.8579726",
+    "-2.6624599",
+    "-2.6621302"
+   ]
+  }
+ ],
+ "Olaguíbel (Delegación de Hacienda)": [
+  {
+   "place_id": 291281038,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 23714574,
+   "lat": "42.8464161",
+   "lon": "-2.6702509",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "residential",
+   "name": "Olagibel kalea",
+   "display_name": "Olagibel kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8463100",
+    "42.8465217",
+    "-2.6710606",
+    "-2.6694413"
+   ]
+  }
+ ],
+ "Paraguay 5": [
+  {
+   "place_id": 291181522,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127578864,
+   "lat": "42.8571821",
+   "lon": "-2.6786727",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "5, Paraguai kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8571321",
+    "42.8572321",
+    "-2.6787227",
+    "-2.6786227"
+   ]
+  }
+ ],
+ "Paraguay 5 | Puerto Rico": [
+  {
+   "place_id": 291181522,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127578864,
+   "lat": "42.8571821",
+   "lon": "-2.6786727",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "5, Paraguai kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8571321",
+    "42.8572321",
+    "-2.6787227",
+    "-2.6786227"
+   ]
+  }
+ ],
+ "Pasaje de San Pedro": [
+  {
+   "place_id": 292409536,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 45570862,
+   "lat": "42.8485291",
+   "lon": "-2.6751232",
+   "category": "highway",
+   "type": "footway",
+   "place_rank": 27,
+   "importance": 0.04006813076981765,
+   "addresstype": "road",
+   "name": "San Pedroko pasabidea",
+   "display_name": "San Pedroko pasabidea, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8485257",
+    "42.8485324",
+    "-2.6751730",
+    "-2.6750733"
+   ]
+  }
+ ],
+ "Pasaje de las Antillas | Honduras": [
+  {
+   "place_id": 292591239,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 252798278,
+   "lat": "42.8567731",
+   "lon": "-2.6795812",
+   "category": "highway",
+   "type": "pedestrian",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "pedestrian",
+   "name": "Antilletako pasabidea",
+   "display_name": "Antilletako pasabidea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8566740",
+    "42.8568466",
+    "-2.6803991",
+    "-2.6787578"
+   ]
+  }
+ ],
+ "Pedro Orbea 10": [
+  {
+   "place_id": 291618075,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4088977866,
+   "lat": "42.8515951",
+   "lon": "-2.6681786",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "10, Pedro Orbea kalea, Anglo-Vasco, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8515451",
+    "42.8516451",
+    "-2.6682286",
+    "-2.6681286"
+   ]
+  }
+ ],
+ "Perú 2 | Domingo Beltrán": [
+  {
+   "place_id": 292687054,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117292486,
+   "lat": "42.8562748",
+   "lon": "-2.6756556",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Peru kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8562248",
+    "42.8563248",
+    "-2.6757056",
+    "-2.6756056"
+   ]
+  }
+ ],
+ "Plaza Pascual de Andagoya": [],
+ "Plaza Pascual de Andagoya 1": [],
+ "Plaza Pascual de Andagoya 3": [],
+ "Plaza Venancio del Val": [
+  {
+   "place_id": 290107718,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 207930041,
+   "lat": "42.8440397",
+   "lon": "-2.6789445",
+   "category": "leisure",
+   "type": "garden",
+   "place_rank": 25,
+   "importance": 0.06673479743648432,
+   "addresstype": "garden",
+   "name": "Venancio del Val plaza",
+   "display_name": "Venancio del Val plaza, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, España",
+   "boundingbox": [
+    "42.8439293",
+    "42.8441553",
+    "-2.6791141",
+    "-2.6787744"
+   ]
+  }
+ ],
+ "Plaza Zaldiaran 15": [
+  {
+   "place_id": 289294626,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 846635295,
+   "lat": "42.8513133",
+   "lon": "-2.6783806",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "15, Zaldiaran plaza, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8512633",
+    "42.8513633",
+    "-2.6784306",
+    "-2.6783306"
+   ]
+  }
+ ],
+ "Plaza de San Antón 7": [
+  {
+   "place_id": 291437884,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4114974990,
+   "lat": "42.8511025",
+   "lon": "-2.6691502",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "7, San Anton plaza, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8510525",
+    "42.8511525",
+    "-2.6692002",
+    "-2.6691002"
+   ]
+  }
+ ],
+ "Plaza de la Constitución 3": [
+  {
+   "place_id": 291710917,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127616538,
+   "lat": "42.8552802",
+   "lon": "-2.6786322",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "3, Konstituzio plaza, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8552302",
+    "42.8553302",
+    "-2.6786822",
+    "-2.6785822"
+   ]
+  }
+ ],
+ "Plaza de la Constitución 8": [
+  {
+   "place_id": 291916837,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127616557,
+   "lat": "42.8560610",
+   "lon": "-2.6784622",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "8, Konstituzio plaza, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8560110",
+    "42.8561110",
+    "-2.6785122",
+    "-2.6784122"
+   ]
+  }
+ ],
+ "Plaza de la Provincia": [
+  {
+   "place_id": 291186266,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 585499183,
+   "lat": "42.8470972",
+   "lon": "-2.6754758",
+   "category": "highway",
+   "type": "footway",
+   "place_rank": 27,
+   "importance": 0.04006813076981765,
+   "addresstype": "road",
+   "name": "Probintzia plaza",
+   "display_name": "Probintzia plaza, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8469624",
+    "42.8472319",
+    "-2.6761518",
+    "-2.6747997"
+   ]
+  }
+ ],
+ "Plaza de los Abogados de Oficio": [],
+ "Plaza del Arca": [
+  {
+   "place_id": 291731715,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 316672167,
+   "lat": "42.8439378",
+   "lon": "-2.6722359",
+   "category": "highway",
+   "type": "pedestrian",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "pedestrian",
+   "name": "Arka plaza",
+   "display_name": "Arka plaza, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8438671",
+    "42.8440203",
+    "-2.6723723",
+    "-2.6720914"
+   ]
+  }
+ ],
+ "Plaza del Conde de Peñaflorida | Samaniego": [
+  {
+   "place_id": 292658341,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 41683548,
+   "lat": "42.8477200",
+   "lon": "-2.6766799",
+   "category": "place",
+   "type": "square",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "square",
+   "name": "Peñafloridako kondearen plaza",
+   "display_name": "Peñafloridako kondearen plaza, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8475035",
+    "42.8479421",
+    "-2.6770279",
+    "-2.6763335"
+   ]
+  }
+ ],
+ "Plaza del General Loma": [
+  {
+   "place_id": 291707154,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 6665910,
+   "lat": "42.8456937",
+   "lon": "-2.6740993",
+   "category": "place",
+   "type": "square",
+   "place_rank": 26,
+   "importance": 0.11734328469919902,
+   "addresstype": "square",
+   "name": "Loma Jeneralaren plaza",
+   "display_name": "Loma Jeneralaren plaza, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8452754",
+    "42.8460879",
+    "-2.6745073",
+    "-2.6737006"
+   ]
+  }
+ ],
+ "Plaza del General Loma | General Álava": [
+  {
+   "place_id": 291707154,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 6665910,
+   "lat": "42.8456937",
+   "lon": "-2.6740993",
+   "category": "place",
+   "type": "square",
+   "place_rank": 26,
+   "importance": 0.11734328469919902,
+   "addresstype": "square",
+   "name": "Loma Jeneralaren plaza",
+   "display_name": "Loma Jeneralaren plaza, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01005, España",
+   "boundingbox": [
+    "42.8452754",
+    "42.8460879",
+    "-2.6745073",
+    "-2.6737006"
+   ]
+  }
+ ],
+ "Portal de Arriaga 12": [
+  {
+   "place_id": 289352801,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117052692,
+   "lat": "42.8529152",
+   "lon": "-2.6730682",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "12, Arriagako atea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8528652",
+    "42.8529652",
+    "-2.6731182",
+    "-2.6730182"
+   ]
+  }
+ ],
+ "Portal de Arriaga 9": [
+  {
+   "place_id": 291067963,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117052760,
+   "lat": "42.8529122",
+   "lon": "-2.6734747",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "9, Arriagako atea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8528622",
+    "42.8529622",
+    "-2.6735247",
+    "-2.6734247"
+   ]
+  }
+ ],
+ "Portal de Castilla 1": [
+  {
+   "place_id": 289557258,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 593443516,
+   "lat": "42.8438660",
+   "lon": "-2.6785077",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "1, Gaztelako atea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01007, España",
+   "boundingbox": [
+    "42.8437931",
+    "42.8439259",
+    "-2.6785549",
+    "-2.6784601"
+   ]
+  }
+ ],
+ "Portal de arriaga 12": [
+  {
+   "place_id": 291662781,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117052692,
+   "lat": "42.8529152",
+   "lon": "-2.6730682",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "12, Arriagako atea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8528652",
+    "42.8529652",
+    "-2.6731182",
+    "-2.6730182"
+   ]
+  }
+ ],
+ "Portal de betoño 6": [
+  {
+   "place_id": 291024255,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4157182883,
+   "lat": "42.8577273",
+   "lon": "-2.6618111",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Betoñuko atea, Aranbizkarra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01002, España",
+   "boundingbox": [
+    "42.8576773",
+    "42.8577773",
+    "-2.6618611",
+    "-2.6617611"
+   ]
+  }
+ ],
+ "Puerto Rico 2": [
+  {
+   "place_id": 292476865,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127616535,
+   "lat": "42.8574340",
+   "lon": "-2.6800830",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Puerto Rico kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8573840",
+    "42.8574840",
+    "-2.6801330",
+    "-2.6800330"
+   ]
+  }
+ ],
+ "Ramiro de Maeztu 16 | Samaniego": [
+  {
+   "place_id": 290939003,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4094938041,
+   "lat": "42.8486215",
+   "lon": "-2.6783602",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "16, Ramiro Maeztu kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8485715",
+    "42.8486715",
+    "-2.6784102",
+    "-2.6783102"
+   ]
+  }
+ ],
+ "Ramiro de Maeztu 24": [
+  {
+   "place_id": 425066238,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 380610971,
+   "lat": "42.8492321",
+   "lon": "-2.6780872",
+   "category": "building",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "24, Ramiro Maeztu kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8490360",
+    "42.8495746",
+    "-2.6782132",
+    "-2.6778675"
+   ]
+  }
+ ],
+ "Ramiro de maeztu 24": [
+  {
+   "place_id": 425440876,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 380610971,
+   "lat": "42.8492321",
+   "lon": "-2.6780872",
+   "category": "building",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "24, Ramiro Maeztu kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8490360",
+    "42.8495746",
+    "-2.6782132",
+    "-2.6778675"
+   ]
+  }
+ ],
+ "Ramón y Cajal": [
+  {
+   "place_id": 291061066,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 41977709,
+   "lat": "42.8433825",
+   "lon": "-2.6756809",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "secondary",
+   "name": "Santiago Ramon y Cajal kalea",
+   "display_name": "Santiago Ramon y Cajal kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01007, España",
+   "boundingbox": [
+    "42.8432616",
+    "42.8435298",
+    "-2.6760642",
+    "-2.6753097"
+   ]
+  }
+ ],
+ "Ramón y Cajal (frente al hotel General Álava)": [
+  {
+   "place_id": 291061066,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 41977709,
+   "lat": "42.8433825",
+   "lon": "-2.6756809",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "secondary",
+   "name": "Santiago Ramon y Cajal kalea",
+   "display_name": "Santiago Ramon y Cajal kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01007, España",
+   "boundingbox": [
+    "42.8432616",
+    "42.8435298",
+    "-2.6760642",
+    "-2.6753097"
+   ]
+  }
+ ],
+ "Ramón y Cajal 5": [
+  {
+   "place_id": 291184710,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4184967309,
+   "lat": "42.8434135",
+   "lon": "-2.6769020",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "5, Santiago Ramon y Cajal kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01007, España",
+   "boundingbox": [
+    "42.8433635",
+    "42.8434635",
+    "-2.6769520",
+    "-2.6768520"
+   ]
+  }
+ ],
+ "Reyes catolicos 25": [
+  {
+   "place_id": 291436332,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 190625312,
+   "lat": "42.8548217",
+   "lon": "-2.6703602",
+   "category": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "primary",
+   "name": "Errege-erregina katolikoen kalea",
+   "display_name": "Errege-erregina katolikoen kalea, Zaramaga, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01013, España",
+   "boundingbox": [
+    "42.8543559",
+    "42.8553025",
+    "-2.6733190",
+    "-2.6673990"
+   ]
+  }
+ ],
+ "Samaniego 6": [
+  {
+   "place_id": 291812129,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112101200,
+   "lat": "42.8480037",
+   "lon": "-2.6766876",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Félix María Samaniego kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8479537",
+    "42.8480537",
+    "-2.6767376",
+    "-2.6766376"
+   ]
+  }
+ ],
+ "San Francisco 18": [
+  {
+   "place_id": 291484084,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4126366976,
+   "lat": "42.8471375",
+   "lon": "-2.6699051",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "18, San Frantzisko kalea, Zabalgunea, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8470875",
+    "42.8471875",
+    "-2.6699551",
+    "-2.6698551"
+   ]
+  }
+ ],
+ "San Francisco 9": [
+  {
+   "place_id": 291167814,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 671367466,
+   "lat": "42.8472787",
+   "lon": "-2.6694599",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "building",
+   "name": "",
+   "display_name": "9, San Frantzisko kalea, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8472150",
+    "42.8473368",
+    "-2.6696026",
+    "-2.6693113"
+   ]
+  }
+ ],
+ "San Ignacio de Loyola 1": [
+  {
+   "place_id": 288352910,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117071591,
+   "lat": "42.8522786",
+   "lon": "-2.6706402",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, San Ignacio Loiolakoaren kalea, Alde Zaharra, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01001, España",
+   "boundingbox": [
+    "42.8522286",
+    "42.8523286",
+    "-2.6706902",
+    "-2.6705902"
+   ]
+  }
+ ],
+ "Sancho el Sabio 2": [
+  {
+   "place_id": 289291002,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 486576387,
+   "lat": "42.8468827",
+   "lon": "-2.6791956",
+   "category": "amenity",
+   "type": "pharmacy",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "amenity",
+   "name": "Aspe",
+   "display_name": "Aspe, 2, Calle Sancho el Sabio kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8468327",
+    "42.8469327",
+    "-2.6792456",
+    "-2.6791456"
+   ]
+  }
+ ],
+ "Sancho el sabio 17": [
+  {
+   "place_id": 290970834,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4124267152,
+   "lat": "42.8478445",
+   "lon": "-2.6801795",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "17, Calle Sancho el Sabio kalea, Lovaina, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8477945",
+    "42.8478945",
+    "-2.6802295",
+    "-2.6801295"
+   ]
+  }
+ ],
+ "Serafín Ajuria 13 | Beato Tomás de Zumárraga": [
+  {
+   "place_id": 291273062,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 573675351,
+   "lat": "42.8504490",
+   "lon": "-2.6850014",
+   "category": "amenity",
+   "type": "fast_food",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "amenity",
+   "name": "Good Chicken",
+   "display_name": "Good Chicken, 13, Serafin Ajuria kalea, Abendaño, San Martín, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01008, España",
+   "boundingbox": [
+    "42.8503990",
+    "42.8504990",
+    "-2.6850514",
+    "-2.6849514"
+   ]
+  }
+ ],
+ "Simon de anda 19": [
+  {
+   "place_id": 291017824,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080484,
+   "lat": "42.8551040",
+   "lon": "-2.6744999",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "19, Simon de Anda kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8550540",
+    "42.8551540",
+    "-2.6745499",
+    "-2.6744499"
+   ]
+  }
+ ],
+ "Simón de Anda": [
+  {
+   "place_id": 292475444,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 574313617,
+   "lat": "42.8550252",
+   "lon": "-2.6749764",
+   "category": "amenity",
+   "type": "parking",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "amenity",
+   "name": "Eroski-Simón de Anda",
+   "display_name": "Eroski-Simón de Anda, Simon de Anda kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8549752",
+    "42.8550752",
+    "-2.6750264",
+    "-2.6749264"
+   ]
+  }
+ ],
+ "Simón de Anda 2": [
+  {
+   "place_id": 291345702,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4112080488,
+   "lat": "42.8545589",
+   "lon": "-2.6758469",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Simon de Anda kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8545089",
+    "42.8546089",
+    "-2.6758969",
+    "-2.6757969"
+   ]
+  }
+ ],
+ "Tenerías": [
+  {
+   "place_id": 289704548,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 729679068,
+   "lat": "42.8538532",
+   "lon": "-2.6747765",
+   "category": "highway",
+   "type": "living_street",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "living_street",
+   "name": "Larrugile kalea",
+   "display_name": "Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8535126",
+    "42.8541721",
+    "-2.6762239",
+    "-2.6733280"
+   ]
+  }
+ ],
+ "Tenerías 1": [
+  {
+   "place_id": 291252787,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284395,
+   "lat": "42.8536485",
+   "lon": "-2.6760701",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8535985",
+    "42.8536985",
+    "-2.6761201",
+    "-2.6760201"
+   ]
+  }
+ ],
+ "Tenerías 10": [
+  {
+   "place_id": 291661736,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284397,
+   "lat": "42.8536622",
+   "lon": "-2.6752314",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "10, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536122",
+    "42.8537122",
+    "-2.6752814",
+    "-2.6751814"
+   ]
+  }
+ ],
+ "Tenerías 11": [
+  {
+   "place_id": 290893089,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284400,
+   "lat": "42.8538762",
+   "lon": "-2.6750151",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "11, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8538262",
+    "42.8539262",
+    "-2.6750651",
+    "-2.6749651"
+   ]
+  }
+ ],
+ "Tenerías 12": [
+  {
+   "place_id": 291214184,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284402,
+   "lat": "42.8537050",
+   "lon": "-2.6750474",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "12, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536550",
+    "42.8537550",
+    "-2.6750974",
+    "-2.6749974"
+   ]
+  }
+ ],
+ "Tenerías 14": [
+  {
+   "place_id": 289286515,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284406,
+   "lat": "42.8537457",
+   "lon": "-2.6748726",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "14, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536957",
+    "42.8537957",
+    "-2.6749226",
+    "-2.6748226"
+   ]
+  }
+ ],
+ "Tenerías 15": [
+  {
+   "place_id": 289289964,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284407,
+   "lat": "42.8541010",
+   "lon": "-2.6740305",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "15, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8540510",
+    "42.8541510",
+    "-2.6740805",
+    "-2.6739805"
+   ]
+  }
+ ],
+ "Tenerías 18": [
+  {
+   "place_id": 291169668,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 7847724683,
+   "lat": "42.8538076",
+   "lon": "-2.6744801",
+   "category": "shop",
+   "type": "convenience",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "shop",
+   "name": "Autoservicio Urcelay Carnicería",
+   "display_name": "Autoservicio Urcelay Carnicería, 18, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8537576",
+    "42.8538576",
+    "-2.6745301",
+    "-2.6744301"
+   ]
+  }
+ ],
+ "Tenerías 2": [
+  {
+   "place_id": 291986726,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284416,
+   "lat": "42.8534858",
+   "lon": "-2.6759901",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8534358",
+    "42.8535358",
+    "-2.6760401",
+    "-2.6759401"
+   ]
+  }
+ ],
+ "Tenerías 3": [
+  {
+   "place_id": 291023743,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284420,
+   "lat": "42.8537023",
+   "lon": "-2.6758211",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "3, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536523",
+    "42.8537523",
+    "-2.6758711",
+    "-2.6757711"
+   ]
+  }
+ ],
+ "Tenerías 4": [
+  {
+   "place_id": 291057174,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284423,
+   "lat": "42.8535364",
+   "lon": "-2.6757724",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "4, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8534864",
+    "42.8535864",
+    "-2.6758224",
+    "-2.6757224"
+   ]
+  }
+ ],
+ "Tenerías 5": [
+  {
+   "place_id": 291058410,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284426,
+   "lat": "42.8537471",
+   "lon": "-2.6756131",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "5, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8536971",
+    "42.8537971",
+    "-2.6756631",
+    "-2.6755631"
+   ]
+  }
+ ],
+ "Tenerías 6": [
+  {
+   "place_id": 293822569,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284429,
+   "lat": "42.8535821",
+   "lon": "-2.6755762",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "6, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8535321",
+    "42.8536321",
+    "-2.6756262",
+    "-2.6755262"
+   ]
+  }
+ ],
+ "Tenerías 7": [
+  {
+   "place_id": 291171693,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284432,
+   "lat": "42.8537930",
+   "lon": "-2.6754005",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "7, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8537430",
+    "42.8538430",
+    "-2.6754505",
+    "-2.6753505"
+   ]
+  }
+ ],
+ "Tenerías 9": [
+  {
+   "place_id": 287981944,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4117284437,
+   "lat": "42.8538426",
+   "lon": "-2.6751710",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "9, Larrugile kalea, Coronación, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8537926",
+    "42.8538926",
+    "-2.6752210",
+    "-2.6751210"
+   ]
+  }
+ ],
+ "Venezuela": [
+  {
+   "place_id": 291197266,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 23824065,
+   "lat": "42.8583170",
+   "lon": "-2.6775988",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053401464103150956,
+   "addresstype": "tertiary",
+   "name": "Venezuela kalea",
+   "display_name": "Venezuela kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8575861",
+    "42.8590167",
+    "-2.6809941",
+    "-2.6741969"
+   ]
+  }
+ ],
+ "Venezuela 1": [
+  {
+   "place_id": 292305895,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127578792,
+   "lat": "42.8589058",
+   "lon": "-2.6742050",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "1, Venezuela kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8588558",
+    "42.8589558",
+    "-2.6742550",
+    "-2.6741550"
+   ]
+  }
+ ],
+ "Venezuela 2": [
+  {
+   "place_id": 288392976,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4127578833,
+   "lat": "42.8591232",
+   "lon": "-2.6742620",
+   "category": "place",
+   "type": "house",
+   "place_rank": 30,
+   "importance": 6.813076981760918e-05,
+   "addresstype": "place",
+   "name": "",
+   "display_name": "2, Venezuela kalea, El Pilar, Vitoria-Gasteiz, Gasteizko kuadrilla, Araba / Álava, Euskadi, 01012, España",
+   "boundingbox": [
+    "42.8590732",
+    "42.8591732",
+    "-2.6743120",
+    "-2.6742120"
+   ]
+  }
+ ]
+}
