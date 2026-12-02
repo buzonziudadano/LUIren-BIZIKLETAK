@@ -1,0 +1,76 @@
+{
+ "390076": {
+  "texto": "Portal de betoño 6\nVer archivo adjunto",
+  "fotos": [
+   "910055"
+  ],
+  "ayto": "",
+  "q": [
+   "Portal de betoño 6"
+  ]
+ },
+ "386785": {
+  "texto": "Portal de Arriaga, Nº 9, 12\n&bull; Calle Julián De Apraiz Nº 1 (Esquina con Calle Coronación)\n&bull; Calle Coronación, Nº 9\n&bull; Calle Gorbea, Nº 16\n&bull; Calle Gorbea, Nº 35 (Esquina con Calle Navarro Villoslada)\n&bull; Calle Gorbea, Nº 41\n&bull; Calle Gorbea, Nº 46\n&bull; Calle Gorbea, Nº 52\n&bull; Calle Domingo Beltrán, Nº 36\n&bull; Calle Domingo Beltrán, Nº 41\n&bull; Calle Domingo Beltrán, Nº 64\n&bull; Calle Domingo Beltrán, Nº 65\n&bull; Calle Basoa, Nº 1\n&bull; Calle Basoa, Nº 2\n&bull; Calle Basoa, Nº 5 (Acumuladas en árboles y en un banco)\n&bull; Calle Basoa, Nº 7 (Acumuladas en múlti",
+  "fotos": [],
+  "ayto": "",
+  "q": [
+   "Portal de Arriaga 9",
+   "Portal de Arriaga 12",
+   "Julián De Apraiz 1 | Coronación",
+   "Coronación 9",
+   "Gorbea 16",
+   "Gorbea 35 | Navarro Villoslada",
+   "Gorbea 41",
+   "Gorbea 46",
+   "Gorbea 52",
+   "Domingo Beltrán 36",
+   "Domingo Beltrán 41",
+   "Domingo Beltrán 64",
+   "Domingo Beltrán 65",
+   "Basoa 1",
+   "Basoa 2",
+   "Basoa 5",
+   "Basoa 7",
+   "Basoa 8",
+   "Basoa 14 | Plaza de la Constitución",
+   "Plaza de la Constitución 8",
+   "Nicaragua 4",
+   "Avenida de Gasteiz 28 | Madre Vedruna",
+   "Badaya 1",
+   "Badaya 3"
+  ]
+ },
+ "388642": {
+  "texto": "Logroño 2 enfrente\nVer archivo adjunto",
+  "fotos": [
+   "907033"
+  ],
+  "ayto": "Personal encargado de mantener el mobiliario urbano se trasladará hasta el lugar que señala en su comentario, para hacer las comprobaciones necesarias y poder solucionar la incidencia.\nAgradecemos su ",
+  "q": [
+   "Logroño 2"
+  ]
+ },
+ "geo": {
+  "Portal de betoño 6": {
+   "lat": 42.8577273,
+   "lon": -2.6618111,
+   "precision": "portal"
+  },
+  "Londres | Avenida 8 de Marzo": {
+   "lat": 42.8539968,
+   "lon": -2.6545841,
+   "precision": "calle"
+  },
+  "Cantón de la Soledad | Zapatería": {
+   "lat": 42.8483854,
+   "lon": -2.67410935,
+   "precision": "esquina"
+  },
+  "Basoa": {
+   "lat": 42.8547536,
+   "lon": -2.6768576,
+   "precision": "calle"
+  },
+  "Plaza de los Abogados de Oficio": null
+ }
+}
