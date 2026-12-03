@@ -1,9 +1,9 @@
 name: Actualizar avisos, fotos y web
 on:
   schedule:
-    # Martes 16:13 UTC (17:13 en invierno, 18:13 en verano): después del refresco de
-    # la tarde de buzon-irrati y antes del programa de las 21:00.
-    - cron: '13 16 * * 2'
+    # Todos los días a las 16:13 UTC (17:13 en invierno, 18:13 en verano): después del
+    # refresco de la tarde de buzon-irrati; el martes, antes del programa de las 21:00.
+    - cron: '13 16 * * *'
   push:
     branches: [main]
     paths-ignore: ['data/osm/**']
