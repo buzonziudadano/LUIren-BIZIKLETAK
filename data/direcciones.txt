@@ -19,6 +19,9 @@ Avenida Gasteiz 90
 Badaia 1
 Badaia 18
 Badaia 3
+Badaya 11
+Badaya 18 | domingo beltran 16
+Badaya 3
 Basoa
 Basoa 1
 Basoa 14 | Plaza de la Constitución
@@ -44,6 +47,7 @@ Coronación 10
 Coronación 14
 Coronación 9
 Cruz Blanca 2
+Cruz blanca 2
 Dato 11 | General Álava 7
 Dato 38
 Domingo Beltrán 36
@@ -53,6 +57,7 @@ Domingo Beltrán 6
 Domingo Beltrán 64
 Domingo Beltrán 65
 Domingo Beltrán 65 | Perú
+Estatuto de gernika
 Fueros 17
 Fueros 24
 Galicia 10
@@ -72,7 +77,9 @@ Gorbea 52
 Gorbea 54
 Hotel Ciudad de Vitoria
 Julián de Apraiz 1 | Coronación
+Lascaray 2
 Lazkaray 2
+Lehendakari agirre
 Logroño 2
 Londres | Avenida 8 de Marzo
 Los Herrán 31
@@ -102,6 +109,7 @@ Plaza de San Antón 7
 Plaza de la Constitución 3
 Plaza de la Constitución 8
 Plaza de la Provincia
+Plaza de la constitucion 8
 Plaza de los Abogados de Oficio
 Plaza del Arca
 Plaza del Conde de Peñaflorida | Samaniego
@@ -127,6 +135,8 @@ San Ignacio de Loyola 1
 Sancho el Sabio 2
 Sancho el sabio 17
 Serafín Ajuria 13 | Beato Tomás de Zumárraga
+Siervas de jesus 10
+Siervas de jesus 22
 Simon de anda 19
 Simón de Anda
 Simón de Anda 2

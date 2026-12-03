@@ -748,5 +748,55 @@
   "lat": 42.859123,
   "lon": -2.674262,
   "precision": "portal"
+ },
+ "Plaza de la constitucion 8": {
+  "lat": 42.856061,
+  "lon": -2.678462,
+  "precision": "portal"
+ },
+ "Lascaray 2": {
+  "lat": 42.843719,
+  "lon": -2.680921,
+  "precision": "portal"
+ },
+ "Estatuto de gernika": {
+  "lat": 42.847035,
+  "lon": -2.671046,
+  "precision": "calle"
+ },
+ "Lehendakari agirre": {
+  "lat": 42.846262,
+  "lon": -2.671705,
+  "precision": "calle"
+ },
+ "Badaya 18 | domingo beltran 16": {
+  "lat": 42.850843,
+  "lon": -2.677215,
+  "precision": "portal"
+ },
+ "Cruz blanca 2": {
+  "lat": 42.85233,
+  "lon": -2.677482,
+  "precision": "portal"
+ },
+ "Badaya 11": {
+  "lat": 42.850516,
+  "lon": -2.67634,
+  "precision": "portal"
+ },
+ "Badaya 3": {
+  "lat": 42.850396,
+  "lon": -2.675612,
+  "precision": "portal"
+ },
+ "Siervas de jesus 22": {
+  "lat": 42.85011,
+  "lon": -2.6747,
+  "precision": "portal"
+ },
+ "Siervas de jesus 10": {
+  "lat": 42.849282,
+  "lon": -2.675032,
+  "precision": "portal"
  }
 }
