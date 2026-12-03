@@ -1657,12 +1657,14 @@
   "tema": "Retirada de vehículos",
   "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390293&claveAsuntoGestorCom=827584&claveAreaCom=",
   "extracto": "Plaza de la abogacia de oficio con calle lascaray",
-  "lugar": "",
+  "lugar": "Plaza de los Abogados de Oficio",
   "fotos": [
    "910524"
   ],
   "ayto": "",
-  "q": []
+  "q": [
+   "Plaza de los Abogados de Oficio"
+  ]
  },
  {
   "id": "390294",

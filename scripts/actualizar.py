@@ -124,6 +124,11 @@ def puntos_calle(nombre):
         pts += [(y, x) for x, y in (c if g.get("type") == "LineString" else [c] if g.get("type") == "Point" else [])]
     return pts
 def dist(a, b): return math.hypot(a[0]-b[0], (a[1]-b[1])*math.cos(math.radians(a[0])))
+PLAZA_ABOGADOS = "Plaza de los Abogados de Oficio"
+def alias(q):
+    # «Plaza de la abogacía de oficio con Lascaray», «abogados de oficio»…: no está en OSM, ya tiene punto propio
+    n = norm(q)
+    return PLAZA_ABOGADOS if "abog" in n and "oficio" in n else q
 def geolocalizar(q):
     a, _, b = (x.strip() for x in q.partition("|"))
     num = re.search(r"\d+", a)
@@ -153,7 +158,7 @@ for aid, x in sorted(candidatos.items(), key=lambda kv: kv[1]["fecha"]):
     except Exception as e:
         print("no se pudo leer", x["url"], e); continue
     texto = texto or x.get("extracto", "")
-    qs = lugares(texto)
+    qs = list(dict.fromkeys(alias(q) for q in lugares(texto)))
     for q in qs:
         if q not in coords:
             c = geolocalizar(q)
