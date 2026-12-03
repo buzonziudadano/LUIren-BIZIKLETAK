@@ -1,6 +1,16 @@
 {
  "fecha": "2026-12-03",
- "nuevos": [],
- "sin_ubicacion": [],
- "direcciones_no_encontradas": []
+ "nuevos": [
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390401&claveAsuntoGestorCom=827740&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390402&claveAsuntoGestorCom=827741&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390403&claveAsuntoGestorCom=827742&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390404&claveAsuntoGestorCom=827743&claveAreaCom="
+ ],
+ "sin_ubicacion": [
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390402&claveAsuntoGestorCom=827741&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390404&claveAsuntoGestorCom=827743&claveAreaCom="
+ ],
+ "direcciones_no_encontradas": [
+  "Feranadez de leceta | beato"
+ ]
 }

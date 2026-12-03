@@ -798,5 +798,15 @@
   "lat": 42.849282,
   "lon": -2.675032,
   "precision": "portal"
+ },
+ "Serafin ajuria | beato tomas de zumarraga": {
+  "lat": 42.849559,
+  "lon": -2.685026,
+  "precision": "calle"
+ },
+ "San viator 9": {
+  "lat": 42.855377,
+  "lon": -2.681579,
+  "precision": "portal"
  }
 }
