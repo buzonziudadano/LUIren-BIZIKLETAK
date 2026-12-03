@@ -1,23 +1,6 @@
 {
  "fecha": "2026-12-03",
- "nuevos": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390278&claveAsuntoGestorCom=827563&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390291&claveAsuntoGestorCom=827582&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390293&claveAsuntoGestorCom=827584&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390294&claveAsuntoGestorCom=827585&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390295&claveAsuntoGestorCom=827586&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390296&claveAsuntoGestorCom=827587&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390297&claveAsuntoGestorCom=827588&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390298&claveAsuntoGestorCom=827589&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390299&claveAsuntoGestorCom=827590&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390300&claveAsuntoGestorCom=827591&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390301&claveAsuntoGestorCom=827592&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390303&claveAsuntoGestorCom=827594&claveAreaCom="
- ],
- "sin_ubicacion": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390293&claveAsuntoGestorCom=827584&claveAreaCom="
- ],
- "direcciones_no_encontradas": [
-  "Plaza de la abogacia de oficio | lascaray"
- ]
+ "nuevos": [],
+ "sin_ubicacion": [],
+ "direcciones_no_encontradas": []
 }
