@@ -1861,5 +1861,47 @@
   "fotos": [],
   "ayto": "",
   "q": []
+ },
+ {
+  "id": "390436",
+  "fecha": "2026-12-04",
+  "titulo": "Falta aparcabicis",
+  "tema": "Moverse en bicicleta",
+  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390436&claveAsuntoGestorCom=827776&claveAreaCom=",
+  "extracto": "En fernandez de leceta 1 en cada arbol hay bicis atadas",
+  "lugar": "",
+  "fotos": [
+   "910772"
+  ],
+  "ayto": "",
+  "q": []
+ },
+ {
+  "id": "390487",
+  "fecha": "2026-12-04",
+  "titulo": "Bicis abandonadas",
+  "tema": "Retirada de vehículos",
+  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390487&claveAsuntoGestorCom=827869&claveAreaCom=",
+  "extracto": "Plza zaldiaran 14",
+  "lugar": "",
+  "fotos": [
+   "910876"
+  ],
+  "ayto": "",
+  "q": []
+ },
+ {
+  "id": "390531",
+  "fecha": "2026-12-05",
+  "titulo": "Bicicletas abandonadas",
+  "tema": "Retirada de vehículos",
+  "url": "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390531&claveAsuntoGestorCom=827921&claveAreaCom=",
+  "extracto": "Domingo Beltrán 41",
+  "lugar": "Domingo Beltrán 41",
+  "fotos": [],
+  "ayto": "",
+  "q": [
+   "Domingo Beltrán 41"
+  ]
  }
 ]
