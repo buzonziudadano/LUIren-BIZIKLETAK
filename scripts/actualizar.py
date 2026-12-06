@@ -7,7 +7,7 @@
 5. Guarda data/avisos.json, data/coordenadas.json y data/novedades.json.
 Solo librería estándar.
 """
-import html as htmlmod, http.cookiejar, json, math, re, time, unicodedata, urllib.parse, urllib.request
+import html as htmlmod, http.cookiejar, json, math, os, re, time, unicodedata, urllib.parse, urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -176,6 +176,21 @@ for aid, x in sorted(candidatos.items(), key=lambda kv: kv[1]["fecha"]):
                    "url": x["url"], "extracto": corto[:257] + "..." if len(corto) > 260 else corto,
                    "lugar": "; ".join(qs), "fotos": fotos, "ayto": ayto, "q": qs})
     print(x["fecha"][:10], x["titulo"], "→", qs, len(fotos), "foto(s)")
+
+# ── 6. Repaso: el buzón muestra los adjuntos y la respuesta del Ayuntamiento horas o días
+#    después del aviso, así que se vuelven a leer los recientes a los que les falta algo.
+limite = (date.today() - timedelta(days=int(os.environ.get("REPASO_DIAS") or 14))).isoformat()
+for a in avisos:
+    if a["fecha"] < limite or (a["fotos"] and a["ayto"]): continue
+    try:
+        _, fotos, ayto = leer_hilo(a["url"])
+    except Exception as e:
+        print("repaso: no se pudo leer", a["url"], e); continue
+    nuevas = [f for f in fotos if f not in a["fotos"]]
+    if nuevas or (ayto and ayto != a["ayto"]):
+        a["fotos"] += nuevas; a["ayto"] = ayto or a["ayto"]
+        print("repaso:", a["id"], a["fecha"], "+", len(nuevas), "foto(s)", "· respuesta del Ayuntamiento" if ayto else "")
+    time.sleep(0.5)
 
 avisos = sorted(avisos + nuevos, key=lambda a: a["fecha"])
 (D/"avisos.json").write_text(json.dumps(avisos, ensure_ascii=False, indent=1), encoding="utf-8")

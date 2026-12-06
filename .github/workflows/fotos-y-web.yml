@@ -8,6 +8,10 @@ on:
     branches: [main]
     paths-ignore: ['data/osm/**']
   workflow_dispatch:
+    inputs:
+      repaso_dias:
+        description: 'Días hacia atrás para volver a buscar fotos y respuestas que falten (9999 = todos)'
+        default: '14'
 permissions:
   contents: write
 concurrency:
@@ -22,6 +26,8 @@ jobs:
         with: { python-version: '3.12' }
       - name: Añadir avisos nuevos de L.U.I.
         run: python scripts/actualizar.py
+        env:
+          REPASO_DIAS: ${{ inputs.repaso_dias }}
       - name: Descargar fotos que falten
         run: pip install pillow && python scripts/fotos.py
       - name: Guardar y publicar en gh-pages
