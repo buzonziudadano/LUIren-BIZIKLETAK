@@ -40,7 +40,7 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
 .it{display:grid;grid-template-columns:60px 1fr;gap:12px;padding:10px;border-radius:14px;cursor:pointer;align-items:start;position:relative}
 .it:hover{background:var(--tile)}
 .it.sel{background:var(--tile);box-shadow:inset 3px 0 0 var(--red)}
-.th{width:60px;height:60px;background:var(--tile) center/cover;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;font-size:10px;text-align:center;color:var(--mute);line-height:1.2}
+.th{width:60px;height:60px;object-fit:cover;background:var(--tile);border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;font-size:10px;text-align:center;color:var(--mute);line-height:1.2}
 .it h3{margin:1px 0 2px;font:600 14px/1.3 Inter,sans-serif}
 .it.sel h3{color:var(--red-tx)}
 .meta{font-size:12px;color:var(--mute)}
@@ -126,9 +126,16 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 (async () => {
-const [POSTS, COORDS] = await Promise.all(['data/avisos.json','data/coordenadas.json'].map(u => fetch(u, {cache:'no-cache'}).then(r => r.json())));
+let POSTS, COORDS;
+try {
+  [POSTS, COORDS] = await Promise.all(['data/avisos.json','data/coordenadas.json'].map(u => fetch(u, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(u+' '+r.status); return r.json(); })));
+} catch (e) {
+  document.getElementById('list').innerHTML = '<p class="nol" style="padding:14px">Ezin izan dira datuak kargatu. Freskatu orria.</p>';
+  console.error(e); return;
+}
 const REMOTE = id => `https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verAdjunto&claveComentario=${id}&archivoExtension=jpg&idBuzon=1`;
 const IMG = id => `fotos/${id}.jpg`;
+const THUMB = id => `fotos/txiki/${id}.jpg`;
 const PREC = {portal:'atari zehatza', esquina:'izkina', plaza:'plaza', edificio:'eraikina', calle:'kale osoa'};
 const CLS = {portal:'', esquina:'izkina', plaza:'plaza', edificio:'eraikina', calle:'kalea'};
 const AYTO = s => !s ? '' : /Retirada/.test(s) ? 'Ibilgailuak Kentzeko zerbitzura bidali du.' : /Movilidad/.test(s) ? 'Mugikortasun eta Garraio sailera bidali du.' : /comprob/.test(s) ? 'Udal langileek bertan egiaztatuko dute.' : 'Erantzuna eman du.';
@@ -139,7 +146,8 @@ const fmt = d => d.replaceAll('-','/');
 POSTS.sort((a,b) => b.fecha.localeCompare(a.fecha) || b.id.localeCompare(a.id));
 rng.textContent = POSTS.length ? `${fmt(POSTS.at(-1).fecha)} – ${fmt(POSTS[0].fecha)}.` : '';
 const HIL = ['Urtarrila','Otsaila','Martxoa','Apirila','Maiatza','Ekaina','Uztaila','Abuztua','Iraila','Urria','Azaroa','Abendua'];
-[...new Set(POSTS.map(p => p.fecha.slice(0,7)))].sort().forEach(m => cF.insertAdjacentHTML('beforebegin', `<button class="chip" data-m="${m}" aria-pressed="false">${HIL[+m.slice(5)-1]}</button>`));
+const MS = [...new Set(POSTS.map(p => p.fecha.slice(0,7)))].sort(), URTE = new Set(MS.map(m => m.slice(0,4))).size > 1;
+MS.forEach(m => cF.insertAdjacentHTML('beforebegin', `<button class="chip" data-m="${m}" aria-pressed="false">${HIL[+m.slice(5)-1]}${URTE ? ' '+m.slice(2,4) : ''}</button>`));
 const addr = q => q.replace(' | ',' / ');
 const store = { get(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
 const fix = store.get('lui-fix-v1');
@@ -149,7 +157,7 @@ const PAD = () => MOB.matches ? {paddingTopLeft:[10,130], paddingBottomRight:[10
 const map = L.map('map', {zoomControl:false}).setView([42.8495,-2.672], 15);
 L.control.zoom({position:'bottomright'}).addTo(map);
 map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener"><span class="pir" aria-hidden="true">☠</span> Leaflet</a>');
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'© OpenStreetMap laguntzaileak'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'© OpenStreetMap laguntzaileak'}).addTo(map);
 const cluster = L.markerClusterGroup({maxClusterRadius:30});
 map.addLayer(cluster);
 
@@ -161,7 +169,7 @@ function popup(p, q){
   const fotos = p.fotos.map(f => `<img src="${IMG(f)}" data-r="${REMOTE(f)}" loading="lazy" alt="Abisuaren argazkia">`).join('');
   const ay = AYTO(p.ayto);
   return `<div class="pp"><div class="meta">${fmt(p.fecha)} · L.U.I.</div><h4>${esc(p.titulo)}</h4>
-    <span class="addr">${esc(addr(q))}</span> <span class="meta">${PREC[c.precision]||''}</span>
+    ${q ? `<span class="addr">${esc(addr(q))}</span> <span class="meta">${PREC[c.precision]||''}</span>` : ''}
     ${p.q.length>1?`<div class="meta">Abisu honek ${p.q.length} leku aipatzen ditu.</div>`:''}
     ${fotos || '<p class="meta">Argazkirik gabe.</p>'}
     <p>${esc(p.extracto)}</p>${ay ? `<p class="ay">Udala: ${ay}</p>` : ''}
@@ -184,20 +192,23 @@ function place(p, q){
 }
 function render(){
   cluster.clearLayers();
-  let nP=0,nF=0,nU=0;
+  let nP=0,nF=0;
+  const on = [];
   const html = POSTS.map((p,i) => {
     if (!visible(p)) return '';
     nP++; nF += p.fotos.length;
-    (markers[p.id]||[]).forEach(m => { cluster.addLayer(m); nU++; });
-    const th = p.fotos.length ? `<div class="th" style="background-image:url('${IMG(p.fotos[0])}'),url('${REMOTE(p.fotos[0])}')"></div>` : `<div class="th">argazkirik ez</div>`;
+    on.push(...(markers[p.id]||[]));
+    const th = p.fotos.length ? `<img class="th" src="${THUMB(p.fotos[0])}" data-r="${IMG(p.fotos[0])}" loading="lazy" alt="">` : `<div class="th">argazkirik ez</div>`;
     const loc = p.q.length ? `<div class="lug">${p.q.length>1? p.q.length+' leku: ':''}${esc(p.q.map(addr).join(' · '))}</div>` : `<div class="nol">Kale zehatzik gabe</div>`;
     return `<div class="it${sel===p.id?' sel':''}" data-i="${i}" tabindex="0"><div>${th}</div><div><div class="meta">${fmt(p.fecha)}</div><h3>${esc(p.titulo)}</h3>${loc}</div></div>`;
   }).join('');
   document.getElementById('list').innerHTML = html || '<p class="meta" style="padding:14px 0">Ez dago iragazkiarekin bat datorren abisurik.</p>';
-  sP.textContent = nP; sF.textContent = nF; sU.textContent = nU;
+  cluster.addLayers(on);
+  sP.textContent = nP; sF.textContent = nF; sU.textContent = on.length;
 }
 function open(i){
-  const p = POSTS[i]; sel = p.id; render();
+  const p = POSTS[i]; sel = p.id;
+  list.querySelector('.it.sel')?.classList.remove('sel'); list.querySelector(`[data-i="${i}"]`)?.classList.add('sel');
   if (MOB.matches) sheet(false);
   const ms = markers[p.id] || [];
   if (!ms.length){ L.popup().setLatLng(map.getCenter()).setContent(popup(p,'')).openOn(map); return; }
@@ -221,7 +232,7 @@ cF.onclick = () => { onlyPhoto = !onlyPhoto; cF.setAttribute('aria-pressed', onl
 q.oninput = () => { text = norm(q.value); render(); };
 const legend = pt.innerHTML;
 bE.onclick = () => { editing = !editing; bE.setAttribute('aria-pressed', editing);
-  all.forEach(m => editing ? m.dragging?.enable() : m.dragging?.disable());
+  all.forEach(m => { m.options.draggable = editing; editing ? m.dragging?.enable() : m.dragging?.disable(); });
   pt.innerHTML = editing ? 'Zuzentze modua: arrastatu puntua bere lekura. Nabigatzaile honetan gordetzen da.' : legend; };
 bX.onclick = () => {
   const feats = all.map(m => { const g = m.getLatLng(), p = m._p;

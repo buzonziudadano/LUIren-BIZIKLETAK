@@ -24,11 +24,20 @@ for a in avisos:
             r = op.open(urllib.request.Request(BASE.format(f), headers={**HDR, "Referer": a["url"]}), timeout=60)
             data, tipo = r.read(), r.headers.get("Content-Type", "")
             if data[:3] == b"\xff\xd8\xff" or "image" in tipo:
-                dest.write_bytes(data); reducir(dest); estado[f] = "ok"
+                tmp = dest.with_suffix(".tmp")   # si la imagen viene rota no queda nada en fotos/ y se reintenta
+                try: tmp.write_bytes(data); reducir(tmp); tmp.replace(dest); estado[f] = "ok"
+                finally: tmp.unlink(missing_ok=True)
             else:
                 estado[f] = f"no es imagen ({tipo}, {len(data)} bytes)"
         except Exception as e:
             estado[f] = f"error: {e}"
         time.sleep(0.5)
+# miniaturas para la lista (fotos/txiki/<id>.jpg, 160 px)
+from PIL import Image
+MIN = OUT / "txiki"; MIN.mkdir(exist_ok=True)
+for f in estado:
+    src, dst = OUT / f"{f}.jpg", MIN / f"{f}.jpg"
+    if estado[f] == "ok" and not dst.exists():
+        im = Image.open(src); im.thumbnail((160, 160)); im.save(dst, "JPEG", quality=72, optimize=True)
 Path("data/fotos.json").write_text(json.dumps(estado, indent=1, ensure_ascii=False), encoding="utf-8")
 print(sum(v == "ok" for v in estado.values()), "de", len(estado), "fotos")

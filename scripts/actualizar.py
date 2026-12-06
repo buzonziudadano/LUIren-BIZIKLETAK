@@ -50,8 +50,10 @@ for s in semanas:
     try:
         for x in json.loads(get(FUENTE.format(s))):
             autores = [x.get("autor")] + [v.get("autor") for v in x.get("vecinos", [])]
-            if any(es_lui(a) for a in autores) and re.search(r"bici", x["titulo"] + " " + x.get("extracto", ""), re.I):
-                aid = re.search(r"claveAsuntoCom=(\d+)", x["url"])[1]
+            if any(es_lui(a) for a in autores) and re.search(r"bici", x.get("titulo", "") + " " + x.get("extracto", ""), re.I):
+                aid = re.search(r"claveAsuntoCom=(\d+)", x.get("url", ""))
+                if not aid: print("aviso sin id:", x.get("url")); continue
+                aid = aid[1]
                 if aid not in conocidos:
                     candidatos[aid] = x
     except Exception as e:
@@ -110,7 +112,7 @@ def nominatim(q, poligono=False, limite=1):
     return json.loads(get("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(p)))
 CALLES = {}
 if (D/"osm/calles.json").exists():   # geometría completa de las calles (descargada de OSM)
-    for e in json.load(open(D/"osm/calles.json"))["elements"]:
+    for e in json.load(open(D/"osm/calles.json", encoding="utf-8"))["elements"]:
         CALLES.setdefault(e["tags"]["name"], []).extend((g["lat"], g["lon"]) for g in e.get("geometry", []))
 def puntos_calle(nombre):
     res = [r for r in nominatim(nombre, True, 10) if r.get("category") == "highway"]
@@ -159,11 +161,14 @@ for aid, x in sorted(candidatos.items(), key=lambda kv: kv[1]["fecha"]):
         print("no se pudo leer", x["url"], e); continue
     texto = texto or x.get("extracto", "")
     qs = list(dict.fromkeys(alias(q) for q in lugares(texto)))
-    for q in qs:
-        if q not in coords:
-            c = geolocalizar(q)
-            if c: coords[q] = {"lat": round(c["lat"], 6), "lon": round(c["lon"], 6), "precision": c["precision"]}
-            else: no_encontrados.append(q)
+    try:
+        for q in qs:
+            if q not in coords:
+                c = geolocalizar(q)
+                if c: coords[q] = {"lat": round(c["lat"], 6), "lon": round(c["lon"], 6), "precision": c["precision"]}
+                else: no_encontrados.append(q)
+    except Exception as e:   # Nominatim caído o limitado: el aviso se queda para la próxima ejecución
+        print("geolocalización fallida, se reintentará", x["url"], e); continue
     qs = [q for q in qs if q in coords]
     if not qs: sin_lugar.append(x["url"])
     corto = re.sub(r"\s+", " ", texto).strip()
