@@ -1,0 +1,22 @@
+name: diag fotos
+on:
+  push:
+    branches: [diag-fotos]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re, http.cookiejar, urllib.request
+          WEB={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/125 Safari/537.36","Accept-Language":"es-ES,es;q=0.9"}
+          B="https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom="
+          for aid in ["390401","390403","390531","390650"]:
+              op=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+              h=op.open(urllib.request.Request(B+aid,headers=WEB),timeout=60).read().decode("utf-8","replace")
+              print("=====",aid,len(h))
+              for m in re.finditer(r"<li[^>]*CM\d+[^>]*>",h): print("LI:",m[0])
+              for m in re.finditer(r"verAdjunto",h): print("ADJ:",re.sub(r"\s+"," ",h[max(0,m.start()-300):m.start()+120]))
+              i=h.find('id="CM'); print("BLOQUE:",re.sub(r"\s+"," ",h[i-200:i+1500]) if i>0 else "sin CM")
+          PY
