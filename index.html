@@ -17,7 +17,10 @@ html,body{height:100%;margin:0}
 body{font:14px/1.5 Inter,system-ui,sans-serif;color:var(--tx);background:var(--bg);display:grid;grid-template-columns:400px 1fr;grid-template-rows:auto minmax(0,1fr);gap:12px;padding:16px;height:100vh;overflow:hidden}
 #map{position:fixed;inset:0;z-index:0;background:var(--bg)}
 .card,.banner{position:relative;z-index:1;background:var(--card);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.banner{grid-column:1/-1;justify-self:start;padding:10px 14px}
+.banner{grid-column:1/-1;justify-self:start;padding:10px 14px;display:flex;align-items:center;gap:14px}
+.home{flex:none;font:600 13px Inter,sans-serif;color:#fff;background:var(--red);text-decoration:none;padding:9px 15px;border-radius:999px;white-space:nowrap}
+.home:hover{background:#b82f21}
+.home:focus-visible{outline:2px solid var(--red-tx);outline-offset:2px}
 .banner img{display:block;height:clamp(80px,13vh,120px);width:auto;max-width:100%}
 .banner h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;min-height:0}
@@ -81,7 +84,8 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
 @media(max-width:760px){
   body{display:block;padding:0}
   .banner{position:fixed;top:10px;left:10px;right:10px;padding:6px 10px;border-radius:16px}
-  .banner img{height:auto;width:100%}
+  .banner img{height:auto;width:100%;flex:1 1 auto}
+  .home{padding:7px 11px;font-size:12px}
   aside{position:fixed;left:0;right:0;bottom:0;max-height:58vh;gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px 22px 0 0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);overflow-y:auto;transition:max-height .25s}
   aside>*{flex:none!important}
   aside .card{background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
@@ -97,7 +101,7 @@ aside{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;mi
 </style>
 </head>
 <body>
-<header class="banner"><h1>LUIren BIZIKLETAK — Buzon Ziudadano</h1><img src="cabecera.png" alt="LUIren BIZIKLETAK · bilatu, askatu, erabili · Buzon Ziudadano · asteartero 21:00etan Hala Bedi irratian"></header>
+<header class="banner"><h1>LUIren BIZIKLETAK — Buzon Ziudadano</h1><img src="cabecera.png" alt="LUIren BIZIKLETAK · bilatu, askatu, erabili · Buzon Ziudadano · asteartero 21:00etan Hala Bedi irratian"><a class="home" href="../">← Hasiera</a></header>
 <aside id="sh">
   <button class="grab" id="bS" aria-expanded="true"><span>Abisuen zerrenda</span><b aria-hidden="true">−</b></button>
   <div class="card head">
